@@ -1,35 +1,611 @@
 [
   {
+    "id": "ac8d7dafa060515843cad37c46f4f23eca02ce22b452bbb3bc49e4273bb9fc3f",
+    "source": "The Guardian",
+    "title": "Voting closes in Spain as poll puts rightwing parties on course for potential majority – Europe live",
+    "summary": "<p>The snap general election could put a far-right party in government for the first time since the country’s return to democracy</p><p><em>in Madrid</em></p><p>Meanwhile, our Spain correspondent <strong>Sam Jones and I spent our day talking to voters ahead of today’s vote.</strong></p> <a href=\"https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+    "published": "2026-11-29T20:19:22+00:00"
+  },
+  {
+    "id": "33a401a16b08998351bd182d47b00ff89bdfa99d306322f30ba3768e03cbd4d4",
+    "source": "Al Jazeera",
+    "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+    "summary": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
+    "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+    "published": "2026-11-29T20:17:47+00:00"
+  },
+  {
+    "id": "0ebb06543375e77eeef36f585390a2dcfd5f937e229dbe9b25c2033460628f3a",
+    "source": "Al Jazeera",
+    "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+    "summary": "Two hold a &#039;businesslike&#039; meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
+    "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+    "published": "2026-11-29T20:16:24+00:00"
+  },
+  {
+    "id": "6657c348a1ef9c9f2b8b8d0418b07d4a2c976c67c3ccdb9d6e698fbf03a637c6",
+    "source": "The Guardian",
+    "title": "Spanish general election 2026: live results",
+    "summary": "<p>Voters in Spain went to the polls on Sunday for a snap general election called by the Socialist prime minister, Pedro Sánchez.</p><p>Elections were held on Sunday for both houses of parliament: the senate and the congress of deputies. Congress, the lower house, is the more powerful of the two. After an election, a prime minister and government are chosen by means of an investiture debate in the 350-seat congress. If a prime ministerial candidate fails to secure an absolute majority in the first round – 176 votes or more – a second round is held 48 hours later in which only a simple majority (more yes votes than no votes) is needed.</p> <a href=\"https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results",
+    "published": "2026-11-29T20:03:21+00:00"
+  },
+  {
+    "id": "e6415833642d7f2515389b83160e75d543e51a8ee81e6563161913ae4309423e",
+    "source": "Al Jazeera",
+    "title": "Is AIPAC losing power in the US?",
+    "summary": "Marc Lamont Hill speaks to Eli Clifton about AIPAC&#039;s diminishing power in US elections.",
+    "url": "https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss",
+    "published": "2026-11-29T20:00:00+00:00"
+  },
+  {
+    "id": "a207a7f79bcf5a7bb5206902ed1541f34935ec7110050120c2140550687d5eb5",
+    "source": "Al Jazeera",
+    "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+    "summary": "Human rights groups call Noack&#039;s arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
+    "url": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
+    "published": "2026-11-29T19:34:45+00:00"
+  },
+  {
+    "id": "5f8964f21c27f593ac9aa3a984036898d733f8f8ba4bd114257e8954f83b40fc",
+    "source": "Al Jazeera",
+    "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+    "summary": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
+    "url": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
+    "published": "2026-11-29T19:34:45+00:00"
+  },
+  {
+    "id": "6dcfc9cdb58deacbb528aa6fbe2839c6ec5ee09238bad7fd8f9ead10dc5f33d2",
+    "source": "Al Jazeera",
+    "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
+    "summary": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss",
+    "published": "2026-11-29T19:32:45+00:00"
+  },
+  {
+    "id": "30928052987fb134c99f5265069e4fcd22c70160abcfca08c2ce41fd0ad5f0ef",
+    "source": "Al Jazeera",
+    "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
+    "summary": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
+    "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
+    "published": "2026-11-29T19:30:23+00:00"
+  },
+  {
+    "id": "995555a73e27484c939628abf437776715c0d01382e0160e244439391a39cd99",
+    "source": "The Guardian",
+    "title": "No 10 says it still intends to bring in law to strip Peter Mandelson of peerage",
+    "summary": "<p>Downing Street says it is committed to bill that enables removal of disgraced peers’ titles but declines to say when</p><p>Downing Street has said it will bring forward legislation to strip Peter Mandelson of his peerage, after reports the government had shelved plans to remove his title.</p><p>No 10 said it remained committed to introducing legislation that was announced in the king’s speech in May that would allow Mandelson and other disgraced peers to be stripped of their titles. However, Downing Street declined to say whether the legislation would be brought forward in this parliament.</p> <a href=\"https://www.theguardian.com/politics/2026/nov/29/no-10-change-law-peter-mandelson-peerage\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/politics/2026/nov/29/no-10-change-law-peter-mandelson-peerage",
+    "published": "2026-11-29T19:25:47+00:00"
+  },
+  {
+    "id": "136df12f4cd7cd141c591ab76f0d9115c265d1678e66477ad0d39f5796ca5f9d",
+    "source": "Al Jazeera",
+    "title": "Over 1,000 migrants rescued off Greek coast",
+    "summary": "More than 1,000 rescued migrants have arrived to the Greek island of Crete in 48 hours.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss",
+    "published": "2026-11-29T19:25:44+00:00"
+  },
+  {
+    "id": "c91a192de935f0c025a392d14043d1e72c687ff4bead4b87ffd20c0c4dec4f2a",
+    "source": "Al Jazeera",
+    "title": "Voter survey puts Spain’s conservatives, far right within reach of majority",
+    "summary": "Socialist Prime Minister Pedro Sanchez&#039;s party projected to finish second.",
+    "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss",
+    "published": "2026-11-29T19:20:37+00:00"
+  },
+  {
+    "id": "a8f3aa5cda8a24eed5649ce026caa2d106fe127214938b432f8f6cc65b1bbafa",
+    "source": "Al Jazeera",
+    "title": "Saudi-led coalition urges Houthis to return to negotiations",
+    "summary": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
+    "published": "2026-11-29T19:14:13+00:00"
+  },
+  {
+    "id": "335ee6769d1ed070a6227f8f8a3e99f88cef8496b042160252e53d3d4004b49d",
+    "source": "DW News",
+    "title": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
+    "summary": "The arrest of media owner Dragan J. Vucicevic raises questions about whether Serbia is holding the people behind the country's pro-Vucic media accountable — or whether this is another political power struggle.",
+    "url": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-11-29T19:14:00Z"
+  },
+  {
+    "id": "d4eda29e8b59f412167aba61b2bda0bdfbc01449cdd554764e3cc5f8889acdcf",
+    "source": "Al Jazeera",
+    "title": "Arsenal survive VAR controversy to rescue stormy 2-2 draw with Man City",
+    "summary": "Timber levels with just seven minutes left as Arsenal defender&#039;s goal survives VAR check for handball and possible foul.",
+    "url": "https://www.aljazeera.com/sports/2026/11/29/arsenal-survive-var-controversy-to-rescue-stormy-2-2-draw-with-man-city?traffic_source=rss",
+    "published": "2026-11-29T18:57:53+00:00"
+  },
+  {
+    "id": "1d9d5d6cbe77917b32d3dc0a5f9bbc27f5adf82f92e63a1b40e8a1ba47001fa0",
+    "source": "The Guardian",
+    "title": "Fresh plagiarism claims made against Jilly Cooper over her bestseller Riders",
+    "summary": "<p>Author’s 1985 book directly borrowed from the memoirs of two champion showjumpers, according to the Observer</p><p>Jilly Cooper has been accused of further plagiarism, this time in her novel Riders, the book that made her a publishing sensation.</p><p>The 1985 novel allegedly borrows from books by the champion showjumpers Caroline Bradley and David Broome. Cooper, <a href=\"https://www.theguardian.com/books/2025/oct/06/jilly-cooper-dies-riders-rivals\">who died last year</a>, is also said to have plagiarised the 1949 novel Brat Farrar by Josephine Tey, whom Cooper had already been accused of copying for her 1978 title Prudence.</p> <a href=\"https://www.theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/books/2026/nov/29/fresh-plagiarism-claims-made-against-jilly-cooper-over-her-bestseller-riders",
+    "published": "2026-11-29T18:47:11+00:00"
+  },
+  {
+    "id": "17d6d48f6cd28c388d8219ea5577302d6eb00a726253f78599d81e5008dd2e16",
+    "source": "The Guardian",
+    "title": "Chris Van Hollen says he has ‘north of 15’ votes days before Senate leader election",
+    "summary": "<p>Maryland Democrat needs 28 supporters to defeat Chuck Schumer for Senate majority leader on Tuesday</p><p>Senator <a href=\"https://www.theguardian.com/us-news/2026/nov/13/chuck-schumer-democrat-party-control-ideology\">Chris Van Hollen</a> said on Sunday he has “north of 15” votes in his bid to become the next Senate majority leader, short of the 28 he needs to defeat Chuck Schumer in a vote on Tuesday, but greater than the seven senators who have publicly declared for the Maryland Democrat.</p><p>In an interview with CBS’s Face the Nation, Van Hollen, <a href=\"https://www.theguardian.com/us-news/2026/nov/13/chuck-schumer-democrat-party-control-ideology\">seen as a more progressive candidate</a>, predicted the result of the leadership contest would be known on Tuesday and unity must follow. “Regardless of what happens on December 1, it’s going to be very important that we all come together,” Van Hollen said.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/us-news/2026/nov/29/chris-van-hollen-votes-senate-election",
+    "published": "2026-11-29T18:33:17+00:00"
+  },
+  {
+    "id": "9a20006200daedc26d9606f000c28d628594e828a1121d5bd3e511066f3904ef",
+    "source": "Al Jazeera",
+    "title": "Spain election results live: Votes counted as polls indicate close result",
+    "summary": "Millions of people have cast ballots in snap general election called by Prime Minister Pedro Sanchez.",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
+    "published": "2026-11-29T18:27:24+00:00"
+  },
+  {
+    "id": "16e28f7f72b575f93efcf7f14db24f8f8d5388c2b7390cc57c7f33034bb64e3b",
+    "source": "Al Jazeera",
+    "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
+    "summary": "World champ finishes ahead of Mercedes teammate George Russell, who led for most of the race but was unlucky in the end.",
+    "url": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss",
+    "published": "2026-11-29T18:08:22+00:00"
+  },
+  {
+    "id": "702017211c1f3b43d513aad5aad8e8f27fa6fc99d5090d30a70d140dce7e5aae",
+    "source": "The Guardian",
+    "title": "Switzerland votes to ease strict restrictions on arms exports",
+    "summary": "<p>Proposal would allow Berne to override strict neutrality laws and sell weapons to 36 western ​countries even if involved in conflicts</p><p>Swiss voters have decided to ease strict restrictions on arms exports, in a vote that shows tensions over the Alpine nation’s traditional neutrality.</p><p>In a referendum on Sunday 54.3% of voters accepted changes to export rules that will mean arms can be exported more easily to western allies, including EU member states, but not Ukraine.</p> <a href=\"https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports",
+    "published": "2026-11-29T18:02:14+00:00"
+  },
+  {
+    "id": "53947f81725c579e591b274e282c2a4ae0b378de038f957b196edb4ce4c5de8b",
+    "source": "Al Jazeera",
+    "title": "Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup",
+    "summary": "Sri Lanka A claim last-wicket win in a low-scoring final against Pakistan A to secure their third Asian title.",
+    "url": "https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss",
+    "published": "2026-11-29T17:49:25+00:00"
+  },
+  {
+    "id": "696191e017c329191ff7f9f30d74ab5388109c50c7eae63bb4685407bedce8a6",
+    "source": "The Guardian",
+    "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+    "summary": "<p>Nvidia CEO to appear before House intelligence committee amid concerns China gained access to best US chips</p><p>US lawmakers will demand that Nvidia CEO <a href=\"https://www.theguardian.com/technology/jensen-huang\">Jensen Huang</a> tell them what he told Alice Huang during their alleged affair amid concerns China gained access to the best US chips.</p><p>Speaking to CNN host Jake Tapper on Sunday, incoming Democratic House intelligence committee chair Jim Himes said: “What we can ask Jensen Huang next week is what information did you give her. That will help us develop a sense for how much of a risk he really was.”</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang",
+    "published": "2026-11-29T17:48:30+00:00"
+  },
+  {
+    "id": "9298aca89c00db4fe45cb576c1c9224f866d6405b73c5910a80d8144b99b7978",
+    "source": "BBC World",
+    "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+    "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+    "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T17:36:28+00:00"
+  },
+  {
+    "id": "59c5a27b540fe4e6c1a284f2a58f424a59f0e9e7a8c6a6f1f8815b1f2c247046",
+    "source": "Al Jazeera",
+    "title": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
+    "summary": "Two die in a shipwreck as hundreds shelter outdoors ahead of heavy rain and gale-force winds.",
+    "url": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss",
+    "published": "2026-11-29T17:35:01+00:00"
+  },
+  {
+    "id": "6b2abad10884db65588b0860c370f17a7239fe44cac1e13fa3f105fc7d890ed1",
+    "source": "Al Jazeera",
+    "title": "Myanmar air raids kill at least 70 civilians, including children",
+    "summary": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
+    "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss",
+    "published": "2026-11-29T17:32:53+00:00"
+  },
+  {
+    "id": "efe9b4f65612f76419a2670ff06bfee055416a26c19cbe531db931b63fd157bd",
+    "source": "Al Jazeera",
+    "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
+    "summary": "Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al-Aqsa Mosque in occupied East Jerusalem.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss",
+    "published": "2026-11-29T17:20:51+00:00"
+  },
+  {
+    "id": "45da03d08e2897cadaafde8f78fde1683742ac9b6d5fef8d938585be94ff1308",
+    "source": "The Guardian",
+    "title": "Thames Water creditors to offer UK government ‘golden share’ in rescue proposal",
+    "summary": "<p><strong>Exclusive:</strong> Enhanced offer from consortium led by group of US hedge funds comes as Burnham mulls options for debt-ridden water firm</p><p>Creditors to troubled <a href=\"https://www.theguardian.com/business/thames-water\">Thames Water</a> are expected to offer the UK government a “golden share” in the utility, giving ministers influence over its future as part of a proposed “best and final” rescue package.</p><p>A consortium of creditors, called London &amp; Valley Water (L&amp;VW), are likely to file an enhanced financial deal for the UK’s largest water company as early as Monday.</p> <a href=\"https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/business/2026/nov/29/thames-water-creditors-offer-uk-government-golden-share-in-rescue-proposal",
+    "published": "2026-11-29T17:18:09+00:00"
+  },
+  {
+    "id": "dd50030197cb4559fee6423fc6d7087070ef38096eec2d1ff5b258de728ffa52",
+    "source": "Al Jazeera",
+    "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+    "summary": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss",
+    "published": "2026-11-29T17:10:25+00:00"
+  },
+  {
+    "id": "997105c76eb4409702ac5b42298383bf3eb527ab34f8d41492225b7969749190",
+    "source": "The Guardian",
+    "title": "Beaver releases in England in doubt after two found dead with disease lethal to cattle",
+    "summary": "<p>Farmers call for review of reintroduction programme after bovine TB detected in two wild beavers</p><p>The release of wild beavers in England may be under threat after two were found dead with bovine tuberculosis.</p><p>This disease can be devastating to cattle herds, and is the justification for the<a href=\"https://www.theguardian.com/environment/2025/sep/04/labour-badger-cull-coronavirus-vaccine-report\"> mass culling of badgers</a>, which also carry bovine tuberculosis (bTB). Farmers have said the release of beavers into the countryside should be stopped.</p> <a href=\"https://www.theguardian.com/world/2026/nov/29/beaver-releases-in-england-in-doubt-after-two-found-dead-with-disease-lethal-to-cattle\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/nov/29/beaver-releases-in-england-in-doubt-after-two-found-dead-with-disease-lethal-to-cattle",
+    "published": "2026-11-29T17:04:41+00:00"
+  },
+  {
+    "id": "8ee485d6b4b9a61e02d3b02863377d116e8301eb322d6360ece7bd4a9f3244dc",
+    "source": "Al Jazeera",
+    "title": "What voters in Madrid say they want from Spain’s election",
+    "summary": "Voters in Madrid are queuing to cast their ballots in Spain’s general election.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss",
+    "published": "2026-11-29T16:51:23+00:00"
+  },
+  {
+    "id": "3a3878dbaa8ba3878fab8f7413242060ea666849fe594511e79f0df5a691812f",
+    "source": "The Guardian",
+    "title": "Man charged with murder of 16-year-old girl in Newham, east London",
+    "summary": "<p>Milon Matubber, 48, will appear at Ealing magistrates court on Monday accused of killing Wania Islam</p><p>A 48-year-old man has been charged with the murder of a 16-year-old girl at an east London family home.</p><p>Milon Matubber of Newham will appear at Ealing magistrates ourt on Monday accused of killing Wania Islam.</p> <a href=\"https://www.theguardian.com/uk-news/2026/nov/29/man-charged-newham-murder-16-year-old-girl\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/uk-news/2026/nov/29/man-charged-newham-murder-16-year-old-girl",
+    "published": "2026-11-29T16:50:17+00:00"
+  },
+  {
+    "id": "96e8d83f137ffa09e389296f7498effb8156ac16001ac4e9f0def6dedbd60072",
+    "source": "Al Jazeera",
+    "title": "Why the families of Mexico’s disappeared search its prisons for answers",
+    "summary": "Advocates say some 130,000 people have gone missing in Mexico over the last 20 years. Can closure be achieved?",
+    "url": "https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss",
+    "published": "2026-11-29T16:45:48+00:00"
+  },
+  {
+    "id": "0a326198e041f824ac9d49b72154a5bb55170b1ce3403eb4fd3b0fcd1b1c6a4b",
+    "source": "The Guardian",
+    "title": "US travelers face busy airports and foul weather as Thanksgiving weekend ends",
+    "summary": "<p>Officials estimate more than 17 million passengers will have been screened over holiday period affected by the weather</p><p>The chaotic Thanksgiving travel weekend headed toward a close on Sunday as US travelers faced possible foul weather and lingering worries about recent technology failures while they headed home after the national holiday.</p><p>Threatening weather awaited some. A low pressure system was expected to bring rainfall and thunderstorms across the eastern US into Monday, with heavy rainfall possible by Monday along the west coast and parts of the south, the National Weather Service warned. Rain, gusty winds, possible snow and scattered thunderstorms were forecast across the midwest. East coast travelers who got a late start on Sunday risked heading home in steady rain and snarled traffic.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/us-news/2026/nov/29/thanksgiving-travel-weekend",
+    "published": "2026-11-29T16:39:45+00:00"
+  },
+  {
+    "id": "323c320c60391af9a8505c4409e5441a36d92c115c79d768766efd935f536143",
+    "source": "Al Jazeera",
+    "title": "Canadian FM: We’re entering this new world in a position of strength",
+    "summary": "Canada&#039;s finance minister says his country is building bridges abroad, as US trade war drags on",
+    "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
+    "published": "2026-11-29T16:04:53+00:00"
+  },
+  {
+    "id": "52597992918257fa5e70d5518396139141d3de561c8f5e15347f9928f64494be",
+    "source": "Al Jazeera",
+    "title": "Israeli settlers assault Spanish journalist as troops stand by",
+    "summary": "Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.",
+    "url": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
+    "published": "2026-11-29T15:58:52+00:00"
+  },
+  {
+    "id": "b384064c439b418440b2161f4dc271b54f476bc13952897a389f402e9c1623ce",
+    "source": "Al Jazeera",
+    "title": "Why is India’s main opposition party protesting against Meta?",
+    "summary": "Congress party accuses social media giant of censoring content, Meta says it is following India&#039;s IT laws.",
+    "url": "https://www.aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta?traffic_source=rss",
+    "published": "2026-11-29T15:45:59+00:00"
+  },
+  {
+    "id": "3bf29fd3653b38236c64ec1f811bf2fed01a47c02d292813e1f1ed2a63749b00",
+    "source": "Al Jazeera",
+    "title": "MotoGP champion Marc Marquez bows out with second-place finish at Valencia",
+    "summary": "Trackhouse&#039;s Raul Fernandez won the season-ending Valencia GP on an all-Spanish podium ahead of Ducati&#039;s champ Marquez.",
+    "url": "https://www.aljazeera.com/sports/2026/11/29/motogp-champion-marc-marquez-bows-out-with-second-place-finish-at-valencia?traffic_source=rss",
+    "published": "2026-11-29T15:33:50+00:00"
+  },
+  {
+    "id": "44b080a48223c3d58281979ccd069903b5d869e9f5799b8e68094887c7730f44",
+    "source": "Al Jazeera",
+    "title": "Argentina loses bid to stop Falkland oil drilling",
+    "summary": "An international tribunal has refused Argentina’s request to stop a US-Israeli oil drilling project.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
+    "published": "2026-11-29T15:30:13+00:00"
+  },
+  {
+    "id": "1d89d11d9499d8260df34e46db9dc93810ad33e0bcc8d14a91c091e6468e01e1",
+    "source": "The Guardian",
+    "title": "Margaret Atwood joins fight against construction of ‘bird sushi tower’ on Canadian island",
+    "summary": "<p>Huge structure on Pelee Island – a vital stopover for migratory birds – would transmit stock market data fractions of a second faster</p><p>The acclaimed writer and conservationist Margaret Atwood has joined thousands of people opposing plans for a 183-metre (600ft) communications tower on a small Canadian island that serves as one of North America’s most important stopovers for migratory birds.</p><p>The tower, proposed by the Chicago-based financial trading firm DRW, would transmit stock market data fractions of a second faster, potentially generating millions of dollars in extra profits for high-frequency traders.</p> <a href=\"https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/environment/2026/nov/29/margaret-atwood-communications-tower-canada-pelee-island-migratory-birds",
+    "published": "2026-11-29T15:00:12+00:00"
+  },
+  {
     "id": "5cabad6a8b842b7f20dada9ada9c4c86dde3dd597c243c2830d6ead65ff2769b",
     "source": "The Guardian",
-    "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-    "summary": "<p>Likud leader, who is fighting for political survival, offered to rotate Israeli premiership with main rival</p><p>Israeli premiership hopeful Gadi Eisenkot on Saturday invited Benjamin Netanyahu to immediate talks after the caretaker prime minister, who is fighting for political survival, suggested a unity government with a rotation deal for the top job.</p><p>Netanyahu’s party said he would meet Eisenkot for coalition talks early on Sunday.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot\">Continue reading...</a>",
+    "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+    "summary": "<p>Likud leader Netanyahu, who is fighting for political survival, had offered to rotate top job with main rival</p><p>Gadi Eisenkot, the former general who hopes to become Israel’s next prime minister, appears to have distanced himself from forming a unity government with Benjamin Netanyahu following talks between the two rivals.</p><p>Eisenkot met Netanyahu, who is fighting for his political survival, to discuss a potential Israeli unity government with a rotation deal for the job of prime minister. Talks took place on Sunday morning, nearly three weeks after the president, Isaac Herzog, <a href=\"https://www.theguardian.com/world/2026/nov/07/israel-president-gadi-eisenkot-form-government\">tasked Eisenkot with forming a government</a> following inconclusive elections in October.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot\">Continue reading...</a>",
     "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot",
-    "published": "2026-11-28T20:04:23+00:00"
+    "published": "2026-11-29T14:58:55+00:00"
   },
   {
-    "id": "4b09ef741d4750e13351cdb6de3174345794aa2af605046f4d4fee2e7d34bfb8",
+    "id": "9fed1dea1be17427d177625999f9ddffbefde06b26c8d5e2eef7ed53d5f2d368",
+    "source": "BBC World",
+    "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+    "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
+    "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T14:47:03+00:00"
+  },
+  {
+    "id": "d6bfbdf35d3d578f68003d6430c7fbf0dbeedfec991853fd417eb706249365d8",
+    "source": "DW News",
+    "title": "Kurds in the Middle East: Does 2026 mark the end of all political hopes?",
+    "summary": "2026 has been a year of political setbacks for the Kurds in their traditional areas of residence. Even in Iraq, they are now facing increasing pressure.",
+    "url": "https://www.dw.com/en/kurds-in-the-middle-east-does-2026-mark-the-end-of-all-political-hopes/a-80073867?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-11-29T14:33:00Z"
+  },
+  {
+    "id": "280d002e42020d82f3f777975394352ef369b318701959b0176dc6170ad95aff",
+    "source": "BBC World",
+    "title": "Switzerland votes to ease strict arms export rules",
+    "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+    "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T14:09:46+00:00"
+  },
+  {
+    "id": "aaeb953650c5541b1d3e6f5a2b1c539d233ea60bacd852d8f0924ed496ba730d",
     "source": "The Guardian",
-    "title": "Department for Work and Pensions confirms cyber-attack on its systems",
-    "summary": "<p>Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline</p><p>The Department for Work and Pensions has confirmed it was the subject of a cyber-attack, a day after benefits and pension services were taken offline.</p><p>The DWP took down several systems on Friday. Many still appeared to be offline 24 hours later. A spokesperson confirmed the attack on Saturday afternoon, adding: “Alongside the National Cyber Security Centre and Government Cyber Coordination Centre, we are working to understand the cause of an attempt to gain unauthorised access to our systems.”</p> <a href=\"https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
-    "published": "2026-11-28T20:00:47+00:00"
+    "title": "With Victoria entering ‘uncharted territory’, are the Greens ready to be opposition – while Labor becomes a party of activism?",
+    "summary": "<p>Although Labor may overtake them as counting progresses, Greens currently have secured more seats in the state’s lower house</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update\">Live votes tracker, map and seat counts</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>For a moment, it seemed the political landscape of Victoria had flipped on its head. As an outgoing Labor MP suggested chaining themselves to public infrastructure as an activist, the Greens started <a href=\"https://www.theguardian.com/australia-news/2026/nov/29/greens-could-become-victoria-state-opposition-victorian-socialists-swing\">thinking seriously</a> about the opposition leader’s office.</p><p>After suffering one of the worst election defeats in more than a century, Victorian Labor is now facing the “humiliating” prospect of watching the Greens become the state’s official opposition, robbing them of parliamentary resources and prestige.</p><p><strong><a href=\"https://www.theguardian.com/australia-news/2026/aug/28/politics-really-newsletter-guardian-australia-free-best-daily-auspol-email-subscribe?CMP=copyembed\">Sign up for Guardian Australia’s Politics, really newsletter here</a></strong></p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/australia-news/2026/nov/30/with-victoria-entering-uncharted-territory-are-the-greens-ready-to-be-opposition-while-labor-becomes-a-party-of-activism",
+    "published": "2026-11-29T14:00:14+00:00"
   },
   {
-    "id": "8a18bfec6ab6e98de930c2a741ef00493c6c0433a5d87a72134f07e50684900b",
-    "source": "Al Jazeera",
-    "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
-    "summary": "A former economy minister has been detained, accused of financial crimes linked to Paraguay&#039;s collapsed Ueno Bank.",
-    "url": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
-    "published": "2026-11-28T19:17:10+00:00"
+    "id": "2118237ecd6edb5221610d68c6633ca0a25b197a03a7658af668bd0ae4c2477e",
+    "source": "The Guardian",
+    "title": "Angus Taylor urged to copy Victorian Liberals playbook to defeat federal Labor",
+    "summary": "<p>Liberal figures point to disciplined focus on unity and economic fears amid Labor concern that inflation a sore point for Albanese government</p><p>Beleaguered federal Liberals say Jess Wilson’s victory in Victoria provides a playbook for Angus Taylor at the next election, insisting a relentless focus on voters’ economic concerns and party competence is required to challenge a Labor party severely wounded.</p><p>Just as the Albanese government sought to <a href=\"https://www.theguardian.com/australia-news/2026/nov/29/looks-worse-today-federal-labor-insiders-warn-of-risk-to-albanese-after-disastrous-victorian-election-loss-ntwnfb\">come to terms</a> with a historic drubbing by voters in Victoria at the weekend, Coalition frontbenchers said they could harness voters’ anger at high inflation, rising unemployment to shake off poor polling and win the 2028 federal election.</p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/australia-news/2026/nov/30/angus-taylor-urged-to-copy-victorian-liberals-playbook-to-defeat-federal-labor",
+    "published": "2026-11-29T14:00:14+00:00"
   },
   {
-    "id": "c6ae9c3324e6e4802a0e7ba0cbcf981577c40c3b5e150c6f10a03d6ee6302755",
-    "source": "Al Jazeera",
-    "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
-    "summary": "Prime Ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
-    "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
-    "published": "2026-11-28T18:48:52+00:00"
+    "id": "cd3094e57d08da96d9197a1ffa94e5269f59dd5d7e0472318dc54bb1bbcaa203",
+    "source": "The Guardian",
+    "title": "Farmers and traditional owners form unlikely alliance to prevent NT becoming datacentre ‘dumping ground’",
+    "summary": "<p>Regional communities fear they will pay price of urban datacentre backlash, with proposals including a hyperscale campus 370km south of Katherine</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>New alliances are being formed between cattle farmers, traditional owners and other residents in the Northern Territory, an environment group has said, amid fears the territory will become a dumping ground for datacentres.</p><p>In July the NT’s business minister, Robyn Cahill, went viral in a clip where she claimed the territory’s groundwater needed to be used by datacentres to <a href=\"https://www.theguardian.com/australia-news/2026/jul/23/australia-politician-claims-northern-territory-water-could-flip-earths-magnetic-poles\">prevent the Earth’s magnetic poles from flipping</a>.</p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/australia-news/2026/nov/30/farmers-traditional-owners-alliance-nt-datacentres-ntwnfb",
+    "published": "2026-11-29T14:00:13+00:00"
+  },
+  {
+    "id": "f5fea7da3bc464e886b911872e22219615e9ef9e74707044fa1ab16d5d257eb3",
+    "source": "DW News",
+    "title": "Why are there so many systems for tracking inequality and deprivation?",
+    "summary": "President Donald Trump says US poverty is at a record low. Senator Bernie Sanders says it's a global disgrace. Statistics say they're both right. DW looks at how governments and global organizations track poverty.",
+    "url": "https://www.dw.com/en/why-are-there-so-many-systems-for-tracking-inequality-and-deprivation/a-80027986?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-11-29T13:51:00Z"
+  },
+  {
+    "id": "1bc2e94f9f2a867abc02767f4b03375346b00d5def2d1ba3532a68ef357dbdb0",
+    "source": "The Guardian",
+    "title": "Menopause hormone therapy prescriptions surge 141% as patients face shortages",
+    "summary": "<p>Driven partly by social media and changes to FDA warnings, some patients have struggled to find estrogen patches</p><p>Prescriptions for menopause hormone treatments have increased by 141%, according to a new study – and patients are struggling with shortages, especially of estrogen patches, across the country as social media influencers tout the medications and federal regulators remove black-box warnings.</p><p>“There definitely seems to be a surge in dispensing as well as demand,” said Dana Sarnak, a sexual and reproductive health researcher at Johns Hopkins University and lead author of the <a href=\"https://jamanetwork.com/journals/jama/article-abstract/2857044\">study</a> published in Jama last week. “It’s creating challenges for patients and adding to clinicians’ workload as they help patients locate supplies and consider alternatives.”</p> <a href=\"https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/society/2026/nov/29/menopause-hormone-therapy-estrogen-patches-surge-prescription-shortages",
+    "published": "2026-11-29T13:00:11+00:00"
+  },
+  {
+    "id": "afbfe855f62cfc993e448e9ef403f5b55fc996fa61753de88c6f6e55ab05c70d",
+    "source": "The Guardian",
+    "title": "Mamdani makes strides on criminal justice efforts – after criticism from the left",
+    "summary": "<p>New York City mayor ticks off campaign promises with new plans to close Rikers and disband notorious NYPD unit</p><p>When New York City’s mayor, Zohran Mamdani, <a href=\"https://www.theguardian.com/us-news/2026/nov/20/rikers-island-closure-plan-mamdani\">unveiled a plan</a> to close the city’s infamous Rikers Island jail last week, he spent much time thanking scores of officials, administrators and advocates, including with the Close Rikers campaign, a coalition that elevated long-running criticism of the abusive jail into a forceful demand that is now more than a decade old.</p><p>“Today is not possible without them,” Mamdani said. “New York City will close Rikers Island once and for all.”</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/29/mamdani-new-york-criminal-justice-reform\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/us-news/2026/nov/29/mamdani-new-york-criminal-justice-reform",
+    "published": "2026-11-29T13:00:10+00:00"
+  },
+  {
+    "id": "a768835e3bf88a8d543a1cb55ed7234ae6ca3b37b9dfd408cdee363b733c83e1",
+    "source": "The Guardian",
+    "title": "Top Maga figures lead new rightwing group seeking recruits for ‘cold civil war’",
+    "summary": "<p>American Ascent led by ex-Heritage Foundation staffer who resigned amid antisemitism claims and funded by megadonor linked to 2020 election plot</p><p>A new political nonprofit that aims to recruit “future statesmen” during what it calls America’s “cold civil war” is led by a former Heritage Foundation chief of staff who <a href=\"https://thehill.com/homenews/media/5586731-heritage-foundation-tucker-carlson-nick-fuentes-controversy/\">resigned amid antisemitism</a> allegations.</p><p>The group, called American Ascent, is chaired and funded by Thomas Klingenstein, a rightwing megadonor who also bankrolls the Claremont Institute, which played a prominent role in contesting the 2020 election.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/us-news/2026/nov/29/american-ascent-maga-heritage-foundation",
+    "published": "2026-11-29T12:00:09+00:00"
+  },
+  {
+    "id": "34a749946489de2e4c00ccae2e6c987ff28b770821d1df8596aa53d231ac0e1a",
+    "source": "UN News",
+    "title": "UN relief chief ‘outraged’ by killing of two MSF workers in Gaza clinic strike",
+    "summary": "UN Secretary-General António Guterres has expressed his shock and sadness following the killing of two Médecins Sans Frontières (MSF) staff members in an Israeli strike on one of the medical charity’s clinics in Gaza City on Friday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168896",
+    "published": "2026-11-29T12:00:00+00:00"
+  },
+  {
+    "id": "47c47f1467b865a8fbbb5d5825b1ffd89529687879e9821af8983e4de5052dc6",
+    "source": "UN News",
+    "title": "From Baltimore to Tajikistan: How a young innovator is taking on the global water crisis",
+    "summary": "In 2020, while volunteering at food and water distribution drives in the historic US city of Baltimore, Noemi Florea witnessed a crisis largely overlooked in one of the world’s wealthiest countries: entire communities lacked access to clean water.",
+    "url": "https://news.un.org/feed/view/en/story/2026/11/1168892",
+    "published": "2026-11-29T12:00:00+00:00"
+  },
+  {
+    "id": "79709eca2daeebb8c8cae1107716b9bb1e4512c1d40f846bed9f4ff6051cc033",
+    "source": "BBC World",
+    "title": "The Beach Boys co-founder Mike Love dies aged 85",
+    "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+    "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T10:50:34+00:00"
+  },
+  {
+    "id": "b40213c8f5805349fed541733dfd7fef350540a8e869a3caae718adcec273ddf",
+    "source": "The Guardian",
+    "title": "Spain voting in election that could put far right in power for first time since Franco",
+    "summary": "<p>Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox</p><p>Spaniards are voting in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy after the death of Gen Francisco<em><strong> </strong></em>Franco in 1975.</p><p>Although the next election was not due until summer next year, Spain’s socialist prime minister, Pedro Sánchez, called the vote in October after three rightwing and far-right parties voted down the emergency legislation that his government had proposed to address the <a href=\"https://www.theguardian.com/world/2026/sep/30/how-europes-housing-crisis-is-fuelling-a-new-movement\">country’s housing crisis</a>.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
+    "published": "2026-11-29T10:34:59+00:00"
+  },
+  {
+    "id": "9d13cd2bcc2b3a1cec074a537e08f91f5cc636004f3a7cde01455fccf964aa20",
+    "source": "The Guardian",
+    "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
+    "summary": "<p>Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe </p><p>The European Union has been urged by Estonia’s leader to ban Russians from taking part in sports events that he says are used by the Kremlin to “legitimise” its aggression.</p><p>Speaking to the Guardian, Estonia’s prime minister, Kristen Michal, said he was optimistic the EU would stop Russians from taking part in sports competitions under their national flag and symbols.</p> <a href=\"https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
+    "published": "2026-11-29T10:00:06+00:00"
+  },
+  {
+    "id": "38aea96b8706621ec14eb9bea2bbf0664b180ecbadd539d9e63fa0f42a2ff5cd",
+    "source": "BBC World",
+    "title": "Why Spain's election is so important",
+    "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+    "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T08:41:47+00:00"
+  },
+  {
+    "id": "d0a72d694aee94d47154cf34a285ee2b68e54ab3fbd671688968411275bd183e",
+    "source": "NPR World",
+    "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+    "summary": "A joint statement by their parties Sunday said they had discussed \"the formation of a national unity government,\" with \"both sides seeking to bridge the substantial differences between them.\"",
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government",
+    "published": "2026-11-29T06:46:08-05:00"
+  },
+  {
+    "id": "aae93de8559c412ec03915374396d929672a3f056f8cfac291c92be109bb58bc",
+    "source": "The Guardian",
+    "title": "Daniel Andrews, Jacinta Allan acknowledge ‘tough time for Labor’ – as it happened",
+    "summary": "<ul><li><p>Full report: <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results\">Victorian Coalition wins majority government as Labor suffers historic defeat</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update\">Victoria election live results: votes tracker, map and seat counts</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/how-victorian-labor-unravelled-2026-state-election-ben-carroll\">‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb\">Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/gallery/2026/nov/28/victoria-state-election-day-in-pictures\">Election winners and losers – in pictures</a></p></li><li><p>See all of our <a href=\"https://www.theguardian.com/australia-news/victoria-state-election-2026\">Victorian state election</a> coverage</p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p><strong>Ellen Sandell,</strong> the leader of the Victorian Greens, said the result was “quite extraordinary”, suggesting the party could be in contention to be the opposition.</p><p>“We have at least doubled our numbers and there are a whole host of seats that could still end up in the Greens column after more counting,” she told the ABC. “And, you know, potentially we could end up even being the opposition here in Victoria. And that’s because people really I think they really connected with our message of that politics should work for people, not just big profit and care and compassion over cruelty.”</p><p>Whether the Greens are the official opposition or not, we will be the real progressive alternative and opposition that Victorians deserve … The Greens are the ones who will be the real progressive opposition here in Victoria.</p> <a href=\"https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/australia-news/live/2026/nov/29/victorian-election-live-results-updates-premier-jess-wilson-ben-carroll-liberals-one-nation-2026-votes-latest-news-ntwnfb",
+    "published": "2026-11-29T06:39:26+00:00"
+  },
+  {
+    "id": "544fd5bdeae19a460a17ff24fe1e2743d063019af9ec8350145c151ef3697b4d",
+    "source": "NPR World",
+    "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+    "summary": "Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia's defenses amid relentless attacks by Yemen's Iran-backed Houthi rebels.",
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks",
+    "published": "2026-11-29T06:29:44-05:00"
+  },
+  {
+    "id": "16811b85117e66cee0ade81595bf95594536b7caa7226bf2e6038eb740e32353",
+    "source": "The Guardian",
+    "title": "‘Spent nothing and got nothing’: One Nation candidates question Victorian election campaign strategy",
+    "summary": "<p>Candidates and campaigners ask whether party did all it could to secure expected number of lower house seats given surge in statewide primary vote</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update\">Live votes tracker, map and seat counts</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Victorian One Nation candidates and campaigners have questioned whether the party did everything it could to secure the number of lower house seats they expected given a statewide primary vote of about 20%.</p><p>One Nation was projected to have secured two lower house seats but has been hurt by Labor’s poor performance in traditionally safe seats, where Labor fell to third place with preferences flowing to the Liberals.</p><p><strong><a href=\"https://www.theguardian.com/australia-news/2026/aug/28/politics-really-newsletter-guardian-australia-free-best-daily-auspol-email-subscribe?CMP=copyembed\">Sign up for Guardian Australia’s Politics, really newsletter here</a></strong></p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/australia-news/2026/nov/29/one-nation-candidates-question-victorian-election-campaign-strategy-pauline-hanson-barnaby-joyce-ntwnfb",
+    "published": "2026-11-29T06:15:54+00:00"
+  },
+  {
+    "id": "29537421cb1631c0b11457c8c1c6b9ffff073d2dc10425c0a4b5d68222256089",
+    "source": "BBC World",
+    "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+    "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
+    "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T05:44:25+00:00"
+  },
+  {
+    "id": "49d91d154c9a4b670e68c67ffae226b516731c68082b3eeded0bcaeaa4996771",
+    "source": "NPR World",
+    "title": "Spaniards vote in contentious election that could see far-right gains",
+    "summary": "Embattled left-wing Prime Minister Pedro Sánchez is fighting for his political survival.",
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+    "published": "2026-11-29T04:38:16-05:00"
+  },
+  {
+    "id": "c0da4664392e0f5dc579dc80c1df9d0a3def5de25fb5234c9241fb641618743e",
+    "source": "The Guardian",
+    "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+    "summary": "<p>The 81-year-old former leader is facing charges at the International Criminal Court related to his ‘war on drugs’, which killed thousands</p><p><a href=\"https://www.theguardian.com/world/rodrigo-duterte\">Rodrigo Duterte</a> will on Monday become the first Asian leader to go on trial at the international criminal court (ICC), with the former president of the Philippines facing charges of crimes against humanity for his “war on drugs” that killed thousands.</p><p>The 81-year-old, who once <a href=\"https://www.theguardian.com/world/2016/sep/30/rodrigo-duterte-vows-to-kill-3-million-drug-addicts-and-likens-himself-to-hitler\">said</a> he would be “happy to slaughter” millions of drug addicts, has been awaiting trial in a detention cell in the Netherlands after being dramatically <a href=\"https://www.theguardian.com/world/2025/mar/11/rodrigo-duterte-arrest-manila-former-philippines-president-war-on-drugs-ntwnfb\">arrested in Manila last year</a> and flown to The Hague on a chartered jet.</p> <a href=\"https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs",
+    "published": "2026-11-29T04:00:04+00:00"
+  },
+  {
+    "id": "8707fbef11199b0b9e9ea60e80e95deeeba407e528039d7e7ee3911501bcd2ea",
+    "source": "BBC World",
+    "title": "Google halts 'illegal construction' of Belgian AI data centre",
+    "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+    "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T02:28:05+00:00"
+  },
+  {
+    "id": "67d2b7ab9c5749dc330ef5e10070035dd4075a0a3ef246985296558ee57f35af",
+    "source": "BBC World",
+    "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+    "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+    "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T02:17:31+00:00"
+  },
+  {
+    "id": "54ec637ea850fda0a024864f27903f5b6adc92982d0f0857932aa637463da6c6",
+    "source": "BBC World",
+    "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
+    "summary": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
+    "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T02:00:28+00:00"
+  },
+  {
+    "id": "7bcb43d2c51ea9d49277b3d0f214c9eadc7160d26570a56f34f0fbb5c2df3b73",
+    "source": "The Guardian",
+    "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+    "summary": "<p>DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing</p><p>Taiwan’s ruling party secured its best result in a decade in Saturday’s <a href=\"https://www.theguardian.com/world/2026/nov/27/threat-from-china-looms-large-over-taiwan-local-elections\">local elections</a>, doubling the number of constituencies it controls, in an outcome expected to anger Beijing.</p><p>The Democratic Progressive party (DPP) won 10 of Taiwan’s 22 mayoral and county magistrate races, up from five in its disastrous showing in the last local elections four years ago.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
+    "published": "2026-11-29T01:41:18+00:00"
+  },
+  {
+    "id": "7e859990d8b817477729357af92bb364984d732da7a4c2e787dec904f3eaa045",
+    "source": "BBC World",
+    "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+    "summary": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
+    "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T00:58:01+00:00"
+  },
+  {
+    "id": "d65d3fd3e4555177d393d4bb76efa8c03663463e9d2d1d61b0f0f77d9ca5e130",
+    "source": "BBC World",
+    "title": "Watch: Flight aborts landing at LAX due to earthquake",
+    "summary": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+    "url": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T00:15:37+00:00"
+  },
+  {
+    "id": "540ef57313c7e3b7683ee8e98f3d11c55992df090cd03ff63834d995b9a30986",
+    "source": "BBC World",
+    "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+    "summary": "Plans to change the triple lock have become some of the most controversial government proposals in recent times.",
+    "url": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-29T00:01:11+00:00"
+  },
+  {
+    "id": "3e3eb4501096b6223785547e74d9a72f8c5412cfd9e8130f19bda0adb65a0ce4",
+    "source": "BBC World",
+    "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+    "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+    "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T23:14:55+00:00"
+  },
+  {
+    "id": "4de8d8258c608ac9109f02e64bf27edbe6e77e7b1785da62f8273e6881532d7b",
+    "source": "The Guardian",
+    "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+    "summary": "<p>Flooding comes after weeks of downpours that have killed at least 34 in Ecuador, as forecasters warn of more rain</p><p>Rivers overflowed across northern Peru and coastal Ecuador on Saturday, prompting water rescues, evacuations and road closures as relentless storms dumped rain on the region.</p><p>The increased flooding, which stretched along the Pacific coast from Ecuador’s border with Colombia into northern Peru, came after weeks of heavy rain fuelled by a particularly powerful El Niño.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+    "published": "2026-11-28T21:47:53+00:00"
+  },
+  {
+    "id": "dce7931f642831859d6ef3a6e85bdb25b38037bb65d5123bb8e3832ae1cf737c",
+    "source": "The Guardian",
+    "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+    "summary": "<p>Bombings of Moe Bye wedding venue in north-east and Mrauk-U market in west add to huge toll of brutal civil war</p><p>At least 30 people were killed in Myanmar military airstrikes on Saturday, witnesses said, as the death toll from bombings mounted in the week after an international court found the state had committed genocide.</p><p>A strike on a wedding venue in Moe Bye district in the north-east killed about 20 people. Witness video, which AFP was not able to verify independently, showed bloodied victims being taken away for treatment.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens",
+    "published": "2026-11-28T21:40:35+00:00"
+  },
+  {
+    "id": "4b58b1108ce0ef72b039351cf4ba35d99ddc9f58f37c4a3db8921aec8de61a16",
+    "source": "BBC World",
+    "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+    "summary": "Francesca Albanese, an outspoken critic of Israel's conduct in Gaza, was set to receive an honorary university doctorate, but was stopped at the airport.",
+    "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T20:57:51+00:00"
+  },
+  {
+    "id": "05e9c2a7e3db19545333e553d381c98cf2899b8d0304b57e2a55f1407ff6795c",
+    "source": "The Guardian",
+    "title": "School explosion in eastern Afghanistan kills 10 and wounds 110",
+    "summary": "<p>Most victims children after blast outside Asadabad that local official blames on negligence at nearby mining depot</p><p>An explosion at a primary and middle school in the eastern Afghan province of Kunar on Saturday killed 10 people and wounded another 110, most of them children, officials said, adding that the blast appeared to have originated in a neighbouring depot for explosives.</p><p>Kunar’s culture and information director, Sami ul Haq Bayan, said initial information indicated the blast at the school on the outskirts of the provincial capital, Asadabad, happened due to negligence at the depot storing explosives belonging to mining companies. An investigation into the incident was under way, he said.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/nov/28/school-explosion-in-eastern-afghanistan-kills-10-and-wounds-110",
+    "published": "2026-11-28T20:40:49+00:00"
+  },
+  {
+    "id": "9f74dc15fd75ee20919b79bf10041bcb4ae9a9d0d147dbd23bf6c128d3aed4e4",
+    "source": "BBC World",
+    "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+    "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+    "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+    "published": "2026-11-28T19:54:16+00:00"
   },
   {
     "id": "c9b1a173bd49967199e6b953798268d4de6cbf52e9d8c39e0c061da7d59f22c9",
@@ -40,30 +616,6 @@
     "published": "2026-11-28T18:44:41+00:00"
   },
   {
-    "id": "b5d54d8e22d828ef91457c2e7575617975e2cb8db222fc6a45414e4085f112a3",
-    "source": "The Guardian",
-    "title": "Magnitude 5 earthquake hits Los Angeles area",
-    "summary": "<p>Fire department goes into earthquake mode and deploys teams from 106 stations to examine buildings for damage</p><p>A magnitude 5 earthquake hit the area of Manhattan Beach, <a href=\"https://www.theguardian.com/us-news/california\">California</a>, on Saturday morning, according to the United States Geological Survey (USGS). There were no immediate reports of injuries or damage.</p><p>The <a href=\"https://www.theguardian.com/us-news/los-angeles\">Los Angeles</a> fire department went into earthquake mode, deploying personnel from 106 neighborhood fire stations to examine infrastructure for damages. No injuries or structural damage had been reported, the department said in an alert.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
-    "published": "2026-11-28T18:29:42+00:00"
-  },
-  {
-    "id": "7da2bef5ce71c0c2ef6d50fccbdcbfede49662c755cd768aaa046e57dd256d51",
-    "source": "Al Jazeera",
-    "title": "US civil rights group challenges ICE subpoenas as attack on speech",
-    "summary": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.",
-    "url": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
-    "published": "2026-11-28T18:27:22+00:00"
-  },
-  {
-    "id": "8c6c206da28d3e8eafeafee98d88ff65ba76e2dcabe1216d6ba1f81e6d4b3fe0",
-    "source": "Al Jazeera",
-    "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-    "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
-    "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-    "published": "2026-11-28T18:06:10+00:00"
-  },
-  {
     "id": "7642d2da0cab337b31a980c358bfcdb554ab1d063fe841e84f911b9bba53ab51",
     "source": "BBC World",
     "title": "Argentina's bid to stop Falklands oil drilling rejected",
@@ -72,68 +624,20 @@
     "published": "2026-11-28T18:01:05+00:00"
   },
   {
-    "id": "7bcb43d2c51ea9d49277b3d0f214c9eadc7160d26570a56f34f0fbb5c2df3b73",
-    "source": "The Guardian",
-    "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
-    "summary": "<p>DPP nearly doubles number of constituencies it controls, with outcome expected to anger Beijing</p><p>Taiwan’s ruling party secured its best result in a decade in Saturday’s <a href=\"https://www.theguardian.com/world/2026/nov/27/threat-from-china-looms-large-over-taiwan-local-elections\">local elections</a>, doubling the number of constituencies it controls, in an outcome expected to anger Beijing.</p><p>The Democratic Progressive party (DPP) won 10 of Taiwan’s 22 mayoral and county magistrate races, up from five in its disastrous showing in the last local elections four years ago.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china",
-    "published": "2026-11-28T17:39:53+00:00"
+    "id": "55d471376c576729df61882a168a44f206926b5bfbc53f30b55b9e73655f4fa4",
+    "source": "NPR World",
+    "title": "Why Spain's upcoming election matters to the world",
+    "summary": "Spaniards go to the polls on Sunday in one of most contested – and polarized – elections in recent memory.",
+    "url": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world",
+    "published": "2026-11-28T17:31:17-05:00"
   },
   {
-    "id": "d7060e2d73866e0f0aacb403ce12c60c9ded2cf81d2879fba639760000c67b47",
-    "source": "Al Jazeera",
-    "title": "Dozens reported killed in series of Myanmar air attacks",
-    "summary": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
-    "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-    "published": "2026-11-28T17:29:28+00:00"
-  },
-  {
-    "id": "c947fbc15042f5779ecd5b2a29fee877ac2551fdd1c85a51d2cd5450ee5ed439",
-    "source": "The Guardian",
-    "title": "Counter-terrorism police watching far-right group who pose as security guards",
-    "summary": "<p>Exclusive: Members of British Security UK being monitored after 12 people were arrested over ‘potential serious threat’ to Muslim event</p><p>Counter-terrorism police are monitoring a far-right group whose members pose as security guards and which has threatened to disrupt a Muslim event, the Guardian can reveal.</p><p>Sources in counter-terrorism policing confirmed to the Guardian that members of British Security UK were being monitored, with two on bail for public order offences.</p> <a href=\"https://www.theguardian.com/uk-news/2026/nov/28/counter-terrorism-police-watching-far-right-group-who-pose-as-security-guards-british-security-uk\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/uk-news/2026/nov/28/counter-terrorism-police-watching-far-right-group-who-pose-as-security-guards-british-security-uk",
-    "published": "2026-11-28T17:13:13+00:00"
-  },
-  {
-    "id": "db367a35fb282de990d79d8b91a9da8ebd558442199c1fb5abdedb11a21b6df7",
-    "source": "The Guardian",
-    "title": "Google told to cease building Belgian datacentre over lack of planning permit",
-    "summary": "<p>Greenpeace report shows US tech firm has continued construction despite a planning appeal being unresolved</p><p>Belgian authorities have ordered Google to halt construction work on a large datacentre in the south of the country because the US tech firm’s requests to modify the original terms of the planning permission did not have approval.</p><p>“Inspectors visited the site and observed that the building was almost finished, with the structural work completed, even though the permit had been refused,” Raphaël Stokis, a Wallonia regional official, <a href=\"https://www.rtbf.be/article/google-interrompt-les-travaux-de-son-second-data-center-sur-le-chantier-de-farciennes-aiseau-presles-11821782\">told the public broadcaster RTBF</a>.</p> <a href=\"https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/nov/27/belgian-authorities-order-google-to-halt-datacentre-construction-over-lack-of-permits",
-    "published": "2026-11-28T17:09:41+00:00"
-  },
-  {
-    "id": "19de9549fd4b05980d6e84d33b0d495b81cc6a39e6e5e5a7405efbd0c1a1183e",
-    "source": "Al Jazeera",
-    "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
-    "summary": "Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.",
-    "url": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
-    "published": "2026-11-28T17:07:44+00:00"
-  },
-  {
-    "id": "de72e312a6c364fca4f2ad0facca6f7cdae9d9db49b8d80d898286ca55b34f42",
-    "source": "Al Jazeera",
-    "title": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
-    "summary": "Luka Doncic shoved by fan, security intervenes following wristband toss after San Antonio Spurs game with LA Lakers.",
-    "url": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
-    "published": "2026-11-28T17:05:47+00:00"
-  },
-  {
-    "id": "ab5e733c12ce348d7cc31192f7a8ff26cac1a3a96f300b42c1da159d282596de",
-    "source": "Al Jazeera",
-    "title": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
-    "summary": "Mauricio Pochettino endures a nightmare Old Trafford debut as Brentford leave United in Premier League relegation zone.",
-    "url": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
-    "published": "2026-11-28T17:00:58+00:00"
-  },
-  {
-    "id": "ba92c31ac9513c980c432819d39fa931fa7218ad8f30c3bf054d561a620e2dff",
-    "source": "The Guardian",
-    "title": "Watchdog to investigate police after woman dies in Staffordshire car crash after pursuit",
-    "summary": "<p>Police force reported itself to IOPC after Seat Ibiza involved in collision with Vauxhall Astra in Hednesford</p><p>Two police forces are being investigated after a 21-year-old woman was killed when the car she was travelling in crashed after a pursuit.</p><p>The Independent Office for Police Conduct said it was investigating Staffordshire police and West Mercia police after the collision between a Seat Ibiza and Vauxhall Astra in Hednesford in the West Midlands on Friday night.</p> <a href=\"https://www.theguardian.com/uk-news/2026/nov/28/woman-21-killed-car-crash-staffordshire-police-pursuit\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/uk-news/2026/nov/28/woman-21-killed-car-crash-staffordshire-police-pursuit",
-    "published": "2026-11-28T16:58:03+00:00"
+    "id": "d12a3b811f92da25a127f2da8231a4d2ae9a59c0e2cffda84764cd982c81ccdf",
+    "source": "NPR World",
+    "title": "Taiwan's local elections could have big impact on geopolitics across the region",
+    "summary": "While bread-and-butter issues dominated Taiwan's mid-term elections, the results will test the disputed island's political landscape ahead of its crucial presidential race in 2028.",
+    "url": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region",
+    "published": "2026-11-28T17:24:42-05:00"
   },
   {
     "id": "f4acbbbda738b3bd5f84c1662d1fbbff46fdd8a5094cc5212bb374e5eecafe8c",
@@ -142,22 +646,6 @@
     "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
     "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
     "published": "2026-11-28T16:53:20+00:00"
-  },
-  {
-    "id": "328045be054eb5336c4c35ea4e2f38f5192dc24b4bf2f6133858f7b5fb3d2640",
-    "source": "Al Jazeera",
-    "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
-    "summary": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
-    "url": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
-    "published": "2026-11-28T16:43:01+00:00"
-  },
-  {
-    "id": "3bedfc9c4f0458ad3078df0b55adb3f28dbf1e9e49758bd709555359d26f1943",
-    "source": "The Guardian",
-    "title": "EPA finds no elevated lead levels in drinking water following Iowa explosion",
-    "summary": "<p>US army detonated lead azide earlier this week to prevent uncontrolled explosion of toxic bomb-making material</p><p>There are no indications of elevated lead levels in <a href=\"https://www.theguardian.com/us-news/iowa\">Iowa</a>’s drinking water following the detonation of the nation’s entire stockpile of lead azide, a chemical used to make explosives, the <a href=\"https://www.epa.gov/newsreleases/epa-releases-initial-water-source-lab-results-indicating-wednesdays-controlled\">Environmental Protection Agency (EPA) said on Saturday.</a></p><p>On 25 November, military explosive experts detonated degraded lead azide at the Iowa army ammunition plant in Middletown, Iowa.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/us-news/2026/nov/28/iowa-explosion-lead-levels-water-epa",
-    "published": "2026-11-28T16:42:51+00:00"
   },
   {
     "id": "776f6dea0328e2d7c613807ba02ee6c0cbfd713e4bc6afafb6eb1252cfb95c59",
@@ -176,78 +664,6 @@
     "published": "2026-11-28T16:00:44+00:00"
   },
   {
-    "id": "d7f31d7f03774a97fd1fd99fa991111cf5cb3783e06f92b1be88814c9311c0ee",
-    "source": "The Guardian",
-    "title": "Judges ‘should always’ tell jurors to disregard rape myths, new guidance for England and Wales says",
-    "summary": "<p>Update to Crown Court Compendium comes after criticism of defence in Russell Brand’s trial</p><p>Judges have been told they “should always” inform juries to disregard rape myths in trials, as the official guidance was strengthened after criticism of the defence in Russell Brand’s trial.</p><p>The handbook for judges, which applies to England and Wales, was updated on Tuesday, and told them that a warning to jurors was “important and necessary”.</p> <a href=\"https://www.theguardian.com/law/2026/nov/28/judges-updated-guidance-rape-myths-jurors-trials\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/law/2026/nov/28/judges-updated-guidance-rape-myths-jurors-trials",
-    "published": "2026-11-28T16:00:43+00:00"
-  },
-  {
-    "id": "1b048277ea5c615debd12374828822bc20bd8c279e8185d4d1870a279f1f5879",
-    "source": "Al Jazeera",
-    "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-    "summary": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-    "published": "2026-11-28T15:59:08+00:00"
-  },
-  {
-    "id": "5c7fc2445ad5274ad9336cb2bcb4355286cfa32eed74d455cfb38cfdbcf6859d",
-    "source": "Al Jazeera",
-    "title": "Mo Salah’s red bus blunder leaves players amused",
-    "summary": "After beating CSKA Sofia in Bulgaria, Trabzonspor winger Mohamed Salah accidentally boarded the wrong team’s red bus.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_mo-salah-gets-on-wrong-team-bus-281126?traffic_source=rss",
-    "published": "2026-11-28T15:47:31+00:00"
-  },
-  {
-    "id": "42507e7be15044207ff45a783d049111e031656a306743ec46f98db9efa655b8",
-    "source": "Al Jazeera",
-    "title": "Arsenal vs Manchester City: Premier League – teams, prediction, lineups",
-    "summary": "Al Jazeera takes a closer look at the early season title showdown as EPL holders and leaders Arsenal host Man City.",
-    "url": "https://www.aljazeera.com/sports/2026/11/28/arsenal-vs-manchester-city-premier-league-teams-prediction-lineups?traffic_source=rss",
-    "published": "2026-11-28T15:37:38+00:00"
-  },
-  {
-    "id": "9043958d03c7254f49ca447046004c30908f15d4dedda53bcc70c3392d20e4e4",
-    "source": "Al Jazeera",
-    "title": "US environmental agency says no rise in contamination after Iowa detonation",
-    "summary": "US Army blew up five tonnes of dangerous outdated lead azide used to make munitions.",
-    "url": "https://www.aljazeera.com/news/2026/11/28/us-environmental-agency-says-no-rise-in-contamination-after-iowa-detonation?traffic_source=rss",
-    "published": "2026-11-28T15:22:35+00:00"
-  },
-  {
-    "id": "e01629c34664153f5a147e0bacd2de53d2d7cad8c644a855f18b1434dbfc99d3",
-    "source": "The Guardian",
-    "title": "Storms clear for first ever postponed Macy’s Thanksgiving Day parade",
-    "summary": "<p>New York tradition kicked off two days late as east coast still recovering from power outages and travel disruptions</p><p>The rescheduled Macy’s Thanksgiving Day parade kicked off on Saturday in <a href=\"https://www.theguardian.com/us-news/new-york\">New York City</a> after <a href=\"https://www.theguardian.com/us-news/2026/nov/27/heavy-rain-wind-flooding-us-thanksgiving\">severe storms</a> brought heavy rain, winds and flooding that disrupted travel across the country.</p><p>Bands scheduled to perform in New York rallied to adjust their schedules, hotel stays and travel after the parade was postponed for the first time in its 100-year history.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/us-news/2026/nov/28/macys-thanksgiving-parade-new-york",
-    "published": "2026-11-28T15:20:13+00:00"
-  },
-  {
-    "id": "1ed95635f72b022713d4f809ea061c11f3bf09eb97ff0fba1a263f99e52b493b",
-    "source": "Al Jazeera",
-    "title": "Violence erupts at anti-government protests in Albania",
-    "summary": "Violence erupts at anti-government protests in Albania",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/violence-erupts-at-anti-government-protests-in-albania?traffic_source=rss",
-    "published": "2026-11-28T14:57:51+00:00"
-  },
-  {
-    "id": "32746744060b247b7753cb2f6581a36b06e74d2cc19c4cbd08a5c455da5c7534",
-    "source": "The Guardian",
-    "title": "Police make 33 arrests as part of child sexual abuse inquiry in Southampton",
-    "summary": "<p>One man due to be sentenced in January after pleading guilty to sexually assaulting 17-year-old girl</p><p>Police investigating claims of widespread sexual abuse of children in Southampton have arrested more than 30 people.</p><p>One man is due to be sentenced in January after pleading guilty to sexually assaulting a 17-year-old girl, while another man will stand trial next month charged with raping a 15-year-old.</p> <a href=\"https://www.theguardian.com/uk-news/2026/nov/28/child-sexual-abuse-investigation-southampton\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/uk-news/2026/nov/28/child-sexual-abuse-investigation-southampton",
-    "published": "2026-11-28T14:55:46+00:00"
-  },
-  {
-    "id": "d21b1cf6659b7a496bb6780ad79432e7d43b15c892f8ac9b4818ea5d5acd40c0",
-    "source": "Al Jazeera",
-    "title": "Albania police, protesters clash as thousands rally against the government",
-    "summary": "Protests are the latest in a long series of antigovernment demonstrations demanding the resignation of PM Edi Rama.",
-    "url": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government?traffic_source=rss",
-    "published": "2026-11-28T14:50:01+00:00"
-  },
-  {
     "id": "7479e0f80cfc2f0eb8fd8b5f243cfe137588e808878091311a37cc200a3c29a0",
     "source": "BBC World",
     "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
@@ -256,76 +672,12 @@
     "published": "2026-11-28T14:10:01+00:00"
   },
   {
-    "id": "2f05e24f1ba00d3f711a1bff508acd748e21e403505aabdfcc9bb81a013ef055",
-    "source": "The Guardian",
-    "title": "US regulators eye kratom as overdose deaths mount",
-    "summary": "<p>Kratom advocates say a ‘critical distinction’ should be made between natural and chemically enhanced versions of drug</p><p>The US government is paying more attention to kratom after the apparent overdose deaths of young people, but advocates say the synthetic drug hurting people is not the same as the supplement and users should be aware of the difference.</p><p>But chemical dependency specialists and law enforcement figures warn that the distinction may not be enough to curb an increasing number of fatalities and treatment center admissions for synthetic and semisynthetic kratom derivatives rather than natural kratom leaf.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/28/kratom-synthetic-drug-overdoses-addiction-regulators\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/us-news/2026/nov/28/kratom-synthetic-drug-overdoses-addiction-regulators",
-    "published": "2026-11-28T14:00:41+00:00"
-  },
-  {
-    "id": "148058d0402e39d7ed24ecdd86b4388cbe79e9842d1c2fa65d2c296549880a3b",
-    "source": "Al Jazeera",
-    "title": "Iran points to Europe’s war role after Italians killed in Kuwait strike",
-    "summary": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
-    "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
-    "published": "2026-11-28T13:42:53+00:00"
-  },
-  {
-    "id": "b1945c0ae5ffdca3a1109ca2964ffaf3442e154aad4e1c9601ad006dfafb70d8",
-    "source": "Al Jazeera",
-    "title": "Putin unveils new nuclear submarine",
-    "summary": "Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
-    "published": "2026-11-28T13:32:51+00:00"
-  },
-  {
-    "id": "ca4aa2a087e8dca05876855bccf88b3a8c7a7e0780ffa43c3236314a8223fbef",
-    "source": "The Guardian",
-    "title": "Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making",
-    "summary": "<p>Labor faces possibility of relegation to crossbench as Coalition claims majority government and Greens celebrate ‘wild’ success</p><ul><li><p>Full report: <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results\">Victorian Coalition wins majority government as Labor suffers historic defeat</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/how-victorian-labor-unravelled-2026-state-election-ben-carroll\">‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update\">Victoria election live results: votes tracker, map and seat counts</a></p></li></ul><p>It is difficult to overstate how far the Victorian Coalition has come.</p><p>In the days after Christmas 2024, Brad Battin toppled John Pesutto as Liberal leader after a court found the Hawthorn MP defamed his colleague. A million-dollar loan by the party to Pesutto to help cover his legal costs also ended up in court. Battin lasted less than a year before his leadership also came undone and he was replaced by <a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/oct/31/who-is-jess-wilson-mp-victoria-election-2026-liberal-leader-profile-interview-ntwnfb\">Jess Wilson </a>in November 2025.</p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb",
-    "published": "2026-11-28T13:31:11+00:00"
-  },
-  {
-    "id": "1cdb20932f38d0e8149adee84daeb9f60fab6922c2acfef814fc8a1807ed1bad",
-    "source": "Al Jazeera",
-    "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
-    "summary": "An international tribunal refuses Buenos Aires&#039;s application, giving the green light to the project off the disputed region.",
-    "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands?traffic_source=rss",
-    "published": "2026-11-28T13:24:24+00:00"
-  },
-  {
     "id": "4a5a0790d467e2db341d0fd76a815ac86ad46e40702fd8da84f254ac3274bd64",
     "source": "The Guardian",
     "title": "Argentina fails to block oil drilling off Falkland Islands",
     "summary": "<p>UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling</p><p>The UK has called on Argentina to stop its economic warfare on the Falkland islands after Buenos Aires failed in a legal attempt to terminate an offshore oil project vital to the future of the British overseas territory.</p><p>An application by the South American country for suspension of the Sea Lion project was rejected on Saturday by the international tribunal for the law of the sea (Itlos) on the grounds that the issue lay outside its jurisdiction.</p> <a href=\"https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal\">Continue reading...</a>",
     "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
     "published": "2026-11-28T13:22:10+00:00"
-  },
-  {
-    "id": "36cbfb552141d3ba1271265d6b53fa8ff3ca970420588a97096d2a31a5a57592",
-    "source": "Al Jazeera",
-    "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
-    "summary": "A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.",
-    "url": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
-    "published": "2026-11-28T13:12:56+00:00"
-  },
-  {
-    "id": "3da97a0727a3bad39be0ea8fba5eee86b252e44f8aa2879d8463cdf01a0d53ee",
-    "source": "The Guardian",
-    "title": "Victorian election 2026: Coalition wins majority government as Labor suffers historic defeat",
-    "summary": "<p>Jess Wilson to become state’s first popularly elected female premier as Ben Carroll loses seat in 2026 state election, and Greens and One Nation surge</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update\">Victoria election live results: votes tracker, map and seat counts</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/how-victorian-labor-unravelled-2026-state-election-ben-carroll\">‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government</a></p></li><li><p>See all of our <a href=\"https://www.theguardian.com/australia-news/victoria-state-election-2026\">Victorian state election</a> coverage</p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Victorian Labor has suffered a historic defeat, ending 12 years of government, with the Coalition winning a majority and the Greens securing a record number of seats.</p><p>One Nation was on course to win more than 20% of the primary vote, but struggled to pick up lower house seats on a night when huge swings and three- or even four-party contests in many electorates made preference flows difficult to calculate.</p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results",
-    "published": "2026-11-28T13:06:42+00:00"
-  },
-  {
-    "id": "e8fd624eb0388d1ab3dfae50d6f9b6185570ad2571f41830c7e573149efef8d0",
-    "source": "Al Jazeera",
-    "title": "Norse Atlantic ends flights: How Iran war continues to batter aviation",
-    "summary": "The Norwegian budget carrier is the latest airline to fold under fuel costs driven by the Strait of Hormuz crisis.",
-    "url": "https://www.aljazeera.com/news/2026/11/28/norse-atlantic-ends-flights-how-iran-war-continues-to-batter-aviation?traffic_source=rss",
-    "published": "2026-11-28T12:56:53+00:00"
   },
   {
     "id": "330fcf74332fde0b909534531a631cd3f8bb108cce590e57f05839ca4003b11e",
@@ -344,30 +696,6 @@
     "published": "2026-11-28T12:52:00Z"
   },
   {
-    "id": "f75cb2f04dd4ef578a7681457e6813b4458ec7d3fcfdf6eb5436b29170ce4d71",
-    "source": "The Guardian",
-    "title": "Wilson vows to ‘bring back hope’ after historic victory in Vic election – as it happened",
-    "summary": "<p>This blog is now closed.</p><ul><li><p>Full report: <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-winner-announced-who-won-poll-win-coalition-labor-victorian-state-results\">Victorian Coalition wins majority government as Labor suffers historic defeat</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/ng-interactive/2026/nov/28/victorian-election-results-2026-live-tracker-victoria-state-poll-who-won-is-winning-votes-count-map-seats-latest-update\">Victoria election live results: votes tracker, map and seat counts</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/how-victorian-labor-unravelled-2026-state-election-ben-carroll\">‘Worse than anyone feared’: how Victorian Labor unravelled after 12 years in government</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-coalition-rise-victorian-labor-collapse-election-2026-ntwnfb\">Jess Wilson’s rapid rise is hard to believe - but Victorian Labor’s collapse has been years in the making</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/gallery/2026/nov/28/victoria-state-election-day-in-pictures\">Election winners and losers – in pictures</a></p></li><li><p>See all of our <a href=\"https://www.theguardian.com/australia-news/victoria-state-election-2026\">Victorian state election</a> coverage</p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p><strong>Federal politicians largely absent from state election</strong></p><p>Just following on from the last post, it is notable that the prime minister, <strong>Anthony Albanese</strong>, did not do a press conference with the state premier, <strong>Ben Carroll</strong>, during the campaign, and the federal Liberal leader, <strong>Angus Taylor</strong>, did just one press conference with his state counterpart, <strong>Jess Wilson</strong>, during the campaign.</p><p>I give a shoutout to all those Labor party workers who are handing out how-to-votes, the candidates who are working their guts out, but they know that it’s going to be very, very tough.</p><p>And we know that this election campaign has been dominated by really the sorts of issues that you get when a government’s been in for more than 10 years.</p> <a href=\"https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb",
-    "published": "2026-11-28T12:38:46+00:00"
-  },
-  {
-    "id": "8561db125bf311ff24a4eea0e429ab17a8394c8be734ee10d5e7a775cc2be5a5",
-    "source": "Al Jazeera",
-    "title": "Taiwan opposition party wins re-election in Taipei mayoral race",
-    "summary": "Voters across Taiwan have cast ballots for mayors, council members and other local leaders.",
-    "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race?traffic_source=rss",
-    "published": "2026-11-28T12:36:19+00:00"
-  },
-  {
-    "id": "d9e230d052ddb285271e45c20e7b410734e4714410c4ebc8e7a5fcde98e99dd7",
-    "source": "Al Jazeera",
-    "title": "Tarantulas, scorpions and more found in luggage at Peru airport",
-    "summary": "Tarantulas, scorpions and more found in luggage at Peru airport",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/tarantulas-scorpions-and-more-found-in-luggage-at-peru-airport?traffic_source=rss",
-    "published": "2026-11-28T12:21:52+00:00"
-  },
-  {
     "id": "a34c4236bcf75c85cc82e0ed533d20a659729880a6cbe4fdd962a3cb5a0f1db8",
     "source": "The Guardian",
     "title": "Two Médecins Sans Frontières staff killed by Israeli strike in Gaza, charity says",
@@ -382,22 +710,6 @@
     "summary": "SpaceX is seeking approval to launch a million satellites into orbit to build AI data centers in space. Experts are skeptical, citing many unanswered questions. At the top of the list: Who owns the sky?",
     "url": "https://www.dw.com/en/ai-data-centers-in-space-millions-of-satellites-and-so-many-unknowns/a-80080166?maca=en-rss-en-world-4025-rdf",
     "published": "2026-11-28T12:09:00Z"
-  },
-  {
-    "id": "7bbdd8e63937fa27f306457012d760c2701722b81dba51ceec3c0ad4964968c4",
-    "source": "Al Jazeera",
-    "title": "Manchester United 0-4 Brentford: Premier League – as it happened",
-    "summary": "Updates with reaction and interview coverage from our live text commentary stream of Mauricio Pochettino&#039;s home debut.",
-    "url": "https://www.aljazeera.com/sports/liveblog/2026/11/28/manchester-united-vs-brentford-live-premier-league?traffic_source=rss",
-    "published": "2026-11-28T12:06:46+00:00"
-  },
-  {
-    "id": "78d4406c5a4620505247c3f357cba79b7151b10d6f735ff74d872f0029fd2ba7",
-    "source": "The Guardian",
-    "title": "Deal with Epstein lawyer and accountant could block victims’ other claims, experts warn",
-    "summary": "<p>Concern that settlement to resolve suit against pair may stymie legal claims that involve child sexual abuse material</p><p>As the clock ticks toward final settlement for a sex-trafficking-related lawsuit against <a href=\"https://www.theguardian.com/us-news/jeffrey-epstein\">Jeffrey Epstein</a>’s accountant and attorney, some experts are expressing concern that the agreement might stymie survivors’ search for justice in other litigation involving child sexual abuse images.</p><p>The suit involves Darren Indyke and Richard D Kahn, who for decades worked as Epstein’s personal lawyer and accountant respectively. Both men also serve as executors of Epstein’s estate. Indyke and Kahn have insisted they knew nothing about Epstein’s crimes and have rejected allegations of wrongdoing.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/28/epstein-lawyer-accountant-settlement\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/us-news/2026/nov/28/epstein-lawyer-accountant-settlement",
-    "published": "2026-11-28T12:00:39+00:00"
   },
   {
     "id": "12a88e784882dc221c8e8dbd88709bfa6ee17a27319e4efc21e5ede402074c23",
@@ -416,14 +728,6 @@
     "published": "2026-11-28T12:00:00+00:00"
   },
   {
-    "id": "54ca270d39260b3480a82fe5be691da728f27889756c8282e318d53bfc28d0f3",
-    "source": "Al Jazeera",
-    "title": "India fumble chances as New Zealand finish day two on top in Christchurch",
-    "summary": "India limp to 116-6 at stumps on day two of the second Test, in reply to the Black Caps&#039; first innings 356.",
-    "url": "https://www.aljazeera.com/sports/2026/11/28/india-fumble-chances-as-new-zealand-finish-day-two-on-top-in-christchurch?traffic_source=rss",
-    "published": "2026-11-28T11:54:40+00:00"
-  },
-  {
     "id": "3953d8b93f75f4995324d01fa436e75397712c20f3e95b00c704f612b4c804dc",
     "source": "BBC World",
     "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
@@ -432,28 +736,12 @@
     "published": "2026-11-28T11:35:34+00:00"
   },
   {
-    "id": "ac6bfe38e6751a9a0d3b07a1805a327b08fed35c61b9a0c08b8aaa1fbc4c7386",
-    "source": "Al Jazeera",
-    "title": "Security tries to remove Palestinian flag at Selfridges on Black Friday",
-    "summary": "Pro-Palestinian protesters demonstrated in a Selfridges department store in London on Black Friday.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/security-tries-to-remove-palestinian-flag-at-selfridges-on-black-friday?traffic_source=rss",
-    "published": "2026-11-28T11:30:07+00:00"
-  },
-  {
     "id": "503f53a34276ffd3fe7a463de5731baf97710b1a3b848608bbda6011f218678d",
     "source": "DW News",
     "title": "As Spain votes, what could change for Europe?",
     "summary": "Spain votes on Sunday. A loss for Pedro Sanchez and a shift to the right in Madrid could affect how one of the EU's largest countries approaches migration, defense and the war in Gaza.",
     "url": "https://www.dw.com/en/as-spain-votes-what-could-change-for-europe/a-80035381?maca=en-rss-en-world-4025-rdf",
     "published": "2026-11-28T11:24:00Z"
-  },
-  {
-    "id": "b40213c8f5805349fed541733dfd7fef350540a8e869a3caae718adcec273ddf",
-    "source": "The Guardian",
-    "title": "Spain to vote in election that could put far right in power for first time since Franco",
-    "summary": "<p>Socialist PM Pedro Sánchez’s high-stakes gamble could end in defeat to a coalition including the far-right Vox</p><p>Spaniards head to the polls on Sunday to vote in a high-stakes snap general election that could put a far-right party in government for the first time since the country’s return to democracy after the death of Gen Francisco<em><strong> </strong></em>Franco in 1975.</p><p>Although the next election was not due until summer next year, Spain’s socialist prime minister, Pedro Sánchez, called the vote in October after three rightwing and far-right parties voted down the emergency legislation that his government had proposed to address the <a href=\"https://www.theguardian.com/world/2026/sep/30/how-europes-housing-crisis-is-fuelling-a-new-movement\">country’s housing crisis</a>.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco",
-    "published": "2026-11-28T11:00:39+00:00"
   },
   {
     "id": "f3d70f2740f257b6e4805bbfbcc768ff5683cecfae62b8fbdd6950f6ba614ea1",
@@ -488,76 +776,12 @@
     "published": "2026-11-28T06:12:00Z"
   },
   {
-    "id": "b88e4c954a8a97b0e4ac94327d13e902a796e1c1e6b18fede1a1fc5ba2f3bbb3",
-    "source": "The Guardian",
-    "title": "Palestinian tells of ‘devastating’ struggle after being made redundant by  EU in Gaza",
-    "summary": "<p>Mohammad Baraka unable to access redundancy pay for almost 20 years’ service as family’s situation becomes ‘increasingly desperate’</p><p>A Palestinian man who worked for the EU in Gaza has told of a “devastating” struggle to survive after he was made redundant by bosses in Brussels.</p><p>He was let go last year after being evacuated to Egypt but his redundancy payment was made to an account to which he has no access. “My family’s situation has become increasingly desperate,” said Mohammad Baraka, a former staffer at the EU border assistance mission (EUBam).</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/mohammad-baraka-palestinian-eu-gaza-redundancy-pay-access\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/nov/28/mohammad-baraka-palestinian-eu-gaza-redundancy-pay-access",
-    "published": "2026-11-28T06:00:34+00:00"
-  },
-  {
-    "id": "0a792c60da7e62150d27fec7f92a4ca4fccc399af5c0ce3b59bf3ce750bbcb39",
-    "source": "The Guardian",
-    "title": "La succession: France’s wealthiest family said to be battling over who will take over LVMH",
-    "summary": "<p>Bernard Arnault’s children – described as ‘modern-day French royals’ – are subject of rivalry rumours over who will succeed him</p><p>They are France’s richest family, leading the world’s biggest luxury goods empire, dressed in matching Dior suits – a clan so powerful they have been described as modern-day French royals.</p><p>But in recent months, the family dynasty of <a href=\"https://www.theguardian.com/business/bernard-arnault\">Bernard Arnault</a>, 77, the billionaire head of the LVMH group whose brands range from <a href=\"https://www.theguardian.com/fashion/louis-vuitton\">Louis Vuitton</a> handbags to Tiffany jewellery, has become the subject of speculation about internal rivalry over which of his children could take over the company.</p> <a href=\"https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/business/2026/nov/28/french-succession-bernard-arnault-lvmh",
-    "published": "2026-11-28T05:00:30+00:00"
-  },
-  {
-    "id": "6ab5d6559ff0df911d01adebf10b51ef692ef392c8daaed82f8f3a143552c218",
-    "source": "The Guardian",
-    "title": "Yuri and I used to play football together. Then I spotted his name among Russia’s war dead",
-    "summary": "<p>I had no idea he had gone to fight in Ukraine and without hacked data I would probably never have learned of his death</p><p>One evening, after weeks spent counting Russia’s war dead, I began looking for names I might recognise.</p><p>My colleagues and I had been working our way through more than 11m death certificates leaked from Rosstat, Russia’s state statistics agency, and<a href=\"https://www.theguardian.com/world/2026/nov/23/russia-war-dead-hidden-toll-ukraine-conflict\"> identifying</a> nearly half a million Russian soldiers who had died in the war in Ukraine.</p> <a href=\"https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/nov/28/yuri-football-together-russia-war-dead-ukraine",
-    "published": "2026-11-28T05:00:30+00:00"
-  },
-  {
-    "id": "0b2a52c951b978bc840b6283876a9d180d1c61924913f2193fd7a0d16c1d2bfe",
-    "source": "BBC World",
-    "title": "Eight killed in Peruvian military helicopter crash",
-    "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-    "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-28T04:19:16+00:00"
-  },
-  {
-    "id": "58b7ceb1a51005c1e80848cdc18600608ccf6e6ca974a5abe49a078cc76b370b",
-    "source": "BBC World",
-    "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-    "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-    "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-28T04:13:45+00:00"
-  },
-  {
-    "id": "0e1215c1504428e344b44fbaf8c341c7c6146bc977ad80494ebacdf4da0a73d8",
-    "source": "The Guardian",
-    "title": "Australia’s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria",
-    "summary": "<p>Severe weather and flood watch warnings are in place as a storm band moves from central Queensland through NSW to Victoria and Tasmania </p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The final weekend of Australia’s wettest spring on record for an El Niño year is delivering a deluge of storms and heavy rain.</p><p>Severe weather and flood watch warnings were in place across the eastern states as a weather band moves from central Queensland through New South Wales to Victoria and Tasmania.</p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria",
-    "published": "2026-11-28T02:39:28+00:00"
-  },
-  {
-    "id": "8a5b657587cfb28145708f19b2ed213f1b1b21cd9f745a465a15070bf3306456",
-    "source": "BBC World",
-    "title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
-    "summary": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing.",
-    "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-28T01:31:28+00:00"
-  },
-  {
     "id": "5ebdf7f6465550fbfd182c13506b1d25679ef52a15a44c89fb2a8c31789720bd",
     "source": "BBC World",
     "title": "Nigeria's acting legend who was loved across Africa and beyond",
     "summary": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
     "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
     "published": "2026-11-28T01:20:35+00:00"
-  },
-  {
-    "id": "6ccc7c31dee7390a75c18152082be5fe2be3bf6c79013136fa5c41c7ac3188b1",
-    "source": "BBC World",
-    "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-    "summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions.",
-    "url": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-28T00:56:55+00:00"
   },
   {
     "id": "d78f8d306811d4ce8ea82e79c561d403e63e856af37adab208eafd7d6bbdfb8e",
@@ -568,30 +792,6 @@
     "published": "2026-11-28T00:50:11+00:00"
   },
   {
-    "id": "dd6d2bba2a6517066d5234663caeef50ac91a7ddf4b47140049b42abd253c0d9",
-    "source": "BBC World",
-    "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-    "summary": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
-    "url": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-27T23:02:35+00:00"
-  },
-  {
-    "id": "65e067513a05324abc8865e4a8d89565db1e4f2d8d7ecc8a9127e181bf06d7d5",
-    "source": "BBC World",
-    "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-    "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-    "url": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-27T21:55:53+00:00"
-  },
-  {
-    "id": "17509216a0f52cbf2a100bf612feeadcf6c8075aa6b9434a9cf9fe1f3e320d92",
-    "source": "The Guardian",
-    "title": "‘Abusive and insulting to Canadians’: campaign to oust US ambassador presented to parliament",
-    "summary": "<p>Hundreds of thousands of Canadians call for Pete Hoekstra to be declared ‘persona non grata’</p><p>A <a href=\"https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7531\">petition</a> signed by nearly 290,000 Canadians calling on Mark Carney’s government to oust Pete Hoekstra as US ambassador to Canada was formally presented to the House of Commons on Thursday, a sign of the strained relations between the neighboring countries.</p><p>Elizabeth May, a Canadian Green party member, originally opened the petition for signatures in July 2026 after a woman from Calgary sponsored it. The petition requests that the Canadian government declare Hoekstra “persona non grata” due to his “US” diplomatic interference in Canadian domestic affairs”.</p> <a href=\"https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition",
-    "published": "2026-11-27T21:24:10+00:00"
-  },
-  {
     "id": "f6e15b2525d38487317a2ebed53dbb3cc14ec048fca4027a00abe03e442a8f3d",
     "source": "DW News",
     "title": "Canada: Supreme Court largely upholds Quebec secularism bill",
@@ -600,52 +800,12 @@
     "published": "2026-11-27T20:43:00Z"
   },
   {
-    "id": "5813550398040e4fc6ea29322dc4d8a0b0b8d976a86cff425d173dd53a788267",
-    "source": "BBC World",
-    "title": "'We couldn't give up that easily': Marching bands scramble to cover costs after Thanksgiving parade rearranged",
-    "summary": "Stormy weather in New York City prompted organisers to push back the Macy's parade by two days - leaving some musicians stuck.",
-    "url": "https://www.bbc.co.uk/news/articles/ckd71ypy9e8eo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-27T20:06:31+00:00"
-  },
-  {
-    "id": "1eab93bf7e54c93e2ea5771bf5b248f896c447c022366621658919f784bcb2d4",
-    "source": "BBC World",
-    "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
-    "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
-    "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-27T18:42:50+00:00"
-  },
-  {
-    "id": "2eccc11da40e85e306dcd3335ba0a3c0f14cddae85ca3b8c6ccdc086407f139a",
-    "source": "BBC World",
-    "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-    "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-    "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-27T18:00:40+00:00"
-  },
-  {
     "id": "e450cbcac5dc0ec47ea8540b126844f2cf6b8f1bdc462b50e3d4c6b7c69b8507",
     "source": "NPR World",
     "title": "Sudan's lost generation: War is stealing the childhood of millions",
     "summary": "Three years of war have stolen childhood from millions of children in Sudan, leaving them displaced, hungry and fighting for survival instead of learning in a classroom.",
     "url": "https://www.npr.org/2026/11/27/nx-s1-6053049/sudans-lost-generation-war-is-stealing-a-generation-of-childhood",
     "published": "2026-11-27T17:54:53-05:00"
-  },
-  {
-    "id": "60bd6b1a9655a23182e6dc9be33eb0229cf9b08867a46cfe20104ffb6bedb78e",
-    "source": "BBC World",
-    "title": "Kenyan doomsday cult leader convicted over further 123 deaths",
-    "summary": "Paul Mackenzie is found guilty of killing his followers, weeks after being jailed for the mass murder of children.",
-    "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-27T17:19:31+00:00"
-  },
-  {
-    "id": "5ef4be14e1a178dfd7a60bda8055c084b0f504abca790823246d281b0ebc18e4",
-    "source": "BBC World",
-    "title": "Canada's top court largely upholds Quebec ban on religious symbols for public servants",
-    "summary": "The law faced legal challenges from a range of groups, including female Muslim, Sikh and Catholic teachers, who argued it violated their fundamental rights.",
-    "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-27T16:53:46+00:00"
   },
   {
     "id": "383178692f0d86ddff7820c6a64918c696ac1f9e50b676b132b88d43f12571dc",
@@ -664,14 +824,6 @@
     "published": "2026-11-27T16:46:47+00:00"
   },
   {
-    "id": "ce0c9325ee8cb3e96470ccddc69bf13779bb73c2e5d0ef45b9f2fc91c0c6290c",
-    "source": "The Guardian",
-    "title": "Canada’s top court upholds Quebec law barring public sector workers from wearing religious symbols",
-    "summary": "<p>Closely watched decision exposes tensions between minority rights and the power of government to override those rights</p><p>Canada’s top court has largely upheld a <a href=\"https://www.theguardian.com/world/2019/nov/07/quebec-law-banning-religious-symbols-derails-womens-careers\">controversial secularism law</a> in the province of Quebec barring public sector workers from wearing conspicuous religious symbols, in a closely watched decision that exposes the tensions between minority rights and the power of government to override those rights.</p><p>In a 6-1 ruling <a href=\"https://www.scc-csc.ca/judgments-jugements/cb/2026/41231/\">released on Friday morning</a>, the supreme court found Quebec was permitted to shield the law, Bill 21, from most court challenges on the grounds that it violated charter rights.</p> <a href=\"https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/nov/27/canadas-top-court-upholds-quebec-law-barring-public-sector-workers-from-wearing-religious-symbols",
-    "published": "2026-11-27T16:13:07+00:00"
-  },
-  {
     "id": "fac5c271affed4fa426e2517d5a3423585a4eeb862874e93cce78b96b63dd3bb",
     "source": "DW News",
     "title": "Dutch authorities seize 26 critically endangered turtles from luggage of passenger bound for Hong Kong",
@@ -688,28 +840,12 @@
     "published": "2026-11-27T14:20:00Z"
   },
   {
-    "id": "1a58528ae82e3b8de77ef2339d54d06aac6342d007212b39acac6a81278d234e",
-    "source": "The Guardian",
-    "title": "Jess Wilson’s plan for Melbourne sewage plants risks water and wetlands without bringing debt down, experts say",
-    "summary": "<p>Academic says Victorian Liberal proposal to privatise treatment plants and generate profit with no compromise of services ‘a total furphy’</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/live/2026/nov/28/victorian-election-live-results-updates-premier-ben-carroll-jess-wilson-warren-pickering-2026-victoria-polls-votes-latest-news-ntwnfb\">Live: Victorian election 2026 – latest news</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victorian-election-2026-when-is-it-how-to-vote-date-where-victoria-state-polls-candidates-voting-near-count-ntwnfb\">Victorian election 2026 guide: what you need to know</a></p></li><li><p><a href=\"https://www.theguardian.com/australia-news/2026/nov/28/victoria-election-2026-who-to-vote-for-should-policies-summary-state-victorian-vic-labor-liberal-greens-one-nation-ntwnfb\">Confused about who to vote for? Check the parties’ key promises and policies</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Experts have warned the Victorian Liberals’ plan to lease Melbourne’s sewage treatment plants is a “smoke and mirrors” way to pay off debt that risks compromising the state’s water resources and crucial wetlands for nearly a century.</p><p>On Thursday – two days out from the election – the opposition leader, Jess Wilson, announced <a href=\"https://www.theguardian.com/australia-news/2026/nov/26/liberal-nationals-victoria-election-policy-costings-revealed-sewage-land-energy\">plans for a 90-year lease of the Eastern and Western treatment plants</a>, which process the vast majority of the city’s sewage and are run by Melbourne Water.</p> <a href=\"https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-melbourne-sewage-plants-privatisation-risks-water-and-wetlands\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/australia-news/2026/nov/28/jess-wilson-melbourne-sewage-plants-privatisation-risks-water-and-wetlands",
-    "published": "2026-11-27T14:00:14+00:00"
-  },
-  {
     "id": "ae872c396c96e76ea4499af8156c17bd51856c7614441fbfe10dde9a26d93061",
     "source": "DW News",
     "title": "As Gambia gears up for election, can Barrow secure a third term?",
     "summary": "President Adama Barrow is seeking a third term as Gambians vote on December 5. The election will test the opposition's appeal and the country's progress on democratic reform.",
     "url": "https://www.dw.com/en/as-gambia-gears-up-for-election-can-barrow-secure-a-third-term/a-80076340?maca=en-rss-en-world-4025-rdf",
     "published": "2026-11-27T13:31:00Z"
-  },
-  {
-    "id": "335ee6769d1ed070a6227f8f8a3e99f88cef8496b042160252e53d3d4004b49d",
-    "source": "DW News",
-    "title": "Informer TV owner Vucicevic arrested: Has the reckoning with Serbia's pro-Vucic media machine begun?",
-    "summary": "The arrest of media owner Dragan J. Vucicevic raises questions about whether Serbia is holding the people behind the country's pro-Vucic media accountable — or whether this is another political power struggle.",
-    "url": "https://www.dw.com/en/informer-tv-owner-vucicevic-arrested-has-the-reckoning-with-serbia-s-pro-vucic-media-machine-begun/a-80074650?maca=en-rss-en-world-4025-rdf",
-    "published": "2026-11-27T13:28:00Z"
   },
   {
     "id": "3e36289d61cab53d37a93268cc35e30ba700d760d460e2f3bbbcdd586fb44f6b",
@@ -752,28 +888,12 @@
     "published": "2026-11-27T10:48:29+00:00"
   },
   {
-    "id": "1c0565d52f665d4bd3955c95f5254a9522ab8680d959aa10a9adc917cbcfb9e8",
-    "source": "BBC World",
-    "title": "Millions of wives in South Asia unprotected from marital rape - study",
-    "summary": "More than 100 countries have outlawed marital rape, but a large part of South Asia has not.",
-    "url": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-27T08:13:43+00:00"
-  },
-  {
     "id": "695ff2a5237891005ac11f64203ab63c4f7afb2db9428493ac51b5fcc78fe34f",
     "source": "NPR World",
     "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
     "summary": "The case has become one of the most prominent in France's reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts.",
     "url": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
     "published": "2026-11-27T06:49:50-05:00"
-  },
-  {
-    "id": "c5e1d62c5803183c4874f08e927b45f4a944917b8b9a4314a9c6a4baf126ac99",
-    "source": "BBC World",
-    "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
-    "summary": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia.",
-    "url": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-27T06:09:31+00:00"
   },
   {
     "id": "d69a88649a9e22bd375ec57eb2a2d30b406080064b4960c061f243e26e405929",
@@ -816,28 +936,12 @@
     "published": "2026-11-27T01:00:49+00:00"
   },
   {
-    "id": "84c0a249884bc4edef493c8c9b73885681e75f5344448fe436725140125b8c82",
-    "source": "BBC World",
-    "title": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
-    "summary": "The Ukrainian president tells the BBC that Russia's Vladimir Putin should not be treated as a friend.",
-    "url": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T22:06:20+00:00"
-  },
-  {
     "id": "bb1d47b33428c7af5ba20ed1c49d5b6a71455f4df795854ffe621ce7caa8a3da",
     "source": "The Guardian",
     "title": "Israeli strikes kill 16 schoolchildren so far this month, Gaza ministry says",
     "summary": "<p>Statement follows death of sisters, aged 15 and 13, in airstrike on residential apartment in Gaza City</p><p>Israeli strikes have killed at least 16 schoolchildren in Gaza since the start of November, as young people across the territory face intensifying bombardment and a struggle to find food, clean water and shelter.</p><p>On Wednesday, Gaza’s ministry of education said: “Palestinian students had been targeted for the third time in less than 24 hours, in an escalation reflecting the continued Israeli violations against children in the Gaza Strip. The number of schoolchildren killed since the beginning of November has now risen to 16.”</p> <a href=\"https://www.theguardian.com/world/2026/nov/26/gaza-ministry-schoolchildren-killed-this-month-israel-strikes\">Continue reading...</a>",
     "url": "https://www.theguardian.com/world/2026/nov/26/gaza-ministry-schoolchildren-killed-this-month-israel-strikes",
     "published": "2026-11-26T20:33:07+00:00"
-  },
-  {
-    "id": "531caf503c7fef54c54f8a5ddcdb9a35bba3f1ebe29509074e6c4e6122ca8431",
-    "source": "BBC World",
-    "title": "Watch: Roofs torn off and streets under water as severe weather hits US",
-    "summary": "Hundreds of thousands have been affected by storms in the country as the Thanksgiving holiday weekend begins.",
-    "url": "https://www.bbc.co.uk/news/videos/cq808d704m22o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T19:26:16+00:00"
   },
   {
     "id": "0716955a245c7094c76f0fbe7a43d28a430a7ed2dfb3529cb92ae2f547d3cf97",
@@ -862,14 +966,6 @@
     "summary": "<p>The US and Russia’s candidate for secretary general is on a charm offensive. Can she overcome London’s resistance to her bid?</p><p>Lana Nusseibeh is in Britain this week, attempting to present herself as a potential future UN secretary general, and shift the focus from her past as a United Arab Emirates diplomat who denied the country’s role in arming a militia accused of war crimes and genocide in Sudan’s four-year civil war.</p><p>It is a high-risk strategy that involves meeting ministers, MPs, academics and holding a public event with the UN Association.</p> <a href=\"https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general\">Continue reading...</a>",
     "url": "https://www.theguardian.com/world/2026/nov/26/lana-nusseibeh-uae-sudan-un-secretary-general",
     "published": "2026-11-26T12:37:42+00:00"
-  },
-  {
-    "id": "a77b5085c9245e54e54e404e6a1346886c4838ab0d532cea025380f9df34ac39",
-    "source": "The Guardian",
-    "title": "China reserves right to take ‘necessary measures’ after Trump’s new tariff proposals",
-    "summary": "<p>Beijing says new levies amount to ‘political manipulation’, while Brazil ‘will not yield to this type of threat’</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/2026/nov/25/trump-new-china-tariffs-europe\">Trump proposing new tariffs on 14 partners including China and EU</a></p></li></ul><p>Beijing has said it reserves the right to take “necessary measures” after Donald Trump’s administration proposed new tariffs on goods from China and other major trading partners, triggering a global backlash.</p><p>Among the suggested levies on 14 major trading partners announced on Wednesday, China is potentially facing one of the biggest hits. It would face the highest capped rate of 20%, which in some cases will be stacked on top of other import taxes for a total rate of 45%.</p> <a href=\"https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/us-news/2026/nov/26/brazil-china-react-to-new-trump-tariffs-threat",
-    "published": "2026-11-26T12:00:22+00:00"
   },
   {
     "id": "1e316631af887d97bbb5160a7b7da62593cbfea6980cf3c7f5af1dcf4f3af393",
@@ -902,46 +998,6 @@
     "summary": "<p>Public Committee Against Torture in Israel examined 42 complaints against Shin Bet interrogators over past decade</p><p>Israel has institutionalised the use of torture to extract confessions from Palestinian prisoners, sometimes documenting abuse in official records or granting advanced approval for “special measures” in interrogation, according to a report from the Public Committee Against Torture in Israel (PCATI).</p><p>This dangerous practice risked leading to irreversible miscarriages of justice, as Israel moved to implement a racist new <a href=\"https://www.theguardian.com/world/2026/mar/30/israel-passes-law-death-penalty-palestinian-convicted-terrorists\">death penalty law</a> that targets Palestinians, the report said.</p> <a href=\"https://www.theguardian.com/world/2026/nov/26/israel-officially-sanctions-torture-palestinian-prisoners-confessions-report\">Continue reading...</a>",
     "url": "https://www.theguardian.com/world/2026/nov/26/israel-officially-sanctions-torture-palestinian-prisoners-confessions-report",
     "published": "2026-11-26T10:00:52+00:00"
-  },
-  {
-    "id": "0b7b281c5663c7ed50b4c17437ccb944f2c1b7a5dc5e4fa420f191824bb84876",
-    "source": "NPR World",
-    "title": "Congo Ebola outbreak reaches 12,000 cases as some responders evacuate",
-    "summary": "As the fast-moving outbreak continues to spread in eastern Congo, fighting between rebels and the army is disrupting efforts to contain the spread of the disease.",
-    "url": "https://www.npr.org/2026/11/26/g-s1-155957/congo-ebola-responders",
-    "published": "2026-11-26T08:47:09-05:00"
-  },
-  {
-    "id": "53235b40ca7b0044de8b1e56fd9b02bfc1325d0045cc4ff7c24608086c16dfa5",
-    "source": "NPR World",
-    "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-    "summary": "Leader Kim Jong Un reportedly visited facilities that produce nuclear ingredients and called for building more nuclear weapons to cope with threats from the U.S. and South Korea.",
-    "url": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump",
-    "published": "2026-11-26T08:31:28-05:00"
-  },
-  {
-    "id": "e700f81f3624ed92c98f8ee38971273da2de750d4903c37660bb840be46c7ad5",
-    "source": "NPR World",
-    "title": "Storms disrupt Thanksgiving travel. And, FCC violated ABC's free speech, judge says",
-    "summary": "The East Coast's weather is a major concern this holiday, as it could lead to coastal flooding. And, the judge says the FCC can't punish ABC for satire Trump doesn't like.",
-    "url": "https://www.npr.org/2026/11/26/g-s1-155950/up-first-newsletter-thanksgiving-weather-travel-trump-tariffs-iowa-detonation-fcc-free-speech",
-    "published": "2026-11-26T07:24:29-05:00"
-  },
-  {
-    "id": "c1536e739e29b884369cbb098a0702f363e3f4d4f4ab7f1b5cf43146e940c928",
-    "source": "The Guardian",
-    "title": "‘Trapped in grief’: wife of Japanese journalist detained by Russia pleads for his release",
-    "summary": "<p>Yuki Imai being held in Moscow on allegations he conducted ‘espionage’ while working for a newspaper in Sakhalin island in Russia’s far east</p><p>The wife of a Japanese journalist who has been detained in <a href=\"https://www.theguardian.com/world/russia\">Russia</a> for more than a month on suspicion of spying has issued an emotive appeal for his release.</p><p>Yuki Imai, a reporter for the Hokkaido Shimbun, was <a href=\"https://www.theguardian.com/world/2026/oct/14/russia-detains-japanese-journalist-suspicion-spying\">arrested</a> in mid-October as he was preparing to return to <a href=\"https://www.theguardian.com/world/japan\">Japan</a> from a two-year assignment at the Japanese newspaper’s bureau in the city of Yuzhno-Sakhalinsk, on the island of Sakhalin in Russia’s far east.</p> <a href=\"https://www.theguardian.com/world/2026/nov/26/japanese-journalist-yuki-imai-detained-in-russia-wife-pleads-his-release\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/nov/26/japanese-journalist-yuki-imai-detained-in-russia-wife-pleads-his-release",
-    "published": "2026-11-26T05:16:17+00:00"
-  },
-  {
-    "id": "e4297a5a2ecfdc500ad7c199a468d57675072d26198fd6c8f471e5f65ef45f4b",
-    "source": "BBC World",
-    "title": "Watch: BBC confronts German man suspected of supplying migrant gangs with small boats",
-    "summary": "Marvin Reuter is contesting extradition to France, where he could face smuggling, criminal conspiracy and involuntary manslaughter charges.",
-    "url": "https://www.bbc.co.uk/news/videos/cvglrz5yr79go?at_medium=RSS&at_campaign=rss",
-    "published": "2026-11-26T05:00:27+00:00"
   },
   {
     "id": "7583f52321a2849b1c95e16cc3a0a88f29b162e06b8eede532479ea8930cbc86",
@@ -1024,30 +1080,6 @@
     "published": "2026-11-25T11:15:35+00:00"
   },
   {
-    "id": "d9bd07ba24c751e38eb22961286777d32680aecda0b7e1002d3025da51878ab9",
-    "source": "NPR World",
-    "title": "How American Thanksgiving took root — and evolved — in Liberia",
-    "summary": "The first settlers of Liberia were African Americans who brought along the holiday of Thanksgiving — which has evolved to reflect the history and identity of this new nation.",
-    "url": "https://www.npr.org/2026/11/25/nx-s1-6048614/thanksgiving-liberia-gratitude-prayer",
-    "published": "2026-11-25T09:14:34-05:00"
-  },
-  {
-    "id": "7c35b68fa87120135fa1ed2816ddf884706d5062e9e8b8ae594ecdb0ebbd9d93",
-    "source": "NPR World",
-    "title": "Army to detonate tons of lead azide after delays. And, Abrego Garcia leaves U.S.",
-    "summary": "Authorities have evacuated a 5-mile radius to prepare to dispose of thousands of pounds of lead azide. And, after a nearly two-year legal battle, Kilmar Abrego Garcia's has voluntarily left the U.S.",
-    "url": "https://www.npr.org/2026/11/25/g-s1-155493/up-first-newsletter-iowa-detonation-kilmar-abrego-garcia-nvidia-jensen-huang",
-    "published": "2026-11-25T07:18:09-05:00"
-  },
-  {
-    "id": "9a6b3fcb56fa25187a96d95709edfc7badafc668c992487d209ba8d61ed16940",
-    "source": "The Guardian",
-    "title": "World Chess Championship 2026 Game 1: Gukesh Dommaraju and Javokhir Sindarov play to 38-move draw – as it happened",
-    "summary": "<ul><li><p><a href=\"https://www.theguardian.com/sport/2026/nov/24/gukesh-sindarov-world-chess-championship-2026-game-1-draw\">Sindarov and Gukesh play to 38-move draw in Game 1</a></p></li><li><p><a href=\"https://www.theguardian.com/sport/2026/nov/20/world-chess-championship-2026-gukesh-sindarov-schedule-format-prize-money-explainer\">Explainer: all your pre-match questions, answered</a></p></li><li><p><a href=\"https://www.theguardian.com/sport/2026/nov/23/javokhir-sindarov-gukesh-world-chess-championship-profile\">Sindarov interview: ‘I can’t play games just for fun’</a></p></li><li><p><a href=\"https://www.theguardian.com/sport/2024/nov/24/greatest-chess-games-world-championship-history\">Play through 22 famous world championship games</a></p></li></ul><p>The players have shaken hands and we’re off! We have a Berlin defense of the Ruy Lopez (<strong>1 e4 e5 2 Nf3 Nc6 3 Bb5 Nf6</strong>), one of the most thoroughly analyzed openings in modern chess.</p><p>The Berlin famously helped Vladimir Kramnik dethrone Garry Kasparov in their 2000 world title match in London and has been a staple of elite chess ever since, earning a reputation as one of black’s most reliable weapons against 1 e4.</p> <a href=\"https://www.theguardian.com/sport/live/2026/nov/24/chess-world-championship-gukesh-sindarov-game-1-updates\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/sport/live/2026/nov/24/chess-world-championship-gukesh-sindarov-game-1-updates",
-    "published": "2026-11-24T20:04:50+00:00"
-  },
-  {
     "id": "3db522a7a8e9380966f81ce795265953e6247f0adc04842142fc90fb0b2c09c8",
     "source": "UN News",
     "title": "World News in Brief: Vaccine crisis in Yemen, aid for Ukraine, another UNRWA staffer killed",
@@ -1104,14 +1136,6 @@
     "published": "2026-11-24T12:00:00+00:00"
   },
   {
-    "id": "ab2bdcd761e0a4d8592b06a4fcf4713931aea9489e7335fe2f4ad8cb19a0a961",
-    "source": "The Guardian",
-    "title": "Leader of India’s Cockroach movement says he was stopped from boarding flight to UK",
-    "summary": "<p>Saurav Das was due to give talks at UK universities on protest movement but says ‘coward government’ prevented him flying</p><p>A leader of India’s youth-led Cockroach movement has said he was prevented from leaving Delhi to fly to the UK to give talks on the viral group’s protests.</p><p>Saurav Das, 27, has been at the forefront of the Cockroach Janta party (CJP), which has amassed millions of social media followers <a href=\"https://www.theguardian.com/world/2026/may/21/cockroach-janta-party-youth-anger-frustration-protest-india\">since its launch in May</a>. Das, who was due to fly out early on Tuesday, said immigration officials told him at the airport that his passport had been flagged.</p> <a href=\"https://www.theguardian.com/world/2026/nov/24/leader-india-coackroach-movement-says-stopped-from-boarding-flight-to-uk\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/nov/24/leader-india-coackroach-movement-says-stopped-from-boarding-flight-to-uk",
-    "published": "2026-11-24T08:24:26+00:00"
-  },
-  {
     "id": "23ce2785727fbeec4d3c90130477928acc479502d7c6f9e56d3293a9440f8da0",
     "source": "UN News",
     "title": "Gaza war has undone 77 years of human development, UN warns",
@@ -1157,22 +1181,6 @@
     "title": "Guterres laments COP31 outcome, urges climate justice from Barbados",
     "summary": "Secretary-General António Guterres on Sunday expressed deep disappointment over the collapse of COP31 climate negotiations, using a visit to Barbados to call for stronger action on fossil fuels, climate finance and support for vulnerable nations.",
     "url": "https://news.un.org/feed/view/en/story/2026/11/1168856",
-    "published": "2026-11-22T12:00:00+00:00"
-  },
-  {
-    "id": "2f16e29e794aeda17bf3c36f3bec9fbf51b86b0e8189d6bdfe1c50375cea77aa",
-    "source": "UN News",
-    "title": "‘I had a better life in Iran’: Afghan women forced home struggle to rebuild",
-    "summary": "For five years, Zahra cared for an elderly woman in Iran and earned enough to get by. Now back in Herat, western Afghanistan, the 28-year-old trained midwife is unemployed. She lives with her parents and siblings, apart from her six-year-old son, who lives with her ex-husband.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168852",
-    "published": "2026-11-22T12:00:00+00:00"
-  },
-  {
-    "id": "d8cb37b6ee449ecf0032af0e85b92ab2f84013a242ee160852af3b69487d4714",
-    "source": "UN News",
-    "title": "COP31 ends without climate pact as UN chief warns there is ‘no ambiguity in the science’",
-    "summary": "COP31 ended on Sunday without a climate pact after negotiators failed to overcome divisions over fossil fuels, bringing two weeks of talks and two days of overtime to a close that UN Secretary-General António Guterres described as a “deeply disappointing” setback.",
-    "url": "https://news.un.org/feed/view/en/story/2026/11/1168855",
     "published": "2026-11-22T12:00:00+00:00"
   }
 ]
