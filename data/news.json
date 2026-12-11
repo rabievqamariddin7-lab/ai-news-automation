@@ -1,99 +1,883 @@
 [
   {
-    "id": "44b9a2c5265c87ae18a7747e8a0078e4e2bab00e8a1940ce22e10cdc039068cd",
-    "source": "Al Jazeera",
-    "title": "Women footballers want better tournament pay, conditions: FIFPRO",
-    "summary": "Players demand equal prize money at FIFA World Cups and greater financial compensation at regional tournaments.",
-    "url": "https://www.aljazeera.com/sports/2026/12/10/women-footballers-want-better-tournament-pay-conditions-fifpro?traffic_source=rss",
-    "published": "2026-12-10T08:22:24+00:00"
-  },
-  {
-    "id": "6d3753743fa04741a5dabcbbf019b43a20f8f2cfb8657a64023c2cb34e924fb5",
-    "source": "Al Jazeera",
-    "title": "Why won’t the Bank of England give back $4bn of Venezuelan gold?",
-    "summary": "The legal dispute revolves around who has the legitimate authority to represent the Venezuelan state.",
-    "url": "https://www.aljazeera.com/news/2026/12/10/why-wont-the-bank-of-england-give-back-4bn-of-venezuelan-gold?traffic_source=rss",
-    "published": "2026-12-10T08:05:01+00:00"
-  },
-  {
-    "id": "ea409ad8e63d170548563bfa3c4a578985a1dad3c8ed0ef09ebf55d2e086e48c",
-    "source": "Al Jazeera",
-    "title": "Eisenkot’s minority government set for confidence vote",
-    "summary": "Eisenkot’s minority government set for confidence vote",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss",
-    "published": "2026-12-10T08:04:55+00:00"
-  },
-  {
-    "id": "db5fbd816b9fb424f3b4811aa7e31eea61b58cc570c30de72968f249fe5275b6",
-    "source": "The Guardian",
-    "title": "Bunnings hit by cyber-attack as Chemist Warehouse goes offline and Woolworths faces class action threat",
-    "summary": "<p>At least 15 companies report data breaches as cybersecurity minister says businesses need to provide ‘security over service’</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/10/australia-cyber-attack-woolworths-auspost-explained\">As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now?</a></p></li><li><p><a href=\"https://www.theguardian.com/business/2026/dec/10/australian-reader-callout-woolworths-nab-australia-post-online-outage-cyber-attacks-data-breach\">Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>At least 15 Australian companies have now reported being affected by cyber-attacks that have resulted in millions of customers’ data being accessed, with the government urging people to protect themselves in a new era of “constant” breaches.</p><p>Late on Thursday, hardware company Bunnings became the latest victim, with parent company Wesfarmers telling the Australian Stock Exchange 70,000 customers and supplier records had been accessed in a cyber security incident.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day",
-    "published": "2026-12-10T07:59:43+00:00"
-  },
-  {
-    "id": "779377ed68bb2507ac8ab54286df776bec9ca51603e414c043979d978d9add8a",
+    "id": "1404fd2528955dc1cd99d7e8a57bf370a7262a4817c23f35185c865692f3048b",
     "source": "BBC World",
-    "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-    "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
-    "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-10T07:27:46+00:00"
+    "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+    "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
+    "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T09:53:07+00:00"
   },
   {
-    "id": "b5a470d4ec0ebbafd3e49b2d0514d2b2532b49fd5e5aaa70ed5099142f711cd8",
-    "source": "Al Jazeera",
-    "title": "Storms claim more victims as they batter Gaza’s displaced population",
-    "summary": "At least 15 people have died as a result of the winds and rain lashing the enclave.",
-    "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
-    "published": "2026-12-10T07:25:54+00:00"
+    "id": "d3851b98103ed3094b41f43e038a653b9e019b979636e98c61a827426f198604",
+    "source": "BBC World",
+    "title": "Impact 'very real', says security analyst who says he exploited flaws",
+    "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+    "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T09:45:23+00:00"
   },
   {
-    "id": "a31bd6cd6e3576467db1383e9b86267e534ddd87902e92237b0ee968a6141e94",
-    "source": "Al Jazeera",
-    "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
-    "summary": "At least 12 people were killed after violent storms tore through Asuncion, Paraguay leaving most without power.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
-    "published": "2026-12-10T07:06:52+00:00"
-  },
-  {
-    "id": "10cd4a59a60de6c8ed110942df8090408f52d7ac5ff32ea1205e5e32522531c2",
+    "id": "76eee880c7a353aa62e491df86be71f630fcfa04f86e0534208bd03742d27594",
     "source": "The Guardian",
-    "title": "Sadiq Khan launches pro-London campaign to challenge Trump’s disinformation",
-    "summary": "<p>London mayor aims to counter false claims about capital which research finds disproportionately come from the US</p><p>Sadiq Khan will spend £7m to challenge disinformation about London promoted by Donald Trump, including the claim that London is adopting sharia law.</p><p>The mayor of London’s campaign will feature on platforms such as Netflix, YouTube, Instagram, Facebook and TikTok, as he tries to counter falsehoods fed to a US audience.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/09/sadiq-khan-london-campaign-challenge-trump-disinformation\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/uk-news/2026/dec/09/sadiq-khan-london-campaign-challenge-trump-disinformation",
-    "published": "2026-12-10T07:01:22+00:00"
+    "title": "Passport details of Blair, Johnson, Macron and royals including Harry and Meghan reportedly exposed in hack – UK politics live",
+    "summary": "<p>A security researcher claims he discovered security flaws in immigration systems of six nations</p><p>Hello and welcome to the UK politics live blog.</p><p><strong>The government is urgently investigating claims a security researcher accessed the personal information of world leaders – including passports and visa information of former prime ministers Tony Blair and Boris Johnson, as well as French president Emmanuel Macron – after finding security holes in the systems of six nations.</strong></p><p><strong><a href=\"https://www.theguardian.com/politics/2026/dec/10/still-fizzing-with-ideas-sadiq-khan-plans-to-seek-fourth-term-as-london-mayor\">Sadiq Khan is planning an unprecedented fourth run as London mayor, having been widely expected to stand down at the end of his term.</a></strong></p><p><strong><a href=\"https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits\">All Eritreans have been banned from visiting the UK in an unprecedented move by a UK government, prompting concern from refugee and human rights organisations.</a></strong></p><p><strong><a href=\"https://www.theguardian.com/media/2026/dec/10/bbc-warns-mps-of-spiral-of-decline-without-new-funding-deal\">The BBC has written directly to MPs pleading with them not to abandon the corporation, as Andy Burnham conceded that leaks about how to fund the broadcaster had damaged the public debate.</a></strong></p><p><strong><a href=\"https://www.theguardian.com/politics/2026/dec/10/tory-mp-richard-holden-reform-disgraceful-attack-commons-vote-absence\">A Conservative MP has accused Reform UK and Nigel Farage of launching a “disgraceful” personal attack on him for being absent during a recent Commons vote, when the reason for it was the impending funeral of his mother.</a></strong></p><p><strong>Peers have backed the plans for the Palace of Westminster’s Restoration and Renewal project that were passed by MPs on Monday by 196 votes to 115 – a majority of 81. </strong>A Tory bid to stop peers and MPs having to move out of the building as part of the process was defeated.</p> <a href=\"https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/politics/live/2026/dec/11/world-leaders-passport-details-exposed-uk-politics-man-city-andy-burnham-latest-news-updates",
+    "published": "2026-12-11T09:44:41+00:00"
   },
   {
-    "id": "8983aaa390cd8a20de4de24df1c789ed73aa6b49fd7435b0d97c455af6665e66",
+    "id": "724782ca363df4c72fb6fb6df6cd43a78062972ec894751243c82aa9bc707766",
     "source": "The Guardian",
-    "title": "David Attenborough working on first children’s book ‘about the real world’",
-    "summary": "<p>Exclusive: Naturalist, who this year turned 100, will tell story of ‘our last great wilderness: the ocean’</p><p>David Attenborough has this year celebrated his 100th birthday and captivated audiences with a new <a href=\"https://www.theguardian.com/tv-and-radio/2026/nov/01/blue-planet-iii-review-david-attenborough-bbc-iplayer\">series</a> on wonders beneath the waves. Far from slowing down, the naturalist is now working on his first children’s book “about the world in which we live”, to be published next year.</p><p>He will tell the story of “our last great wilderness: our ocean”.</p> <a href=\"https://www.theguardian.com/tv-and-radio/2026/dec/10/david-attenborough-working-on-first-children-book\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/david-attenborough-working-on-first-children-book",
-    "published": "2026-12-10T07:00:21+00:00"
+    "title": "French PM faces no-confidence motions over social security budget plans for 2027 – Europe live",
+    "summary": "<p>Sébastien Lecornu has made a concession to Marine Le Pen’s National Rally in a bid to win their support</p><p>Meanwhile, <strong>I am also monitoring reports of a car explosion near Sophia Square in central Kyiv, and the capital’s mayor Vitaly Klitschko said “preliminary report suggest fatalities”,</strong> without providing further details.</p><p>A Reuters ​witness ‌heard a ‌loud blast and ‌saw two bodies near the burning vehicle. A large cloud of smoke ‌rose from the site as emergency ​workers tackled the fire.</p> <a href=\"https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
+    "published": "2026-12-11T09:40:21+00:00"
   },
   {
-    "id": "d236939f4850e53e9be917573d9a434d34f69de49780841d8afb82dadb9fe9fa",
+    "id": "6d689eeee3e1e96e7a4764cc35c021b432698453ea39d58b7d5335b255c62623",
     "source": "The Guardian",
-    "title": "Salmon farms supplying UK supermarkets increase antibiotic use by 52%",
-    "summary": "<p>Measures to control disease raise welfare concerns as salmon taken off menu at top London restaurant</p><p>Salmon farms supplying the UK’s leading supermarkets increased their use of antibiotics to control disease outbreaks by 52% in the year to 2025, raising concerns about hygiene, welfare and the risk of drug-resistant disease.</p><p>As sales of farmed salmon soar in the run-up to Christmas, the Guardian can reveal that some of the big salmon farms in Scotland – which provide most salmon in the UK – have been increasing their use in particular of the antibiotic florfenicol, according to internal records accessed through a freedom of information request.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/10/salmon-farms-supplying-uk-supermarkets-increase-antibiotic-use-by-52\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/environment/2026/dec/10/salmon-farms-supplying-uk-supermarkets-increase-antibiotic-use-by-52",
-    "published": "2026-12-10T07:00:21+00:00"
+    "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+    "summary": "<p>Bertrand sets record after intensifying in close proximity to equator despite Coriolis effect. Plus, abnormal heat in Asia</p><p>Tropical Cyclone Bertrand has emerged as something of a meteorological oddity in the Indian Ocean, becoming the northernmost major tropical cyclone ever recorded in the southern hemisphere. On Monday, it was just over 500km (310 miles) south of the equator. This is unusual as the <a href=\"https://www.theguardian.com/science/2003/nov/13/research.science\">Coriolis effect</a> – a consequence of the Earth’s rotation that causes storms to spin – weakens towards the equator, making it much harder for a cyclone to develop and maintain strong rotation at very low latitudes. Cyclones also naturally drift towards the poles. Bertrand’s ability to intensify so close to the equator, despite both of these factors, makes it one of the more remarkable storms of the year.</p><p>Meanwhile, the winter season in parts of China, Taiwan and Japan took a sabbatical this week, with temperatures soaring to values resembling those typically observed in mid-spring. Conditions in Tokyo reached 21.9C (71.4F) on Tuesday, the third consecutive day in which the Japanese capital exceeded 20C. According to the Japan Meteorological Agency, the last time such a streak occurred during December was in 1890.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+    "published": "2026-12-11T09:37:53+00:00"
   },
   {
-    "id": "8efd0f6acd3a341a1dc8e882c7be863148f2c70f7e88f9824e71cf891a79a0d2",
-    "source": "Al Jazeera",
-    "title": "When Israeli raids in occupied West Bank homes kill",
-    "summary": "There has been a spate of deaths caused by brain haemorrhages and other conditions following Israeli raids on homes.",
-    "url": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss",
-    "published": "2026-12-10T06:52:41+00:00"
+    "id": "6de1e4d8616a8429e75e58aa0ff94f3bba71457f10507b21460e8e7438745bf1",
+    "source": "The Guardian",
+    "title": "Australian government says ‘AI in the hands of criminal gangs’ behind hack attacks on supermarkets and services",
+    "summary": "<p>Intelligence agency boss says there are ‘literally hundreds of criminal cyber actors involved’</p><ul><li><p><a href=\"https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates\">LIVE: Australia cyber-attacks – latest news and updates</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The prime minister, Anthony Albanese, says he knows people are concerned about this week’s cyber-attacks but the community should be reassured the nation had been “preparing for this” and Australia was not being singled out.</p><p>Albanese held a press conference on Friday with his home affairs minister, as major supermarket chain Woolworths remained offline for a fourth day, and the attacks spread to a federal government department.</p><p><strong><a href=\"https://www.theguardian.com/email-newsletters?CMP=copyembed&amp;CMP=emailbutton\">Sign up for the Breaking News Australia email</a></strong></p> <a href=\"https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
+    "published": "2026-12-11T09:31:48+00:00"
   },
   {
-    "id": "419b9f91be13e6939fb900a0d36cb37d1761b2196be43ba669f7e09da22d3a90",
+    "id": "23902f9e5994ece8954f46710ab9689db01d87d7b15e1d98a6079a17b71e692e",
     "source": "Al Jazeera",
-    "title": "Cyberattacks against Australia’s retailers expand",
-    "summary": "At least 14 Australian companies, including Woolworths and Australia Post, have reported cyberattacks.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/cyberattacks-against-australias-retailers-expand?traffic_source=rss",
-    "published": "2026-12-10T06:50:32+00:00"
+    "title": "Infantino’s presidency rival Tashima says FIFA faces ‘final crossroads’",
+    "summary": "Kozo Tashima expresses concern for FIFA&#039;s future should president Gianni Infantino be re-elected in the March election.",
+    "url": "https://www.aljazeera.com/sports/2026/12/11/infantinos-presidency-rival-tashima-says-fifa-facing-final-crossroads?traffic_source=rss",
+    "published": "2026-12-11T09:21:52+00:00"
+  },
+  {
+    "id": "f2c3c054f0c0754107d16f1d05dda321a29669b443103af60fe0c851326a1f4a",
+    "source": "Al Jazeera",
+    "title": "Who’s who in Israeli Prime Minister Gadi Eisenkot’s new cabinet?",
+    "summary": "The cabinet boasts a heavy security profile with a former head of Shin Bet and retired major-general amongst its ranks.",
+    "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss",
+    "published": "2026-12-11T09:13:11+00:00"
+  },
+  {
+    "id": "1c14d99c117bee687972fd63874bc5f7ed68539b13441f389730247448d8ebc0",
+    "source": "Al Jazeera",
+    "title": "Fury vs Joshua: Unhyped and years late, but ‘huge’ fight is finally here",
+    "summary": "Tyson Fury and Anthony Joshua are past their prime, but the British heavyweights still present a compelling match-up.",
+    "url": "https://www.aljazeera.com/sports/2026/12/11/tyson-fury-vs-anthony-joshua-preview-british-boxing-heavyweight-bout?traffic_source=rss",
+    "published": "2026-12-11T09:04:11+00:00"
+  },
+  {
+    "id": "5beb4dcb60c4368c8f6e4395bcbcb01c1ca81244331b33be91e400cb12ecc88e",
+    "source": "The Guardian",
+    "title": "Rare cat-sized crocodile roamed land in North America 100m years ago, study finds",
+    "summary": "<p>Scientists discover that rare species previously only found in Asia and Europe hunted on land in what is today Idaho</p><p>A crocodile ancestor the size of a house cat hunted small animals 100m years ago on land in what today is <a href=\"https://www.theguardian.com/us-news/idaho\">Idaho</a> – rather than prowl swamps, marshes and other waters like its modern descendants, according to a new study describing North America’s first known example of a rare species previously only found in Asia and Europe.</p><p>The researchers who documented that discovery in Thursday’s issue of the Journal of Vertebrate Paleontology say it gives insight into how animals moved between continents during the Cretaceous period, from about 146m to 66m years ago.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/11/crocodile-ancestor-cat-idaho-discovery\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/us-news/2026/dec/11/crocodile-ancestor-cat-idaho-discovery",
+    "published": "2026-12-11T09:00:10+00:00"
+  },
+  {
+    "id": "3586d3c3d606dd43c23ceca2eee99353078691436202a9d107e9bc0eb7c5f3f2",
+    "source": "BBC World",
+    "title": "Watch: The woman erasing tattoos of her ex's name from her body",
+    "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
+    "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T08:58:59+00:00"
+  },
+  {
+    "id": "9efffce75fb4cf6c2b01f627716e6b1ce6008d39e3c0f1effa8fa717e7cf67d1",
+    "source": "The Guardian",
+    "title": "BAE Systems wins £3.9bn deal with RAF weeks after revealing job cut plans",
+    "summary": "<p>Wes Streeting says firm’s 10-year MoD contract helps to make ‘war less likely’ as Europe faces increased threats</p><p>BAE Systems has been awarded a £3.9bn contract to assist the Royal Air Force with fighter jet maintenance and support, weeks after Britain’s biggest defence contractor announced plans <a href=\"https://www.theguardian.com/business/2026/nov/19/bae-to-slash-1000-jobs-across-head-office-and-air-business-to-streamline-orders\">to cut more than 1,000 jobs</a>.</p><p>The defence secretary, Wes Streeting, said the deal with the UK Ministry of Defence would help make “war less likely” as Europe faces increased threats from Russia and Iran.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
+    "published": "2026-12-11T08:53:06+00:00"
+  },
+  {
+    "id": "bc0b1e489d42190d7562343801b6a832ec64637810a3c45aeeb5d1b334295e98",
+    "source": "The Guardian",
+    "title": "Escaped tiger in India evades capture despite being hit by tranquilliser dart",
+    "summary": "<p>Authorities in Tamil Nadu say male tiger that broke out of zoo enclosure fled into thick forest after dodging pursuers</p><p>A tiger that escaped from an Indian zoo has dodged pursuers even after being hit by a tranquilliser dart, as officials intensified a search operation that has gripped the nation.</p><p>It has been almost a week since the 12-year-old male tiger known as T37 broke out of its enclosure at Arignar Anna zoological park, in Tamil Nadu state in southern India.</p> <a href=\"https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
+    "published": "2026-12-11T08:36:51+00:00"
+  },
+  {
+    "id": "5d88a589d70da0e7960dd80b24fea52bf94cb3a8948707efc1df64f91463b0bd",
+    "source": "The Guardian",
+    "title": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
+    "summary": "<p>Security researcher says he gained access to information of world leaders and royals including Harry and Meghan</p><p>The UK government is urgently investigating claims a security researcher accessed the personal information of world leaders, including passports and visa information of prime ministers and royals, after finding security holes in the systems of six nations.</p><p>The security flaws in immigration systems exposed the sensitive travel and passport details of millions of ⁠people, including Prince Harry and Meghan, Prince Edward, Boris Johnson, Tony Blair and business executives including the OpenAI chief executive, Sam Altman, according to the independent security researcher Eaton Zveare.</p> <a href=\"https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
+    "published": "2026-12-11T08:34:21+00:00"
+  },
+  {
+    "id": "5e8fda045e31b33bcc4396327ddf079e96f703ef1669e75a0adbaab613976b31",
+    "source": "Al Jazeera",
+    "title": "US chip controls are alienating allies rather than containing China",
+    "summary": "Washington&#039;s efforts to curb China&#039;s technological rise are exposing deep divisions at home and abroad.",
+    "url": "https://www.aljazeera.com/opinions/2026/12/11/us-chip-controls-are-alienating-allies-rather-than-containing-china?traffic_source=rss",
+    "published": "2026-12-11T08:30:44+00:00"
+  },
+  {
+    "id": "d3d21f52e75cfd066e8e700cdf73a74cb3d8fb08d3bd1b934b37e0e0a2cdc3e7",
+    "source": "Al Jazeera",
+    "title": "Battle against armed gangs leaves Haitian neighbourhood under siege",
+    "summary": "Residents are trapped in Port-au-Prince&#039;s Carrefour as troops battle armed gangs.",
+    "url": "https://www.aljazeera.com/news/2026/12/11/battle-against-armed-gangs-leaves-haitian-neighbourhood-under-siege?traffic_source=rss",
+    "published": "2026-12-11T08:27:52+00:00"
+  },
+  {
+    "id": "7ba19fb948c9e625263ff568504157558a7672c1745f60db8a6c7b0e3b51468f",
+    "source": "Al Jazeera",
+    "title": "‘Seven minutes to paralysis’: UK defence tech chief’s warning of AI attacks",
+    "summary": "A &#039;seven-minute war&#039; could bring countries to a standstill, leaving governments powerless to intervene.",
+    "url": "https://www.aljazeera.com/news/2026/12/11/seven-minutes-to-paralysis-uk-defence-tech-chiefs-warning-of-ai-attacks?traffic_source=rss",
+    "published": "2026-12-11T08:21:20+00:00"
+  },
+  {
+    "id": "801e61d3358db9db4ce984a5601fb20e6e4740869275b33b388ff6a6788ec2c2",
+    "source": "BBC World",
+    "title": "Eritreans flee to the mountains as military call-up intensifies",
+    "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
+    "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T08:02:42+00:00"
+  },
+  {
+    "id": "90f7066d44a6befcdb269d65236e73e533c9a10cd84c20a24ba4dcfe4a9c8ede",
+    "source": "The Guardian",
+    "title": "At least 200 UK shopping centres need major redevelopment, experts say",
+    "summary": "<p>About 40 ageing malls should be completely demolished, report suggests – but there are signs that shift away from physical stores is slowing</p><p>At least 200 shopping centres need complete or major redevelopment into housing, hotels or leisure attractions because of an oversupply of shops in ageing UK malls, according to a report.</p><p>Of the top 500 centres, 21 have already closed down for residential or mixed-use redevelopment in the past two years, according to the property advisory firm Lambert Smith Hampton.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/at-least-200-uk-shopping-centres-need-major-redevelopment-experts-say\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/business/2026/dec/11/at-least-200-uk-shopping-centres-need-major-redevelopment-experts-say",
+    "published": "2026-12-11T08:00:09+00:00"
+  },
+  {
+    "id": "fe19b360ae7680c353bb741823d7f534a47910bcd4ae9b7ca8c6a5137edaadde",
+    "source": "Al Jazeera",
+    "title": "Asia’s stock markets plunge as AI, interest rate fears rattle investors",
+    "summary": "Taiwan and South Korea lead sell-off, with their benchmark indexes slumping 5.3 percent.",
+    "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss",
+    "published": "2026-12-11T07:59:56+00:00"
+  },
+  {
+    "id": "730b53ed5864b19122b99e219349a7ad6a8483a5aff6ec20109b72056deef3a7",
+    "source": "Al Jazeera",
+    "title": "Spain braces for the return of exiled separatist leader Carles Puigdemont",
+    "summary": "Anticipation rises in Catalonia, where Puigdemont will receive a hero&#039;s welcome, but not all welcome his homecoming.",
+    "url": "https://www.aljazeera.com/news/2026/12/11/spain-braces-for-the-return-of-exiled-separatist-leader-carles-puigdemont?traffic_source=rss",
+    "published": "2026-12-11T07:56:26+00:00"
+  },
+  {
+    "id": "f851aaf76c139a8badec82f7251687a30a6832ebb548643b6696e9fab356dfeb",
+    "source": "The Guardian",
+    "title": "UK economy stalled in October as consumers faced higher energy costs",
+    "summary": "<p>ONS figures show Britain’s GDP remained flat after modest increase in previous month</p><ul><li><p><a href=\"https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates\">Business live – latest updates</a></p></li></ul><p>Britain’s economy unexpectedly stalled in October as households come under mounting pressure from energy costs amid the fallout from the war in the Middle East.</p><p>Figures from the <a href=\"https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/gdpmonthlyestimateuk/october2026\">Office for National Statistics (ONS)</a> showed monthly growth in gross domestic product (GDP) slowed from 0.2% in September to 0% in that month, falling short of City economists’ forecasts for growth of 0.1%.</p> <a href=\"https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
+    "published": "2026-12-11T07:01:21+00:00"
+  },
+  {
+    "id": "df6242d88eb294dfd2c1fc9d8ff76873e94d92d162e0b2f8469e0c255d6b4ecc",
+    "source": "The Guardian",
+    "title": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
+    "summary": "<p>Kellie Sloane says momentum is building for the party with 100 days to the state election – but it faces an exodus of MPs and a serious lack of cash</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Last week the New South Wales opposition leader, Kellie Sloane, welcomed 100 days until the state election with breezy confidence: “NSW, I can feel a change in the air,” she told reporters.</p><p>An email sent to members by the NSW Liberal party on the same day by the campaign director, Mark Neeham, told a different story.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
+    "published": "2026-12-11T06:45:24+00:00"
+  },
+  {
+    "id": "0dddbd081a3b6be7533b919c3aa616dc5116395ba1e945fa4ad3e0893f226216",
+    "source": "The Guardian",
+    "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+    "summary": "<p>In today’s newsletter: ​The fall of Benjamin Netanyahu marks a shift in the country’s governance, but it remains to be seen what new PM Gadi Eisenkot can achieve</p><p>Good morning. The Netanyahu era is over – for now, at least.</p><p>Last night, after weeks of negotiations, members of the Knesset voted in a new Israeli government. The “change bloc”, led by newly elected prime minister, Gadi Eisenkot, has taken charge. Benjamin Netanyahu, who across three terms has spent almost 20 years in power – making him the longest-serving leader in Israel’s history – has been forced into opposition.</p><p><em><strong>Ukraine </strong></em>| Vladimir Putin has vowed to <a href=\"https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference\">press ahead with the war</a> in Ukraine and bolster Russia’s military presence in the Baltic exclave of Kaliningrad.</p><p><em><strong>UK news </strong></em>| The cost of Palantir’s controversial <a href=\"https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office\">NHS medical data contract</a> has soared to more than triple the original sum, taking its price to more than half a billion pounds.</p><p><em><strong>Climate crisis </strong></em>| The UK has suffered its <a href=\"https://www.theguardian.com/world/2026/dec/10/uk-worst-ever-harvest-record-heat-drought-devastate-crops\">worst harvest since records began</a>, analysis shows, with the summer’s record heat and drought to blame.</p><p><em><strong>Immigration </strong></em>| All Eritreans <a href=\"https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits\">have been banned</a> from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations.</p><p><em><strong>US news </strong></em>| Thomas Markle, the estranged father of Meghan, Duchess of Sussex, <a href=\"https://www.theguardian.com/us-news/2026/dec/10/thomas-markle-meghan-plea\">pleaded not guilty to charges </a>of possessing child sexual abuse images in Los Angeles federal court.</p> <a href=\"https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+    "published": "2026-12-11T06:44:48+00:00"
+  },
+  {
+    "id": "89e5aea2202f6333a1b15119178bef7f82cb1358c8c1c4ea4ece1549f964170d",
+    "source": "Al Jazeera",
+    "title": "Thousands of migrant children were detained in Europe, some alone",
+    "summary": "Report says more than 23,000 were held over a five-year period, raising alarm among human rights groups.",
+    "url": "https://www.aljazeera.com/news/2026/12/11/migrant-children-detained-in-europe?traffic_source=rss",
+    "published": "2026-12-11T06:33:16+00:00"
+  },
+  {
+    "id": "d7a60624fcb2a4be80e6e2f7b717cfdfb4116f0e7fb0dac460c9ab932f05c749",
+    "source": "The Guardian",
+    "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+    "summary": "<p>Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter</p><p>Colombian president Abelardo de la Espriella said a “devastating” government airstrike has killed 20 Farc dissidents who were working with the country’s largest drug cartel.</p><p>The operation – dubbed “Dunkirk” by the president – targeted a Gulf Clan camp in the country’s north-west, as part of De la Espriella’s offensive against criminal groups.</p> <a href=\"https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+    "published": "2026-12-11T06:23:16+00:00"
+  },
+  {
+    "id": "cec9c04107f33087839468715ecf6e3f107f03b45c608e3d059445e89ce84ca5",
+    "source": "The Guardian",
+    "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+    "summary": "<p>This blog is now closed</p><ul><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff\">Exclusive: Woolworths cyber-attack was far greater than reported</a></p></li><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline\">Australian attorney general’s department hit by cyber-attack as Woolworths remains offline</a></p></li></ul><p>Albo said that “we are in an active conflict” and that fighting modern threats “is a shared responsibility”.</p><p>“We are being tested constantly. Whether it be by foreign state actors or organised crime. So the threat is very real. I think the instances that we’ve seen reinforce that everybody faces that threat, and that there are vulnerabilities right across the board. But we don’t stand alone. This is a shared responsibility. Government and business are working together.”</p><p>We know that there’s pressures on but we’re dealing with it calmly, in a coordinated way, in order to get things done. We’re also doing it strategically, which is why we’re engaged through one of the things that the national coordination mechanism does, [which] is to bring in state and territory governments as well.</p><p>I’m leaving to do my work. It has the support of the business community, who want me to engage. This is a global issue.</p><p>The idea that you solve it without engaging is, quite frankly, putting politics before effectiveness. That’s something I won’t do. I will do my job. My job is to represent Australia and to be a strong advocate for Australia’s national interests. That’s why I engage.</p> <a href=\"https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+    "published": "2026-12-11T06:16:00+00:00"
+  },
+  {
+    "id": "fa14201c568349dc9ca9144684babeaadd681c4d975a79223b0d2303d4cf1e52",
+    "source": "The Guardian",
+    "title": "‘Money, desperation, opportunism’ behind Alan Jones allegations, defence says in closing submissions",
+    "summary": "<p>Broadcaster’s barrister says ‘rivalry, treachery, double dealing’ are at heart of indecent assault case</p><ul><li><p>Listen to the podcast <a href=\"https://www.theguardian.com/australia-news/series/alan-jones-on-trial\">Alan Jones on Trial</a></p></li><li><p><a href=\"https://www.theguardian.com/media/article/2024/aug/28/weekly-beast-email-austrailan-media-diary-free-newsletter-subscribe-sign-up?CMP=cvau_sfl\">Sign up for Guardian Australia’s free weekly media newsletter here</a></p></li></ul><p>A judge has been urged to find Alan Jones not guilty of indecently assaulting five men driven by “treachery and opportunism”.</p><p>The former shock jock has pleaded not guilty to 21 charges of indecent assault and sexual touching between 2003 and 2020.</p><p>Listen to the podcast <a href=\"https://www.theguardian.com/australia-news/series/alan-jones-on-trial\">Alan Jones on Trial</a></p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/11/alan-jones-trial-defence-closing-arguments-money-desperation-opportunism-ntwnfb\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/11/alan-jones-trial-defence-closing-arguments-money-desperation-opportunism-ntwnfb",
+    "published": "2026-12-11T06:05:18+00:00"
+  },
+  {
+    "id": "6834d99f2522581384103534289f88f515618e7a6bc0bb6325b7151c205ddf3f",
+    "source": "BBC World",
+    "title": "Cubans' mental health at breaking point as US blockade bites",
+    "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
+    "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T06:03:06+00:00"
+  },
+  {
+    "id": "e02e59279f654a8c74a7e8eafc624ddb01b48de89c264c0adb4ecdc37f07ec5a",
+    "source": "The Guardian",
+    "title": "Older people who heat homes with solid fuel see lung function decline faster, says study",
+    "summary": "<p>Researchers raise concern over ‘newer threats’ to lung health amid increase in home wood-burning in England</p><p>Older people who heat their homes with solid fuel experience faster declines in their lung function, researchers have said.</p><p>The finding comes from a 19-year study of nearly 20,000 people <a href=\"https://www.elsa-project.ac.uk/\">aged over 50 and living in England</a>. Every two years they filled in questionnaires about their health and lifestyle. A major change was the way people heated their homes.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/11/wood-burning-stoveolder-people-heat-solid-fuel-lung-function\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/environment/2026/dec/11/wood-burning-stoveolder-people-heat-solid-fuel-lung-function",
+    "published": "2026-12-11T06:00:49+00:00"
+  },
+  {
+    "id": "c1a7f43e0729304282865cb0facbaa4763fd3f7240039cca53ebb9e6778b3efb",
+    "source": "The Guardian",
+    "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
+    "summary": "<p>The treasurer says the midyear economic and fiscal outlook strikes a ‘careful balance’ but critics say cuts should be aimed at big business</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">daily political email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The treasurer, Jim Chalmers, has handed down the midyear budget update, delivering $13bn in spending cuts and attempting to reset a difficult political reality for the Albanese government.</p><p>The 300-page economic and fiscal outlook outlined changes to longstanding programs, delays to infrastructure spending and changes to essential services. Here’s everything you need to know.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
+    "published": "2026-12-11T05:39:56+00:00"
+  },
+  {
+    "id": "a4459ca741d5877f4fe7039948df630219f5cbfecaa3baf67f5b4a9c3fb6ddc6",
+    "source": "Al Jazeera",
+    "title": "Modi’s Canada visit signals sharp break from Trudeau-era tensions",
+    "summary": "India-Canada relations in swift repair as PM Carney prioritises trade over New Delhi&#039;s alleged transnational crimes.",
+    "url": "https://www.aljazeera.com/features/2026/12/11/modis-canada-visit-signals-sharp-break-from-trudeau-era-tensions?traffic_source=rss",
+    "published": "2026-12-11T05:20:11+00:00"
+  },
+  {
+    "id": "1449d9942b29d93e48e30e4980f9a745cbbf1875edda0400b5e749a87c8b3a35",
+    "source": "Al Jazeera",
+    "title": "Lebanese army launch flares as pro-Hezbollah protests enter 10th day",
+    "summary": "Pro-Hezbollah protests entered their 10th day in Beirut, with roadblocks forcing a cabinet meeting postponement.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_lebanese-army-launch-flares-pro-hezbollah-protests-111226?traffic_source=rss",
+    "published": "2026-12-11T05:11:05+00:00"
+  },
+  {
+    "id": "cd46b4d54e1c0fd551465bdbfb947d0e0e15f7561d2d32c13c32e7bb5ca19d3a",
+    "source": "Al Jazeera",
+    "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
+    "summary": "Yemen&#039;s government aims to challenge Houthi control of telecoms with a new $810m Saudi-backed company.",
+    "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
+    "published": "2026-12-11T05:04:56+00:00"
+  },
+  {
+    "id": "b78082dbcaa12edb4b8be88423a055d59816b8991019fccb4e8d0c1967e37fee",
+    "source": "Al Jazeera",
+    "title": "Jerusalem bakers struggle to keep traditional bread heritage alive",
+    "summary": "Despite new UNESCO status for traditional sesame bread, many challenges remain for ka&#039;ak al-Quds bakers.",
+    "url": "https://www.aljazeera.com/features/2026/12/11/jerusalem-bakers-struggle-to-keep-traditional-bread-heritage-alive?traffic_source=rss",
+    "published": "2026-12-11T05:04:08+00:00"
+  },
+  {
+    "id": "addbdab852194087cfc85e86ce7c3d0381a3b96f4453f2e76c00e6f33e1f191a",
+    "source": "Al Jazeera",
+    "title": "Sudanese find refuge in Chad again as war upturns West Darfur",
+    "summary": "Chad has become a place of refuge for Sudanese in West Darfur fleeing war again.",
+    "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
+    "published": "2026-12-11T05:02:53+00:00"
+  },
+  {
+    "id": "7dd273a0f9c96a64290bdc04f6b8636baf3cbeca1718745732b5a950fcfa5dd9",
+    "source": "The Guardian",
+    "title": "Burnham expected to be drawn into battle over new UN secretary general",
+    "summary": "<p>UAE to try to break deadlock over Lana Nusseibeh’s candidacy at G20 summit in Miami next week</p><p>Andy Burhham is likely to be drawn into the battle over the next UN secretary general after diplomats agreed that an effort should be made to<a href=\"https://www.theguardian.com/world/2026/nov/30/united-nations-at-stalemate-in-vote-to-elect-new-secretary-general\"> resolve the deadlock</a> at the G20 summit in Miami next week.</p><p>The leaders of the permanent members of the security council will try to agree on a candidate at the summit, or agree to appoint a caretaker for an indefinite period.</p> <a href=\"https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+    "published": "2026-12-11T05:00:47+00:00"
+  },
+  {
+    "id": "fdd2c63bdc7e975e1f9033523ce8e7ceb58860edd361680efe906a192e7d72e6",
+    "source": "Al Jazeera",
+    "title": "Can Eisenkot match Netanyahu’s closeness to Trump?",
+    "summary": "Al Jazeera’s Alan Fisher explains what Gadi Eisenkot’s leadership could mean for US-Israel ties.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss",
+    "published": "2026-12-11T04:59:58+00:00"
+  },
+  {
+    "id": "649407d2a723146487bd17f806edecd0b3f98d163a820b203973fabb899d119e",
+    "source": "BBC World",
+    "title": "Africa's $10bn startup boom in question as firms close shop",
+    "summary": "Since 2022, some of Africa's most heavily funded businesses have shut down leaving thousands out of jobs.",
+    "url": "https://www.bbc.co.uk/news/articles/cw2030nv7e46o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T04:57:17+00:00"
+  },
+  {
+    "id": "53097c07c4c4e712917d5c85382085981a2885e1289a7697038fe810d0690af1",
+    "source": "The Guardian",
+    "title": "Plain cakes and fewer parties: Santa tightens his belt in Japan amid surging prices",
+    "summary": "<p>Stores in the world’s fourth-largest economy offering cheaper versions of items that once symbolised a brief period of indulgence</p><p><a href=\"https://www.theguardian.com/world/japan\">Japan</a> is preparing for Christmas with more “Bah humbug” than “Ho, ho, ho”, as inflationary pressures take the seasonal cheer out of everything from cakes to partying.</p><p>Surging consumer prices in the world’s fourth-biggest economy are forcing households and workplaces to tighten their belts for what promises to be a more frugal festive season.</p> <a href=\"https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
+    "published": "2026-12-11T04:54:06+00:00"
+  },
+  {
+    "id": "99495a53732bb454b745f5136b72692c7ce0aa04e443e2fad9077058579c5d8e",
+    "source": "BBC World",
+    "title": "Who is Time Person of The Year Dario Amodei?",
+    "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+    "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T04:44:15+00:00"
+  },
+  {
+    "id": "5a66bcaa128e0370c513341ec87586bb3f88dfd4545d035ed6260a0bab8b51b4",
+    "source": "NPR World",
+    "title": "Italy's Meloni emerges as far right's power broker",
+    "summary": "As Europe's nationalist right gains electoral ground, Italy's Prime Minister Giorgia Meloni is emerging as a key power broker.",
+    "url": "https://www.npr.org/2026/12/11/nx-s1-6071833/italys-meloni-emerges-as-far-rights-power-broker",
+    "published": "2026-12-11T04:40:24-05:00"
+  },
+  {
+    "id": "813852c0db831970398acef4c307e57dd5c326afc095e49242e310eda21b9784",
+    "source": "NPR World",
+    "title": "Israel's future under its new prime minister Gadi Eisenkot",
+    "summary": "NPR's A Martinez speaks to former Israeli diplomat Alon Pinkas about what the future of Israel looks like under the country's new Prime Minister, Gadi Eisenkot.",
+    "url": "https://www.npr.org/2026/12/11/nx-s1-6071836/israels-future-under-its-new-prime-minister-gadi-eisenkot",
+    "published": "2026-12-11T04:39:48-05:00"
+  },
+  {
+    "id": "c62970fd41256359877ea294f71bfc93b8182c80bf3df2462a29e83b1eb82002",
+    "source": "NPR World",
+    "title": "Israel's new prime minister Gadi Eisenkot is sworn in, unseating Netanyahu",
+    "summary": "Israel's Gadi Eisenkot replaces Benjamin Netanyahu, who has dominated the country's politics for three decades, as prime minister",
+    "url": "https://www.npr.org/2026/12/11/nx-s1-6072180/israels-new-prime-minister-gadi-eisenkot-is-sworn-in-unseating-netanyahu",
+    "published": "2026-12-11T04:39:32-05:00"
+  },
+  {
+    "id": "421d806eda7b98a9cb6697f99a8673512bf4b234d9cdc441f9dd5e2a631c0d71",
+    "source": "Al Jazeera",
+    "title": "Will the US government shut down? Here’s what to know",
+    "summary": "Congressional leaders hustle to avert a government shutdown before the Friday deadline.",
+    "url": "https://www.aljazeera.com/news/2026/12/11/will-the-us-government-shut-down-heres-what-to-know?traffic_source=rss",
+    "published": "2026-12-11T04:26:04+00:00"
+  },
+  {
+    "id": "4b9f38cb9477231cb2c992e3465be88fd3a707e80d4f7897baf34990490a5ae8",
+    "source": "Al Jazeera",
+    "title": "Anthropic says ‘catastrophic’ AI risks have grown since last assessment",
+    "summary": "Claude creator says cataclysmic risks from misalignment and automated AI development have risen since August.",
+    "url": "https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment?traffic_source=rss",
+    "published": "2026-12-11T04:18:58+00:00"
+  },
+  {
+    "id": "000e27fe00d2d32fddb3edf83bdd63b04e4fc451f77f72c5571613ca51f8006f",
+    "source": "BBC World",
+    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+    "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T04:17:38+00:00"
+  },
+  {
+    "id": "0af945c733e5b55067443080cb107354d5efc884e69c1e4ffa7ea693a0db8f41",
+    "source": "Al Jazeera",
+    "title": "US House votes again to end war on Iran, with support of four Republicans",
+    "summary": "Four Republicans join Democrats in backing the measure as lawmakers also push to cut funding for the war.",
+    "url": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
+    "published": "2026-12-11T04:16:11+00:00"
+  },
+  {
+    "id": "4529960eaa4b10a0b28d6fb0316b1df512a4991b2bc0d4300da629f0f0bb5124",
+    "source": "DW News",
+    "title": "Ursula von der Leyen rules out third term as EU chief",
+    "summary": "Von der Leyen did not say what she plans to do when her current term ends in 2029, but stressed that she wanted to spend more time with family.",
+    "url": "https://www.dw.com/en/ursula-von-der-leyen-rules-out-third-term-as-eu-chief/a-80196001?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-11T04:01:00Z"
+  },
+  {
+    "id": "806b7fcebcf933e8d9e42a534fe50c33e4f107f9d48f967bc32630cba33f44c6",
+    "source": "Al Jazeera",
+    "title": "Thai PM Anutin Charnvirakul survives no-confidence vote",
+    "summary": "Prime minister survives parliamentary no-confidence vote with the backing of 346 lawmakers.",
+    "url": "https://www.aljazeera.com/news/2026/12/11/thai-prime-minister-survives-no-confidence-vote?traffic_source=rss",
+    "published": "2026-12-11T03:25:55+00:00"
+  },
+  {
+    "id": "9c30a63d7baf2c358d024b33966b7764d586dbca674415b9053e45c6bd34c0f3",
+    "source": "BBC World",
+    "title": "Anthony Albanese reassures Australians after high profile cyber attacks",
+    "summary": "The Australian prime minister says he will raise the issue with tech leaders at the G20 summit in Miami.",
+    "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T03:11:04+00:00"
+  },
+  {
+    "id": "abcca09d19ff02100962531b00bed5e27f107d5b8adff59616bfa1e1877629fb",
+    "source": "The Guardian",
+    "title": "House passes war powers act directing Trump to withdraw US forces from Iran conflict – as it happened",
+    "summary": "<p>This live blog is now closed.</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution\">US House passes fourth war powers resolution in effort to end Iran war</a></p></li><li><p><a href=\"https://www.theguardian.com/news/2026/feb/17/sign-up-for-the-breaking-news-us-email-to-get-newsletter-alerts-direct-to-your-inbox?utm_medium=ACQUISITIONS_STANDFIRST&amp;utm_campaign=BN22326&amp;utm_content=signup&amp;utm_term=standfirst&amp;utm_source=GUARDIAN_WEB\">Sign up for the Breaking News US email</a></p></li></ul><p>Trump also gave faint and rare praise to Alexandria Ocasio-Cortez, the progressive congresswoman who announced she would run for US Senate in 2028.</p><p><strong>“I give her a lot of credit, she came from a different place in life, she was a bartender, we all know a lot of bartenders, and now she’ll be a senator most likely, so I give her a lot of credit,”</strong> Trump said.</p> <a href=\"https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+    "published": "2026-12-11T02:59:20+00:00"
+  },
+  {
+    "id": "bbf4745a671afcd73db24ffeda8d44e393c06f8388f22be67578e47295b37ec2",
+    "source": "Al Jazeera",
+    "title": "Netanyahu is out. So what’s next for Palestinians?",
+    "summary": "Gadi Eisenkot has replaced Benjamin Netanyahu as Israel’s prime minister. Could things change for Palestinians?",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/netanyahu-is-out-so-whats-next-for-palestinians?traffic_source=rss",
+    "published": "2026-12-11T02:45:56+00:00"
+  },
+  {
+    "id": "78b6d796ab3c837bdd1c62e1b6f4f8282e04e0607a312842709018364a17b184",
+    "source": "The Guardian",
+    "title": "NBA star Dwyane Wade’s eldest son charged with attempted murder and animal cruelty",
+    "summary": "<p>Zaire Wade, 24, pleaded not guilty to all charges stemming from an incident that took place last June</p><p>Zaire Wade, the 24-year-old son of former NBA star Dwyane Wade, has been charged in Los Angeles with attempted murder and animal cruelty in connection with an altercation involving his girlfriend, according to court documents.</p><p>Wade was arrested 21 June in Burbank, in Los Angeles county, and initially charged with felony domestic violence. An indictment unsealed this week shows he now faces three more counts – felony attempted murder, felony cruelty to an animal and misdemeanor exhibiting a firearm.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/10/zaire-wade-attempted-murder-animal-cruelty-charge\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/us-news/2026/dec/10/zaire-wade-attempted-murder-animal-cruelty-charge",
+    "published": "2026-12-11T02:44:46+00:00"
+  },
+  {
+    "id": "53b1e2d87ee21bc4123fb32b0787e78e26cda57a16d7002ecb15873f96356749",
+    "source": "BBC World",
+    "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+    "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+    "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T02:42:20+00:00"
+  },
+  {
+    "id": "52d81c49b0913cf24f7006776e25909b13dc129199810d0f5fc3bbcff71ae2f4",
+    "source": "The Guardian",
+    "title": "World leaders welcome Eisenkot’s election – as it happened",
+    "summary": "<p>This blog is now closed. See our full reports:</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu\">Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu</a></p></li><li><p><a href=\"https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics\">Explained: is this the end of Netanyahu’s political career?</a></p></li></ul><p>About an hour after <a href=\"https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates?page=with%3Ablock-6b1ab3978f08330801053c69#block-6b1ab3978f08330801053c69\">Netanyahu’s arrival at the Knesset</a>, <strong>Gadi Eisenkot has been pictured walking into the Israeli parliament.</strong> He is on course to pull off a narrow victory in a confidence vote for a new minority government.</p><p><em>in Jerusalem</em></p> <a href=\"https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+    "published": "2026-12-11T02:40:37+00:00"
+  },
+  {
+    "id": "e34509a04578b0b26d4d7353e55aed4eec00e9d4bdca36c8a19f527731359da5",
+    "source": "Al Jazeera",
+    "title": "Salman Rushdi attacker gets 10 more years for aiding Hezbollah",
+    "summary": "Hadi Matar was found guilty for acting on behalf of Hezbollah, a US-designated terrorist organisation.",
+    "url": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
+    "published": "2026-12-11T02:23:25+00:00"
+  },
+  {
+    "id": "bdac4f730ef7fdbcca12e484376566b87e2f2704f369f419759d9b764b412bcb",
+    "source": "Al Jazeera",
+    "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
+    "summary": "US and South Korea agree to revive stalled nuclear talks, six months after the first round of negotiations in Seoul.",
+    "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
+    "published": "2026-12-11T02:04:58+00:00"
+  },
+  {
+    "id": "e1aa3a4b01f29f00734457e35b5d4ea84ed3630203d42c488be829c44d140c3a",
+    "source": "Al Jazeera",
+    "title": "US lawmakers blast Nvidia CEO after classified hearing",
+    "summary": "US lawmakers react after grilling Nvidia CEO Jensen Huang in a nearly three-hour, closed-door hearing.",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss",
+    "published": "2026-12-11T01:50:51+00:00"
+  },
+  {
+    "id": "6df91479516eb6d4d88563704f38e25c3306cab3afec149fa5cb4a7e297d3292",
+    "source": "Al Jazeera",
+    "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
+    "summary": "Sindarov secured the title with a game to spare in the 14-game match against Gukesh Dommaraju of India.",
+    "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
+    "published": "2026-12-11T01:42:30+00:00"
+  },
+  {
+    "id": "3a53bb41806ab74903b06fb63a310fef0ccfc4d32c878b769f9ad7720a5e41b6",
+    "source": "Al Jazeera",
+    "title": "Nvidia’s Huang announces new safeguards to prevent chip transfers to China",
+    "summary": "Jensen Huang&#039;s third appearance before US Congress receives cool reaction from lawmakers.",
+    "url": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
+    "published": "2026-12-11T01:34:40+00:00"
+  },
+  {
+    "id": "b4920b6b231e81163a80a417039b69c825228dcc33efa7947e6b9a6970ba691d",
+    "source": "BBC World",
+    "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
+    "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+    "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T00:57:03+00:00"
+  },
+  {
+    "id": "4522dd864b822d3e7f16309019cb566aafb468bdf2c51bd7e93d0b746ca241c3",
+    "source": "BBC World",
+    "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+    "summary": "Bangladesh accuses India of stalling negotiations to renew the water-sharing treaty that expires this week.",
+    "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T00:42:04+00:00"
+  },
+  {
+    "id": "1abe35aad622d94ccd9d32bc0a3b89a7db5995da121cc34ea9e146d0e53ec529",
+    "source": "The Guardian",
+    "title": "Florida governor Ron DeSantis crosses grim milestone of 50 executions in office",
+    "summary": "<p>Term-limited governor’s last execution was Willie Crain, 80, who was killed for the 1998 murder of a seven-year-old girl</p><p>Ron DeSantis, Florida’s pugnacious Republican governor, crossed<strong> </strong>a grim milestone on Thursday when he presided over his 50th execution while in office.</p><p>Willie Crain, 80, was put to death at 6.12pm local time on Thursday at Florida state prison in Raiford for the 1998 murder of a seven-year-old girl. It was DeSantis’s final execution, before the term-limited governor steps down next month.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/10/ron-desantis-50th-florida-execution\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/us-news/2026/dec/10/ron-desantis-50th-florida-execution",
+    "published": "2026-12-11T00:39:34+00:00"
+  },
+  {
+    "id": "30b3e2b9f62f3926970538d4531194c31b52c9bcf6138ffff2755b4dd2ab6f3d",
+    "source": "BBC World",
+    "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+    "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
+    "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-11T00:12:22+00:00"
+  },
+  {
+    "id": "a533f5c34d480eadfa9b34b45e0d8aaccf6f93a5f6f96c6a245e778db24970fc",
+    "source": "The Guardian",
+    "title": "US House passes fourth war powers resolution in effort to end Iran war",
+    "summary": "<p>Resolution introduced by Thomas Massie passes by 213-208 vote, with support of all Democrats and four Republicans</p><p>The US House of Representatives on Thursday for a fourth time approved a resolution intended to force Donald Trump to end the war with Iran, dealing the president a likely symbolic rebuke weeks before Democrats are set to take control of Congress.</p><p>The war powers resolution introduced by Republican congressman Thomas Massie passed by a 213-208 vote, with the support of all Democrats and four Republicans.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+    "published": "2026-12-10T23:43:53+00:00"
+  },
+  {
+    "id": "ef40cdfebef044712f3ec71a2bf3793841c8781ec3ddbccce1d3bcb6d0354d23",
+    "source": "BBC World",
+    "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+    "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
+    "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T23:43:05+00:00"
+  },
+  {
+    "id": "49e45368bf028cc6fa10c6343c7daa9d1d0779dbb0f62f0e68575ce95ad85473",
+    "source": "The Guardian",
+    "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+    "summary": "<p>New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government</p><p>Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national rupture and division” and restore his country’s international standing, after four years of far-right rule.</p><p>On Thursday the former military chief won a confidence vote on his new government in the Knesset by a vote of 58 to 50. Eisenkot’s opponents shouted at lawmakers who voted in favour.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+    "published": "2026-12-10T22:55:10+00:00"
+  },
+  {
+    "id": "1cef7fee88c17f7b1d5c9e9d1d54a8d81e067e4e0364b906cf74fa19eb11d341",
+    "source": "BBC World",
+    "title": "Looking back at the career of American Pie singer Don McLean",
+    "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+    "url": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T22:16:10+00:00"
+  },
+  {
+    "id": "fdb17a1032126aea53fd8c6013bca44935c4ee4eca8fb7c61abfa2c38c11de4b",
+    "source": "BBC World",
+    "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+    "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
+    "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T22:12:55+00:00"
+  },
+  {
+    "id": "0ed198983b7d5f8b90031fa172600d98526add0e07968e2487e3ec7f5d09f7ff",
+    "source": "BBC World",
+    "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+    "summary": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
+    "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T21:37:53+00:00"
+  },
+  {
+    "id": "0f3cefb3748ab584b62401c6b12234c3063ecacc4417945f45c0193a8202ed41",
+    "source": "BBC World",
+    "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+    "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
+    "url": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T21:05:53+00:00"
+  },
+  {
+    "id": "6d282eb5599538facfad3f402d451c278eb6d27c887033a9d11da9129d3bcc40",
+    "source": "The Guardian",
+    "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+    "summary": "<p>The former Israeli PM faces a corruption trial and is wanted by the ICC, but he will be poised to return if the new government fails</p><p>Benjamin Netanyahu has been ousted as Israel’s prime minister, but no one acquainted with his long career is writing his political obituary just yet – let alone declaring the end of the Netanyahu era.</p><p>He has dominated Israeli politics for three decades, but has spent more than 10 of those years out of government. He has been ousted from the prime minister’s office twice before, in 1999 and 2021 – and after the first of those defeats left politics altogether – but he made comebacks both times.</p> <a href=\"https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics",
+    "published": "2026-12-10T20:24:24+00:00"
+  },
+  {
+    "id": "80b47c859ce7f159305a274f5a602c150346873778c90dbcab4b4faed2a5bed9",
+    "source": "The Guardian",
+    "title": "Buyer of Diana’s ‘revenge dress’ that sold at auction for $5.8m revealed",
+    "summary": "<p>‘I know what I’m buying,’ says owner of Museo de la Moda, a fashion museum in Santiago, Chile, that acquired garment</p><p>The buyer of the $5.8m (£4.4m) “<a href=\"https://www.theguardian.com/uk-news/2026/dec/09/princess-diana-revenge-dress-auction\">revenge dress</a>” worn by Diana, Princess of Wales, has been revealed as a fashion museum in Santiago, Chile.</p><p>The Museo de la Moda confirmed to the Guardian that they acquired the garment on Wednesday, after <a href=\"https://pagesix.com/2026/12/10/style/princess-dianas-revenge-dress-mystery-buyer-revealed-after-paying-nearly-6m-for-iconic-piece/\">Page Six</a> reported that they did so for two reasons: to include it in their permanent collection and also as part of a collaboration with the <a href=\"https://madparis.fr/\">Musée des Arts Décoratifs</a> in Paris on its upcoming <a href=\"https://madparis.fr/Diana-Le-pouvoir-de-la-mode\">“Diana: The Power of Fashion”</a> exhibition.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/10/diana-revenge-dress-buyer-revealed",
+    "published": "2026-12-10T20:13:00+00:00"
+  },
+  {
+    "id": "e173c0ae26611c45be1e52bdd1e10e034d27fa246135937bb57fd7c80323a5a5",
+    "source": "The Guardian",
+    "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+    "summary": "<p>Carney says agency, equivalent to UK’s MI6, will mean ‘greater strategic autonomy’ after decades relying on US</p><p>Canada will launch its first foreign spy agency amid a rupture of geopolitical alliances and has pledged to use its new powers “to determine its own destiny”.</p><p>Announcing the plan on Thursday, Mark Carney, the prime minister, said Canada was the only member of the G7 group of industrialised democracies without its own foreign spy service.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
+    "published": "2026-12-10T20:12:34+00:00"
+  },
+  {
+    "id": "47012cb6681a5784e77a0a4cf515ced996aa4a52ed86bc4fc27f178436593ba1",
+    "source": "BBC World",
+    "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+    "summary": "Artists fear the changes could weaken copyright laws, turning the country into \"a kind of pariah\".",
+    "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T19:28:58+00:00"
+  },
+  {
+    "id": "89a42b61df3f458f224f75858a298078d2a94dc0f40f3754f60f68f0c5cc25c7",
+    "source": "The Guardian",
+    "title": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
+    "summary": "<p>The insects seem to have ‘soft spot’ for those who drink more beer or share a bed at such events, scientists claim</p><p>It might not make for the most hedonistic experience, but festivalgoers may wish to forgo beer and bed-hopping to avoid mosquito bites, research suggests.</p><p>Scientists have found that people who reported drinking more beer or sharing their bed with others at such events were more attractive to mosquitoes.</p> <a href=\"https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
+    "published": "2026-12-10T19:24:11+00:00"
+  },
+  {
+    "id": "1178ce5bc27c266911d083f1068623f6de4d330714bbd4db363c0609229e5a13",
+    "source": "BBC World",
+    "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+    "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+    "url": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T19:23:11+00:00"
+  },
+  {
+    "id": "0d64c2ee17ee5830f42f679f2d860494274df51b220625972f1f7e79b55c2586",
+    "source": "The Guardian",
+    "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
+    "summary": "<p>State-owned utility committed to investing in first phase of six nuclear power plants to operate from 2038</p><p>Europe’s biggest nuclear power renaissance of this century is to move ahead as France prepares to spend €100bn (£83bn) on the first phase of its most ambitious atomic programme of the last two decades.</p><p>The French state-owned utility EDF committed on Thursday to investing in six nuclear power plants that will start operating from 2038, launching Emmanuel Macron’s plans for an ambitious decades-long nuclear revival.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
+    "published": "2026-12-10T18:59:41+00:00"
+  },
+  {
+    "id": "38ff8f972a1dc87d361a3181f2703db0c91f544cee169c452500da9b1b7d5844",
+    "source": "BBC World",
+    "title": "President Trump is now an FBI Special Agent. What does that mean?",
+    "summary": "The BBC's Bernd Debusmann explains why the US president's new badge might be real - but the powers are not.",
+    "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T18:59:39+00:00"
+  },
+  {
+    "id": "e3cbb0a81d1ae18c9b884e9e2d26f2d29d38965045489ca11ad17b5fdbea2cad",
+    "source": "BBC World",
+    "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+    "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
+    "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T18:01:01+00:00"
+  },
+  {
+    "id": "329c0f9852a1a2d92214571bcac9c4d9bc3c88019c558a90dc3ff8c43c8ffb3e",
+    "source": "The Guardian",
+    "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+    "summary": "<p>Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/10/tell-us-are-you-affected-by-uks-ban-on-entries-from-eritrea\">Tell us: are you affected by UK’s ban on entries from Eritrea?</a></p><p></p></li></ul><p>All Eritreans have been banned from visiting the UK in an unprecedented move by the UK government, prompting concern from refugee and human rights organisations.</p><p>The Home Office said it was the first time visas had been suspended for an entire country and followed the Eritrean government’s refusal to take back criminals and those whose applications for refuge had been dismissed.</p><p>The picture on this article was changed on 10 December 2026 to better reflect the details of the story.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+    "published": "2026-12-10T17:42:51+00:00"
+  },
+  {
+    "id": "943706d8d23cc0fcdbb8db397f051bd214e6506bb99e3f0c3d338fc174e325d8",
+    "source": "BBC World",
+    "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+    "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
+    "url": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T17:31:39+00:00"
+  },
+  {
+    "id": "4e822d787a08d76857a8abb46f7a4d2e3d8aaed28fed8e1930d2a6a35324ed2c",
+    "source": "The Guardian",
+    "title": "AfD’s Ulrich Siegmund joins Germany’s 16 state leaders at meeting led by Merz",
+    "summary": "<p>Other premiers at odds over how to interact with the new far-right leader of Saxony-Anhalt at gathering in Berlin</p><p>The newly elected state leader of Saxony-Anhalt, the first far-right head of a German state since 1945, said his presence at a gathering of the country’s 16 state premiers on Thursday was an “important and historic symbol of democracy”.</p><p>Having been sworn into office on Tuesday, Ulrich Siegmund’s presence in Berlin marks the first time the anti-immigrant Alternative für Deutschland has participated at the meeting to discuss wide-ranging federal policies. It was called by the chancellor, Friedrich Merz, who was encountering Siegmund for the first time.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz",
+    "published": "2026-12-10T17:22:57+00:00"
+  },
+  {
+    "id": "f043297380afd2937eab0d439edb133204c509893851da773fb5e9fee6a3d4ff",
+    "source": "BBC World",
+    "title": "How much crime is there on the New York City subway?",
+    "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
+    "url": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T16:46:44+00:00"
+  },
+  {
+    "id": "5804e4078845e5f9b9b754ab3a34af2ed370e5196cb0df22288e54571b002989",
+    "source": "BBC World",
+    "title": "What can Germany's far-right AfD do with its new power in east?",
+    "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+    "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T16:12:12+00:00"
+  },
+  {
+    "id": "37917bb1d3292ede8c2a218996461d29ee6cf367f0811dea8f92fc6135104e2d",
+    "source": "BBC World",
+    "title": "ChatGPT spots man is having stroke in chat about tech support",
+    "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+    "url": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T16:09:02+00:00"
+  },
+  {
+    "id": "e4579d18771bc31a32c3bffa3749e24fee3b650c27b816850a49631a7b27b3d7",
+    "source": "BBC World",
+    "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+    "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+    "url": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T15:21:37+00:00"
+  },
+  {
+    "id": "3e5c347abd3ea144a308af9503cbb013520a5318c8550d124e5508ae3b92f28c",
+    "source": "DW News",
+    "title": "Can India's rare earth industry challenge China's dominance?",
+    "summary": "India has the mineral resources but lacks China's processing capacity. New Delhi is looking abroad to form partnerships while developing rare earths at home.",
+    "url": "https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-10T14:10:00Z"
+  },
+  {
+    "id": "d09dec58415973e2420cb0a29c91c1f40989241d72aa138892bb2b8e9e3586e1",
+    "source": "BBC World",
+    "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+    "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
+    "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T13:44:50+00:00"
+  },
+  {
+    "id": "367ab0ba484bc858284feeb73fe5c472a56c070fa8c5158ef65e9a5857d258cd",
+    "source": "The Guardian",
+    "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+    "summary": "<p>Africa minister Kirsty McNeill says report shows hunger has become ‘a deliberate tactic inflicted on innocent civilians’</p><p>The use of starvation as a weapon of war in Sudan is “an affront to our shared humanity”, the UK’s Africa minister, Kirsty McNeill, has said after studying a report on the conflict.</p><p>The investigation by the Centre for Information Resilience (CIR) blames the government’s Sudanese Armed Forces for exploiting food shortages. But it says their paramilitary enemies – the Rapid Support Forces – are even more guilty.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+    "published": "2026-12-10T12:00:27+00:00"
+  },
+  {
+    "id": "201d8071241e9e9b03a5c29134c31994068fb38caed972348590d3e4e986cf43",
+    "source": "UN News",
+    "title": "‘The issue is political’: UN ready to help move critical goods across Black Sea, says UNOPS chief",
+    "summary": "The UN can put in place a mechanism to allow grain, fertilizer and other critical commodities to move across the Black Sea, but only if the parties have the political will, the head of the UN Office for Project Services (UNOPS) said on Thursday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168983",
+    "published": "2026-12-10T12:00:00+00:00"
+  },
+  {
+    "id": "9f6d15b22945cb40d7c9cf1b5787173d7c9187ecfda091de0d027187cc4e1d32",
+    "source": "UN News",
+    "title": "Genocide prevention needs greater investment as new risks emerge, UN adviser warns",
+    "summary": "The international community must invest more in preventing genocide amid rising global tensions, rapid technological change and challenges to the international legal order, the UN’s Special Adviser on the Prevention of Genocide warned on Thursday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168982",
+    "published": "2026-12-10T12:00:00+00:00"
+  },
+  {
+    "id": "269f970e20a3ff54fa578bc61c3a8e217489115af18fcc03382ad86700fcf6d4",
+    "source": "UN News",
+    "title": "World News in Brief: Deadly floods in Gaza, Human Rights under attack, and famine risk in Yemen",
+    "summary": "More people in Gaza are being killed, injured and displaced as heavy rain continues to batter the territory, where many are living in unsafe conditions amid severely damaged infrastructure. The warning issued on Thursday by the UN Office for the Coordination of Humanitarian Affairs (OCHA) follows the collapse of six structures since last evening, including three war-damaged buildings.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+    "published": "2026-12-10T12:00:00+00:00"
+  },
+  {
+    "id": "b50ff7230f2ad1f7c8685df11a4c1e0616ae39f5c1552dd827e4766fe1c3887e",
+    "source": "UN News",
+    "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+    "summary": "A record 8.7 million people in South Sudan are projected to face high levels of acute food insecurity during next year’s lean season, after dry spells and conflict wrecked this year’s harvest, three UN agencies warned on Thursday.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+    "published": "2026-12-10T12:00:00+00:00"
+  },
+  {
+    "id": "83c08f9fad7ff07760c47852cafb030c0ac794ec65fc3c58ec4c8238889bd5f6",
+    "source": "UN News",
+    "title": "‘A minister of water without water’: UN conference closes with call for action, not just talk",
+    "summary": "For most of the ministers in Abu Dhabi this week, water scarcity is a line in a policy paper. For Pemmy Majodina, it is&nbsp;something she grew up with – and her home village still lives with it.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168977",
+    "published": "2026-12-10T12:00:00+00:00"
+  },
+  {
+    "id": "5afdff43bd07faf6e8c60570c0ca106a4017d55598980f9102e3e69e6a399425",
+    "source": "UN News",
+    "title": "Security Council LIVE: Afghanistan in the spotlight",
+    "summary": "Amid sporadic deadly violence, soaring opium production, growing hunger and rising calls for the Taliban to end discriminatory restrictions against women and girls, the UN Security Council focused on Afghanistan on Thursday, with briefings by top UN officials and civil society on the current situation on the ground.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168975",
+    "published": "2026-12-10T12:00:00+00:00"
+  },
+  {
+    "id": "ddaba7434a1ce89cfcb49211176fc20e7a416106a810d7bfd6d6e7ae0a82a24f",
+    "source": "UN News",
+    "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
+    "summary": "Opium poppy cultivation in Myanmar rose by nine per cent to 58,100 hectares in 2026.\nCultivation in northern Shan State increased by 48 per cent.\nBuying food is the main reason farmers give for growing opium.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168973",
+    "published": "2026-12-10T12:00:00+00:00"
+  },
+  {
+    "id": "ed1e48d27e54cd5149cf331035cfc960b07f9591972659c6a6967935bba6d319",
+    "source": "UN News",
+    "title": "‘Stand with children’: UNICEF launches $7.63 billion appeal for 2027",
+    "summary": "The UN child rights agency, UNICEF, is seeking $7.63 billion to deliver lifesaving assistance to 73 million children worldwide next year.&nbsp;",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168972",
+    "published": "2026-12-10T12:00:00+00:00"
+  },
+  {
+    "id": "c6d890fc17019b55ea478f7022b21cf1f00cb4e2da86d24ca9e489a4d58c818b",
+    "source": "UN News",
+    "title": "‘You can be anyone you want to be’: Forced to marry at 14, Malawian woman reclaims her future",
+    "summary": "Thabisa Msakwiza was just 14 when her childhood was suddenly upended. Pregnant by a fellow student, the Malawian schoolgirl was swiftly forced into marriage – and instead of staying in school as planned, she became a wife and mother.",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1168960",
+    "published": "2026-12-10T12:00:00+00:00"
+  },
+  {
+    "id": "6faae286879387dd007ab438c794e06a8474343bc84954932341489f7ba8be12",
+    "source": "BBC World",
+    "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+    "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
+    "url": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T11:25:53+00:00"
+  },
+  {
+    "id": "018934fe10bb2003f40ae7e69dcdcc630a315ebb7f6d7e5775f3aeb0a5bc0131",
+    "source": "BBC World",
+    "title": "FBI Director Kash Patel made unannounced Russia visit, US confirms",
+    "summary": "Attorney General Todd Blanche confirms the visit after the sighting of a US plane in Moscow sparked rumours.",
+    "url": "https://www.bbc.co.uk/news/articles/c9m2jrd2re1lo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T11:20:41+00:00"
+  },
+  {
+    "id": "14b7715b6ea730d96296f73293a86ca8abd3ea803848575b29ad748a2d380813",
+    "source": "BBC World",
+    "title": "Kenya's capital risks running out of water by April 2027 if rains fail",
+    "summary": "Nairobi Water warns of 'Day Zero' as it introduces new rationing for residents of Kenya's capital.",
+    "url": "https://www.bbc.co.uk/news/articles/cvn0d7yn1n02o?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-10T11:18:16+00:00"
+  },
+  {
+    "id": "343d391f454c9fed740d3935d51496b127e89c35c530426727eca3dceae00c6a",
+    "source": "The Guardian",
+    "title": "Chileans turn on far-right president who took power after election landslide",
+    "summary": "<p>José Antonio Kast’s poll ratings have plunged amid anger over rising fuel prices and public spending cuts</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/06/latin-america-rightwing-surge-orange-tide-falters-trumpism\">Breaking the wave? Latin America’s ‘orange’ tide of Trumpism turns sallow</a></p></li></ul><p>Eight months after taking office on the back of a landslide electoral victory, José Antonio Kast is suffering some of the lowest poll ratings of his presidency.</p><p>Chileans across the political spectrum appear to be turning against their most rightwing president since Augusto Pinochet’s brutal dictatorship.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+    "published": "2026-12-10T11:00:26+00:00"
+  },
+  {
+    "id": "72423340e008eb119e52b5e1bc545c787fa39f904139d285887ee2f42cb25519",
+    "source": "DW News",
+    "title": "How China's WTO membership changed global trade forever",
+    "summary": "The shockwaves from China joining the World Trade Organization are still reshaping the global economy after 25 years. Was membership a huge error by the West, or have the benefits outweighed the costs?",
+    "url": "https://www.dw.com/en/how-china-s-wto-membership-changed-global-trade-forever/a-80165637?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-10T10:25:00Z"
+  },
+  {
+    "id": "868cf79e899059a960a302cdc2cd38c794e16d6562c7bd70bacb8cc7ca7b65ae",
+    "source": "NPR World",
+    "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
+    "summary": "Ever wondered where the clothes you drop in a charity bin end up? Some of them — jeans, hoodies, wedding dresses, even winter gloves — come to Nairobi's Gikomba market and are sold as \"brand-new secondhand.\"",
+    "url": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
+    "published": "2026-12-10T09:58:59-05:00"
+  },
+  {
+    "id": "b4957c2490a6e9bea8c5202f2eb32f6b474f8ffb5c852710e5271a0eff40e2f4",
+    "source": "DW News",
+    "title": "EU reaches key agreement on digital euro",
+    "summary": "The digital euro is intended to complement cash and be Europe's response to a growing dependency on US payment systems such as Visa and MasterCard.",
+    "url": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf",
+    "published": "2026-12-10T09:40:00Z"
+  },
+  {
+    "id": "411a6f3bd658d10f9b4597f33e10d398e66c68af1913fc93ed2a8ab8b5d1b682",
+    "source": "NPR World",
+    "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+    "summary": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
+    "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+    "published": "2026-12-10T08:18:59-05:00"
+  },
+  {
+    "id": "ce369ee63413af253042214d365c3f1ab17f3286e5881b82a037c68b84e640b9",
+    "source": "The Guardian",
+    "title": "More than 2,600 jobs will be created in UK by Indian firms after trade trip, Healey says",
+    "summary": "<p>Chancellor announces £500m of trade and investment during visit to Delhi as delegation seeks more deals in India</p><p>More than 2,600 jobs will be created in the UK by Indian companies after John Healey’s trade trip to Delhi, the British government has said.</p><p>The chancellor is in India for an economic and financial dialogue with his counterpart, bringing a business delegation seeking to do more deals in the country.</p> <a href=\"https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip\">Continue reading...</a>",
+    "url": "https://www.theguardian.com/politics/2026/dec/10/2600-uk-jobs-india-firms-john-healey-trade-investment-trip",
+    "published": "2026-12-10T07:58:30+00:00"
+  },
+  {
+    "id": "99cfcb2cdcbcbb59f7e6834cc9f3c849b561398e103c4623201f093ca156f163",
+    "source": "NPR World",
+    "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+    "summary": "With a Friday deadline looming, Senate and House Republicans have vastly different strategies for how they want to fund the government. And, Israel's parliament is expected to approve a new government led by Gadi Eisenkot.",
+    "url": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel",
+    "published": "2026-12-10T07:19:15-05:00"
   },
   {
     "id": "39e7b1f13bb32f5b228f38cfbdd9dc14f7c2c90f8f739a71955effd391708d06",
@@ -102,46 +886,6 @@
     "summary": "Nvidia drastically reduced Jensen Huang's annual base salary to $1 after reinstating him as CEO. While he will also not get any bonuses until 2028, he will get to testify before US lawmakers again.",
     "url": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-rdf",
     "published": "2026-12-10T06:44:00Z"
-  },
-  {
-    "id": "33cfa0a18b9e4054b77a1dbd6c5a106613cabd07d940ff2e5fda8e736e661cc8",
-    "source": "The Guardian",
-    "title": "Thursday briefing: In one German state, the far-right AfD is now in power – what happens next?",
-    "summary": "<p>In today’s newsletter: The AfD’s victory in Saxony-Anhalt has exposed the weakness in Germany’s frontier against the far right, and the rise of populism across Europe</p><p></p><p>Good morning. Ulrich Siegmund, Germany’s first far-right state premier since the second world war, made clear yesterday his plans to forge ahead with a 100 day, 10-point programme that will slash asylum seeker benefits, cut funding to the regional public broadcaster citing its liberal bias and start a deportation offensive, after tens of thousands of citizens took to the streets across the country to protest against the rise of Alternative für Deutschland (AfD).</p><p>Siegmund, who has elected an <a href=\"https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt\">all-male cabinet</a>, was elected to the role of state premier on Tuesday, after the nativist party, classified as extremist by Germany’s security services, triumphed with 44% of the vote in elections in the eastern German state of Saxony-Anhalt this September.</p><p><em><strong>UK news </strong></em>| Women and girls <a href=\"https://www.theguardian.com/technology/2026/dec/09/women-girls-targeted-ai-tech-devices-attorney-general-ellie-reeves\">are being increasingly “targeted,</a> controlled and abused” by AI and tech devices, the attorney general has said.</p><p><em><strong>BBC </strong></em>| The BBC <a href=\"https://www.theguardian.com/media/2026/dec/09/bbc-future-funding-licence-andy-burnham\">will “cease to exist”</a> in its current form in just a few years without serious reform to its licence fee, the culture secretary has said, as a decision over its future funding was delayed until next week.</p><p><em><strong>United Nations </strong></em>| The United Arab Emirates <a href=\"https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan\">tried to “bully” a UN investigator </a>who uncovered evidence linking the Gulf state to an arms smuggling route into Sudan, according to documents that raise fresh controversy over Lana Nusseibeh’s bid to lead the United Nations.</p><p><em><strong>Europe </strong></em>| Arrests and court proceedings in Europe have revealed further details about <a href=\"https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots\">clandestine Iranian networks</a> across the continent, deepening concerns about the extent of Tehran’s secret campaign of sabotage and violence.</p><p><em><strong>Italy </strong></em>| Italy has struck a deal with the US to build the first home for humans on the moon – a move the Italian prime minister, <a href=\"https://www.theguardian.com/world/giorgia-meloni\">Giorgia Meloni</a>, hailed as a “significant achievement”.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next",
-    "published": "2026-12-10T06:43:48+00:00"
-  },
-  {
-    "id": "f1ad2f1bd37066bdecf1e8d7268bc0e0cc8b847b25f8a9626cf76b85d1d92d0f",
-    "source": "Al Jazeera",
-    "title": "‘Lives are like hell’: Gaza’s children forced to grow up before their time",
-    "summary": "Children in Gaza shoulder adult responsibilities amid loss, displacement, and trauma.",
-    "url": "https://www.aljazeera.com/news/2026/12/10/lives-are-like-hell-gazas-children-forced-to-grow-up-before-their-time?traffic_source=rss",
-    "published": "2026-12-10T06:39:53+00:00"
-  },
-  {
-    "id": "c868dc2937bdfc5cf2364de5e6215ef178cf34ff9dabdc9a321f30545d024beb",
-    "source": "Al Jazeera",
-    "title": "Bangladesh’s BNP is fighting the old regime with a self-inflicted handicap",
-    "summary": "By resisting voter-approved reforms, the BNP is undermining the gains of the July revolution.",
-    "url": "https://www.aljazeera.com/opinions/2026/12/10/bangladeshs-bnp-is-fighting-the-old-regime-with-a-self-inflicted-handicap?traffic_source=rss",
-    "published": "2026-12-10T06:28:00+00:00"
-  },
-  {
-    "id": "f9c9d87799c2890bd79f6628378e7efaf64e32154223f962c090101fb7fd64c7",
-    "source": "Al Jazeera",
-    "title": "Tyson Fury wins coin toss during face-off with Anthony Joshua",
-    "summary": "Joshua will walk first at Cardiff&#039;s Principality Stadium and then wait for &#039;Gypsy King&#039; Fury on Saturday at 01:00 GMT.",
-    "url": "https://www.aljazeera.com/sports/2026/12/10/tyson-fury-wins-coin-toss-during-face-off-with-anthony-joshua?traffic_source=rss",
-    "published": "2026-12-10T06:20:05+00:00"
-  },
-  {
-    "id": "847185c1218f49949bc2d470d34c6c924f16a37bf56a97e39455589ab2a9b068",
-    "source": "The Guardian",
-    "title": "Law firm flags class action over Woolworths breach as hacking crisis expands – as it happened",
-    "summary": "<p>This blog is now closed</p><ul><li><p><a href=\"https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day\">Report: At least 14 Australian companies caught up in cyber-attacks as Woolworths faces class action threat</a></p></li><li><p><a href=\"https://www.theguardian.com/technology/2026/dec/10/australia-cyber-attack-woolworths-auspost-explained\">Explainer: As Australia is hit by a wave of cyber-attacks, how are they doing it? And why now?</a></p></li><li><p><a href=\"https://www.theguardian.com/business/2026/dec/10/australian-reader-callout-woolworths-nab-australia-post-online-outage-cyber-attacks-data-breach\">Reader callout: tell us your experience with the Woolworths online outage and other cyber-attacks</a></p></li><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p><strong>Federal crisis management group to meet again today</strong></p><p>The <strong>National Coordination Mechanism</strong> (NCM) will meet again this afternoon in response to the wave of cyber-attacks across the country, as the federal government steps up its role in the incidents.</p> <a href=\"https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
-    "published": "2026-12-10T06:18:46+00:00"
   },
   {
     "id": "ddfaa3eb90a0233f27daa159270f30a1aa10b0112b7a4693f0f0c3542f299a51",
@@ -168,108 +912,36 @@
     "published": "2026-12-10T06:00:19+00:00"
   },
   {
-    "id": "39438770cf4d639883a577b02defe43c0b4fb74d3455b4f3b989a18f47dcdd40",
-    "source": "Al Jazeera",
-    "title": "Israeli who lost parents on October 7 holds government accountable",
-    "summary": "Gadi Eisenkot’s pledge to investigate the October 7 attacks would be a relief for victims’ families.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss",
-    "published": "2026-12-10T05:57:38+00:00"
-  },
-  {
-    "id": "3b054753dc36460bc6fbbba4d55f8afcb563b2a391f14291dcde16196616d115",
-    "source": "BBC World",
-    "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-    "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
-    "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-10T05:49:20+00:00"
-  },
-  {
-    "id": "c718ae6240edc6679ac6dc5369b4bafc4924bbe40d67e9ff189bbd2e206907c5",
+    "id": "a0588d33bc761054477aeb84fd887d08aeea2a0badb8c2c2b996bce4dbfd3b7a",
     "source": "DW News",
-    "title": "How Russia's war in Ukraine is changing life in Kaliningrad",
+    "title": "How Russia's war against Ukraine is changing life in Kaliningrad",
     "summary": "Kaliningrad was long thought of as the most \"European\" part of Russia. But since Russia's full-scale invasion of Ukraine, it's become increasingly isolated. On social media, residents talk of fear and financial woes.",
-    "url": "https://www.dw.com/en/how-russia-s-war-in-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf",
+    "url": "https://www.dw.com/en/how-russia-s-war-against-ukraine-is-changing-life-in-kaliningrad/a-80183619?maca=en-rss-en-world-4025-rdf",
     "published": "2026-12-10T05:46:00Z"
   },
   {
-    "id": "b05ee50f06a2ff383d8990f2feecb873bd27b3c5e7703d4e3e127899e897bf0e",
+    "id": "7c66266982228a02b5a6200e257b09cf17c611f4102d9c2acd791e52857c850f",
     "source": "DW News",
-    "title": "What part did ChatGPT play in Canadian mass shooting?",
+    "title": "What role did ChatGPT play in Canadian school shooting?",
     "summary": "A female shooter planned her attack using ChatGPT, according to chat logs recently made public during a court case. It's not the first time ChatGPT has given murderous advice.",
-    "url": "https://www.dw.com/en/what-part-did-chatgpt-play-in-canadian-mass-shooting/a-80184856?maca=en-rss-en-world-4025-rdf",
+    "url": "https://www.dw.com/en/what-role-did-chatgpt-play-in-canadian-school-shooting/a-80184856?maca=en-rss-en-world-4025-rdf",
     "published": "2026-12-10T05:43:00Z"
   },
   {
-    "id": "62e755cd0ab53fe84fdf90ec4442e376d61de7f87a8ebcf414fa2b06a28f74e7",
-    "source": "Al Jazeera",
-    "title": "Is Lebanon’s political system reaching breaking point?",
-    "summary": "The confrontation over Hezbollah’s weapons is testing a decades-old formula for resolving crises.",
-    "url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss",
-    "published": "2026-12-10T05:24:44+00:00"
+    "id": "dc1e0e698af7456c67eac110166d8db019004b610c854896401e120d1fb20c9b",
+    "source": "NPR World",
+    "title": "What to know about Israel's new government",
+    "summary": "Israel's parliament voted Thursday to approve a new government led by Gadi Eisenkot. Israel's 38th government was sworn in Thursday night local time, following the historic elections in October.",
+    "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+    "published": "2026-12-10T04:44:44-05:00"
   },
   {
-    "id": "4fbd05d1c6311cf021b05e3ae5542871907d8560d67fca12a80513478d811e9e",
-    "source": "The Guardian",
-    "title": "‘Insane’: unusually close ‘twin’ tropical storms straddle equator, sending cyclone experts into a spin",
-    "summary": "<p>Storms Kaani and Bertrand are swirling in opposite directions on either side of the equator above the Indian ocean. They are just 980km apart</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Looking like giant interlocked cogs, a phenomenon of “twinned” tropical storms is straddling the equator and putting cyclone experts and meteorologists in a spin.</p><p>The reason?</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean",
-    "published": "2026-12-10T05:19:46+00:00"
-  },
-  {
-    "id": "f4d8db2fc8dd1008f386df166f191268dc494048f2a8a721023de358d70a57da",
-    "source": "Al Jazeera",
-    "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
-    "summary": "Traditional US allies are increasingly looking to chart a future beyond reliance on Washington.",
-    "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss",
-    "published": "2026-12-10T05:06:15+00:00"
-  },
-  {
-    "id": "01d66b6b11e05371417fa7cb151f05f7870b82ff22cb26790d63c8f8f423956a",
-    "source": "Al Jazeera",
-    "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
-    "summary": "Analysts say the row reflects longstanding tensions, heightened by the US-Israel war on Iran.",
-    "url": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss",
-    "published": "2026-12-10T05:03:17+00:00"
-  },
-  {
-    "id": "6f1f858577e51c9ccc0c72e41f2788ea354a57f1ab190a7b9f534be892df88db",
-    "source": "The Guardian",
-    "title": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
-    "summary": "<p>Planned attacks in Netherlands, Sweden and UK suggest Tehran’s campaign of violence may extend further than once thought</p><p>Arrests and court proceedings in Europe have revealed further details about clandestine Iranian networks across the continent, deepening concerns about the extent of Tehran’s secret campaign of sabotage and violence.</p><p>Sweden’s prosecution authority on Tuesday charged a 26-year-old Iraqi citizen living in Belgium with plotting attacks against synagogues in Cologne, Germany and Malmö, Sweden on behalf of a pro-Iranian “terrorist organisation”.</p> <a href=\"https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots",
-    "published": "2026-12-10T05:00:18+00:00"
-  },
-  {
-    "id": "43deec2fa4ef87608771ec59dd66410b32331241a0338b245e42623a80acc59c",
-    "source": "The Guardian",
-    "title": "Terrorist label ‘is worst thing in the world’, says mother of jailed Palestine Action supporter",
-    "summary": "<p>Charlotte Head is one of four activists appealing against their sentences for raiding an Israeli arms factory in Bristol</p><p>The mother of a Palestine Action activist who is appealing against her sentence for involvement in a raid on a Israeli arms factory says it is “the worst thing in the world” to see her daughter labelled a terrorist.</p><p>Charlotte Head, 30, was one of four defendants <a href=\"https://www.theguardian.com/uk-news/2026/jun/12/palestine-action-activists-sentenced-terrorists-damage-elbit-systems-uk-israel\">who received lengthy sentences </a>in June for smashing up drones and other equipment at Elbit Systems in Filton, Bristol, in 2024.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/10/terrorist-label-worst-thing-mother-jailed-palestine-action-supporter-charlotte-head\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/uk-news/2026/dec/10/terrorist-label-worst-thing-mother-jailed-palestine-action-supporter-charlotte-head",
-    "published": "2026-12-10T05:00:18+00:00"
-  },
-  {
-    "id": "2d134ee1186c96067eafde7db7006d942bf0af10b5c75454e2725c9b3d89dadb",
-    "source": "The Guardian",
-    "title": "First gas exploration licence in more than a decade approved by NSW government",
-    "summary": "<p>Achilles Energy to explore 8,800 sq km area in state’s far west, a move criticised as a ‘major threat’ to land, water and communities</p><ul><li><p> Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The New South Wales government has approved the first gas exploration licence in the state in more than a decade, in a controversial move previously ruled out by the former Coalition government in 2021.</p><p>The minister for resources, Courtney Houssos, announced on Thursday that Achilles Energy had been granted an approval for exploration over an area of more than 8,800 sq km in the state’s far west, in the Bancannia and Pondie Range troughs.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/10/first-gas-exploration-license-in-more-than-a-decade-approved-by-nsw-government\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/10/first-gas-exploration-license-in-more-than-a-decade-approved-by-nsw-government",
-    "published": "2026-12-10T04:52:41+00:00"
-  },
-  {
-    "id": "71752b7feb5df88000165483410d842a152f60aa397d90df7700ad95fb2cb2bb",
-    "source": "Al Jazeera",
-    "title": "Colombia’s president says drone missed him but killed a woman",
-    "summary": "Colombia’s president says a ‘terrorist’ drone attack missed his helicopter, but killed one woman.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
-    "published": "2026-12-10T04:08:43+00:00"
-  },
-  {
-    "id": "284e47b264eda32bd57542a292aea2d2f6ea7cae7dea7e13292141beafa96d93",
-    "source": "Al Jazeera",
-    "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
-    "summary": "Violence in eastern DR Congo is impacting efforts to contain the country&#039;s deadliest Ebola outbreak on record.",
-    "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
-    "published": "2026-12-10T04:07:08+00:00"
+    "id": "9abc2f725bedecd7e468b913f97624fd3234e2c9690e305ec7c2b13b1e46602c",
+    "source": "NPR World",
+    "title": "Why Princess Diana's beloved revenge dress sold for $7.2 million",
+    "summary": "Princess Diana's revenge dress set a world auction record at Sotheby's in New York. The little black dress that once stole the headlines is making them again.",
+    "url": "https://www.npr.org/2026/12/10/nx-s1-6070767/princess-diana-revenge-dress-auction-sothebys",
+    "published": "2026-12-10T04:44:25-05:00"
   },
   {
     "id": "d92f2ed2dee29c9631cd60fc7b4ebc45924d7554a851074d5f404ecd584b76ca",
@@ -280,92 +952,12 @@
     "published": "2026-12-10T04:04:00Z"
   },
   {
-    "id": "29b07a9029c8bee2437857273f77a47ee40b41b05ba602462011690b719fc704",
-    "source": "BBC World",
-    "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-    "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-    "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-10T03:59:52+00:00"
-  },
-  {
-    "id": "b695bd40c7f897def8cc02cc4449fd8b9605c5225914d42acf3644a133f2f2fb",
-    "source": "Al Jazeera",
-    "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
-    "summary": "Government forces said 133 air strikes had been carried out against the Houthis in Sanaa over a 24-hour period.",
-    "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
-    "published": "2026-12-10T03:42:56+00:00"
-  },
-  {
-    "id": "b793a221c38bd3ffc3da9fcf4b7dfe8000902a3180a537ad326732c153d596aa",
-    "source": "The Guardian",
-    "title": "Midwives attending homebirths win fight over insurance after government backdown",
-    "summary": "<p>Mark Butler has scrapped insurance plans that would have meant only about 5% of registered midwives could attend homebirths</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>All private midwives attending homebirths will be covered by government insurance after a backdown by the health minister.</p><p>On Thursday, Mark Butler announced the federal government would extend professional indemnity insurance for midwives, scrapping controversial plans that would have from 2027 limited insurance for homebirths to midwives who met higher professional standards.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/10/midwives-attending-homebirths-win-fight-over-insurance-after-government-backdown\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/10/midwives-attending-homebirths-win-fight-over-insurance-after-government-backdown",
-    "published": "2026-12-10T03:23:32+00:00"
-  },
-  {
-    "id": "9c48e4c91b4fcdf00b5147adfc305d5a10527ccf61936fef72d979f98053ebb2",
-    "source": "BBC World",
-    "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
-    "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
-    "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-10T03:04:24+00:00"
-  },
-  {
-    "id": "2530020a51e555d1e8eef227546693d41e4d16a5d642565434edf8281dd8b19f",
-    "source": "The Guardian",
-    "title": "Trump’s DoJ claims New York City needs ‘surge’ of national guard officers, citing crime on subway – as it happened",
-    "summary": "<p>This live blog is now closed.</p><ul><li><p><a href=\"https://www.theguardian.com/us-news/2026/dec/09/todd-blanche-new-york-police-mamdani-trump\">US attorney general claims New York City needs ‘surge’ of federal officers</a></p></li><li><p><a href=\"https://www.theguardian.com/news/2026/feb/17/sign-up-for-the-breaking-news-us-email-to-get-newsletter-alerts-direct-to-your-inbox?utm_medium=ACQUISITIONS_STANDFIRST&amp;utm_campaign=BN22326&amp;utm_content=signup&amp;utm_term=standfirst&amp;utm_source=GUARDIAN_WEB\">Sign up to the Breaking News US email</a></p></li></ul><p>At 10am ET <strong>we’ll bring you the latest from the supreme court, when oral arguments begin in a case that will determine the legality of the Trump administration’s so called “third country” deportations.</strong></p><p>The justices will now consider whether the lower court judges who initially halted the administration’s deportation flights had the authority to do so, and if the policy itself violated the constitution.</p> <a href=\"https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
-    "published": "2026-12-10T03:01:15+00:00"
-  },
-  {
-    "id": "4ca8509dce5f6141099d3a373bd836328d39c8eea083e4543a47a72698f80cf0",
-    "source": "Al Jazeera",
-    "title": "Iraq bans Grand Theft Auto VI over ‘harmful’ content",
-    "summary": "Iraq’s media regulator says the ban aims to protect children, with retailers facing fines of up to $20,000.",
-    "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss",
-    "published": "2026-12-10T02:36:28+00:00"
-  },
-  {
-    "id": "0a1e2a6e0e0d4c0cd32507eeb342b52d389e3ca280fc12c354fe248c90b4cb91",
-    "source": "Al Jazeera",
-    "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
-    "summary": "Chip giant releases latest quarterly earnings after missing deadline over &#039;weaknesses&#039; in internal controls.",
-    "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
-    "published": "2026-12-10T02:21:22+00:00"
-  },
-  {
     "id": "6daf8ce1cd68b12eb406cdf4787cd662f0cb84f8c7570a12546caae33e50a130",
     "source": "NPR World",
     "title": "Napoleon's sword outlived his empire. Now it could fetch millions",
     "summary": "The gold-decorated saber accompanied the feared French general into the Battle of Marengo. The buyer will get a piece of the legend, with one condition: it cannot permanently leave the country.",
     "url": "https://www.npr.org/2026/12/10/nx-s1-6071489/napoleon-sword-auction-paris",
     "published": "2026-12-10T02:13:14-05:00"
-  },
-  {
-    "id": "25770a92abe6820f74621b2937fef0f701c538d4a617edefa8900437fd55dff2",
-    "source": "The Guardian",
-    "title": "AI attacks targeted at least 17 US states’ unemployment systems",
-    "summary": "<p>At least seven took their websites offline after spikes in claims by deceased people and changes to claimants’ details</p><p>Artificial intelligence attacks hit at least 17 states’ unemployment systems over the last six days, causing at least seven to take their portals offline, the Washington Post and the Associated Press reported Wednesday.</p><p>An official in an affected state who was not authorized to speak publicly about the situation told the AP the US Department of Labor was told in a meeting with states on Wednesday about the attacks, which began Friday.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems",
-    "published": "2026-12-10T02:11:31+00:00"
-  },
-  {
-    "id": "d03b10cb233d3204cfe2f447b7cd89586018888cc67f200ef0ecb63cde92b0b7",
-    "source": "Al Jazeera",
-    "title": "Ukraine, US and Europe weigh peace talks with Russia",
-    "summary": "US envoy Jared Kushner warns efforts to end the Russia-Ukraine war still face &#039;significant challenges&#039;.",
-    "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
-    "published": "2026-12-10T02:05:53+00:00"
-  },
-  {
-    "id": "9cfc7360f268160a5a1a1ea1d850894fa96fcc90785bacbe90bbf04e946fe1e7",
-    "source": "Al Jazeera",
-    "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
-    "summary": "The move comes shortly after the UAE withdrew from the Quad bloc of nations that aimed to end the devastating conflict.",
-    "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
-    "published": "2026-12-10T02:00:56+00:00"
   },
   {
     "id": "28b6571184edf5818520419543a1e2d99c62cd70bebb27af9a049d005a050cd6",
@@ -376,30 +968,6 @@
     "published": "2026-12-10T01:56:53+00:00"
   },
   {
-    "id": "f8bddb2fe9979f825fd8a0caa4fe6f5b71eddb2a2d2ad028b48c9a7e527c46ab",
-    "source": "Al Jazeera",
-    "title": "Hezbollah supporters clash with riot police on ninth day of protests",
-    "summary": "Hezbollah supporters clashed overnight with riot police near Beirut&#039;s Grand Serail, the official HQ of Lebanon&#039;s PM.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss",
-    "published": "2026-12-10T01:16:11+00:00"
-  },
-  {
-    "id": "15e732d63ff023902c5943787bd9f473ae36f14918f619a1b23c9a2c6cd0bef2",
-    "source": "Al Jazeera",
-    "title": "Cases of dengue increase by 40 percent in Andean countries, including Peru",
-    "summary": "Pan American Health Organization says dengue cases are down across the region but up in countries like Peru and Ecuador.",
-    "url": "https://www.aljazeera.com/news/2026/12/10/cases-of-dengue-increase-by-40-percent-in-andean-countries-including-peru?traffic_source=rss",
-    "published": "2026-12-10T01:15:44+00:00"
-  },
-  {
-    "id": "bd07a4e72ff44e9d49470a10d6e12c92f5a75b040c5695353f775a8b1f4dc222",
-    "source": "The Guardian",
-    "title": "Labour investigating after ‘cyber incident’ hits party systems",
-    "summary": "<p>Spokesperson says some member systems and campaigning tools taken offline while party finds out if personal information affected</p><p>The Labour party has confirmed it was hit by a “cyber incident” that affected its internal systems and campaigning tools.</p><p>A spokesperson for the party confirmed on Wednesday that it was investigating a “cyber incident affecting some of our systems and have taken steps to contain it”.</p> <a href=\"https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems",
-    "published": "2026-12-10T01:10:36+00:00"
-  },
-  {
     "id": "799f9725d9e14258400a009ae67f8a5986b153b392bf5a5f789ec367bd304f2d",
     "source": "The Guardian",
     "title": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
@@ -408,76 +976,12 @@
     "published": "2026-12-10T01:08:08+00:00"
   },
   {
-    "id": "876c01f82a880462e75f1366fb8da82d62042c0cbced393b6b9b9a88038af668",
-    "source": "Al Jazeera",
-    "title": "Fifth round of US-backed talks begin in Venezuela but no elections in sight",
-    "summary": "Critics have questioned why certain opposition figures have been excluded and the power the US has over the talks.",
-    "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight?traffic_source=rss",
-    "published": "2026-12-10T01:01:13+00:00"
-  },
-  {
-    "id": "6d573b801006a36114087958fb9723d6b71f5417bf4bb7627ca22e6f3e044de9",
-    "source": "The Guardian",
-    "title": "Row over Biden’s presidential library plans escalate after new pushback",
-    "summary": "<p>After mayor of Wilmington and Joe and Jill Biden Foundation announce plans, library says it wasn’t consulted</p><p><a href=\"https://www.theguardian.com/us-news/joebiden\">Joe Biden</a>’s plans for a presidential library have suffered an embarrassing rebuke after a public library in Delaware denied that it agreed to host the collection.</p><p>The former US president is seeking to cement his legacy with a venue in his home state, considerably more modest than Barack Obama’s <a href=\"https://www.theguardian.com/artanddesign/2026/jun/16/obama-presidential-center-chicago-art\">sprawling $850m presidential centre</a> in Chicago.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/09/delaware-joe-biden-presidential-library\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/us-news/2026/dec/09/delaware-joe-biden-presidential-library",
-    "published": "2026-12-10T00:49:27+00:00"
-  },
-  {
-    "id": "9284879edd9a9fc4a2b74bb56780fdb8b8af3344f5a2b828fb423e295b68ba06",
-    "source": "The Guardian",
-    "title": "US House approves stopgap funding measure to avert government shutdown",
-    "summary": "<p>Senate failed to advance its year-end omnibus bill after four Republicans joined Democrats in opposing the legislation</p><p>The US House of Representatives on Wednesday approved a stopgap funding measure that will prevent the government from shutting down in two days, though its fate in the Senate remains unclear.</p><p>The measure’s passage by a bipartisan 344-74 vote comes as the Republican-controlled Congress scrambles to pass a lengthy list of priorities before the year ends and the Democrats take control of both chambers in early January.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
-    "published": "2026-12-10T00:46:09+00:00"
-  },
-  {
-    "id": "4af4f5d5be27a4f56384f1f6121c8a794a7337b9a314ba02fa197a745d747445",
-    "source": "Al Jazeera",
-    "title": "Serbia’s students pick medical doctor as PM candidate",
-    "summary": "Serbia’s students have picked 48-year-old doctor and first-time MP Jugoslav Gasic as their PM nominee.",
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/serbias-students-pick-medical-doctor-as-pm-candidate?traffic_source=rss",
-    "published": "2026-12-10T00:44:31+00:00"
-  },
-  {
-    "id": "a3131b93453785da3995516dbd9189b94e4a18f2ff542a027b1b1b3737a38310",
-    "source": "BBC World",
-    "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
-    "summary": "Vance’s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up.",
-    "url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-10T00:30:51+00:00"
-  },
-  {
-    "id": "196bf8aeeef7433ea6671e47259b119b2a433ccd4a45fa58ca539fcc55dcfb4a",
-    "source": "BBC World",
-    "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
-    "summary": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo.",
-    "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-10T00:28:17+00:00"
-  },
-  {
     "id": "be51487969c25babe12b2296a13f8a97b9f657f6c8fff5440e6a827a80021f7d",
     "source": "BBC World",
     "title": "Why this super El Niño is raising new questions about our changing climate",
     "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Niño stronger?",
     "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
     "published": "2026-12-10T00:27:23+00:00"
-  },
-  {
-    "id": "5804e4078845e5f9b9b754ab3a34af2ed370e5196cb0df22288e54571b002989",
-    "source": "BBC World",
-    "title": "What can Germany's far-right AfD do with its new power in east?",
-    "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
-    "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-10T00:26:50+00:00"
-  },
-  {
-    "id": "a7f0a2037a1a1403ccff4708cd2e889c48003d822b8077dbebf34beec99c6a1d",
-    "source": "The Guardian",
-    "title": "House passes bill to limit stock trading by top government officials",
-    "summary": "<p>The bipartisan bill bars officeholders to buy stocks from publicly traded companies, but a broader proposal fell short</p><p>The House passed a bill to curb stock trading by government officials on Wednesday as lawmakers sought to use the final days of a lame-duck Congress to show voters they are acting on concerns about government corruption.</p><p>Cracking down on stock trading by members of Congress has been a longstanding and bipartisan effort that has continually fallen short during recent congressional sessions. Republicans teed up votes on two bills on the issue. The bill sponsored by Bryan Steil, the chair of the House administration committee, passed by a vote of 296-126.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/us-news/2026/dec/09/house-stock-trading-restrictions-government-officials",
-    "published": "2026-12-10T00:22:09+00:00"
   },
   {
     "id": "f76d7046b7a78ca737cf9ff7ee3f53a4ebeb6d2677e7262a715889df17a97b98",
@@ -496,140 +1000,12 @@
     "published": "2026-12-09T23:29:12+00:00"
   },
   {
-    "id": "74e7473317abc77f63d9084188859d89195e207c472b65ed1aa81fc59cbeda9b",
-    "source": "BBC World",
-    "title": "Has Australia's under-16s social media ban worked, one year on?",
-    "summary": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
-    "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T23:09:13+00:00"
-  },
-  {
-    "id": "8daffbfec861922eaf2de90b0263a1b3db84d991cb6b77a6ca77768010cfa977",
-    "source": "BBC World",
-    "title": "Can $34,000 buy you a decent job in China? This family thought so",
-    "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
-    "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T23:05:22+00:00"
-  },
-  {
-    "id": "419a384d697c6c0786aa12abc87ca9415618c62af17f3bd7731ba57e407c3300",
-    "source": "The Guardian",
-    "title": "Kash Patel makes unannounced Moscow trip, first by an FBI director since 2013",
-    "summary": "<p>Axios reported Patel met with Russia’s Federal Security Service director Alexander Bortnikov, according to sources</p><p>The FBI director, Kash Patel, made an unannounced visit to Moscow on Sunday, becoming the first head of the US agency to travel to Russia in over a decade.</p><p>Patel, whose visit was first <a href=\"https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow\">reported</a> on Wednesday by Axios, met with Russian officials.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
-    "published": "2026-12-09T22:38:09+00:00"
-  },
-  {
-    "id": "18ffd2779e4f7207b566ae4b5a13ed1f8cad74ece6a5c15d13ffe830700bda18",
-    "source": "The Guardian",
-    "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on gangs",
-    "summary": "<p>Rights activists warn that civilians are caught in crossfire amid heavy shooting and drone attacks in Carrefour</p><p>Hundreds of people are fleeing the community of Carrefour on the outskirts of Haiti’s capital as local and foreign forces step up their attack against gangs that have long controlled the area, with human rights activists warning that civilians are being caught in the crossfire.</p><p>Haitians on the run told the Associated Press on Wednesday that they walked for several days to flee heavy shooting and drone attacks, saying that gangs were beating people and charging them money as they tried to leave.</p> <a href=\"https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/dec/09/hundreds-flee-in-haiti-violent-gangs-carrefour",
-    "published": "2026-12-09T22:21:04+00:00"
-  },
-  {
-    "id": "dba091e26113d8868c2484f996acffb65f9e1337756db92c743d86ab43a015d1",
-    "source": "BBC World",
-    "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-    "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-    "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T21:02:37+00:00"
-  },
-  {
-    "id": "b1e3fe24fc008abf40dd1b4864caf05ec13a27a729b2d6d41b312c2f220e23a1",
-    "source": "BBC World",
-    "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-    "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
-    "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T19:29:10+00:00"
-  },
-  {
-    "id": "a84082596d69082ababc9531f584eb74491ab7048cd6acdb546b8647002f0304",
-    "source": "The Guardian",
-    "title": "Lawmakers urge Congress to ‘cut off all funding’ to Israel at NAZA screening",
-    "summary": "<p>Progressives in Senate and House call for Congress to use its leverage to dramatically alter US’s relationship with Israel</p><p>Four progressive lawmakers on Tuesday night called for Congress to use its leverage over weapons and aid to dramatically alter the United States’ relationship with Israel during a screening of the documentary NAZA at the US Capitol.</p><p>The event was was attended by the Vermont senators Bernie Sanders and Peter Welch and Democratic representatives Pramila Jayapal of Washington and Becca Balint of Vermont. All four served as honorary co-hosts of the event, along with Jim McGovern of Massachusetts. The film, directed by the Israeli journalists Yuval Abraham and Rachel Szor and co-produced by the Guardian, became <a href=\"https://www.theguardian.com/film/ng-interactive/2026/dec/07/naza-the-official-documentary\">free to stream worldwide</a> on Monday.</p> <a href=\"https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/us-news/2026/dec/09/congress-naza-screening-israel-funding",
-    "published": "2026-12-09T19:26:48+00:00"
-  },
-  {
-    "id": "93d435af5717f8b3f4b1ce714b9dd1cc2315d15da51e59e9b5eb77b6a94ba04c",
-    "source": "BBC World",
-    "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-    "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
-    "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T19:25:51+00:00"
-  },
-  {
-    "id": "d71347bca21aa8107b0d6b2dcfb96191216c8bd20a709eee18c647934a6a24a7",
-    "source": "The Guardian",
-    "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
-    "summary": "<p>First major update in two decades focuses on Ottawa’s ‘cornerstone’ relations with Europe, and underlines importance of China and India</p><p>Canada says it will no longer be “overly reliant on any one partner” in its first new foreign policy plan in two decades, which outlines a pivot away from the country’s longstanding dependence on the US after a series of threats and aggressions from its southern ally.</p><p>In the major foreign policy update, released on Wednesday, Canada said its <a href=\"https://international.canada.ca/en/global-affairs/corporate/reports/foreign-policy\">“North Star” plan</a> puts renewed focus on developing “greater strategic autonomy” and “national resilience” for the country.</p> <a href=\"https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us",
-    "published": "2026-12-09T19:04:07+00:00"
-  },
-  {
-    "id": "a2887e87560c79df95360a1468cbbee1940d637f9c9237e25a6a5da3bdbc38c4",
-    "source": "The Guardian",
-    "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
-    "summary": "<p>Attack injures 13 people and is second strike on a skyscraper in Saudi capital in a week</p><p>Saudi Arabia’s Kingdom Tower, one of Riyadh’s most distinctive skyscrapers, has been damaged in the latest attack by the Houthis on the kingdom.</p><p>Thirteen people ⁠were injured when a ​projectile launched by the Iran-aligned Yemeni group struck the tower, Saudi Arabia’s civil defence authority said in the early hours of Wednesday.</p> <a href=\"https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia",
-    "published": "2026-12-09T19:00:14+00:00"
-  },
-  {
-    "id": "a1d906592cfdb247e0964562c9f83630e4aa69fb38c771c7cc8b7e007bcd19d7",
-    "source": "The Guardian",
-    "title": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
-    "summary": "<p>Chancellor threatens to expel any party members found to have helped Ulrich Siegmund become premier in German state</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt\">Who’s who in the new cabinet in Saxony-Anhalt?</a></p></li></ul><p>Germany’s chancellor, Friedrich Merz, has furiously rejected the charge that members of his own party helped put <a href=\"https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt\">the country’s first far-right state leader since the Nazi era</a> into office.</p><p>In a stormy session of parliament, Merz said there was “no evidence whatsoever” that members of the Christian Democrats (CDU) had given any or all of the five votes to Alternative für Deutschland’s Ulrich Siegmund, putting him into the state premier role in the eastern state of Saxony-Anhalt.</p> <a href=\"https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
-    "published": "2026-12-09T18:31:33+00:00"
-  },
-  {
-    "id": "df052e402d2222a1a72e616e3fcd87b8314004cd7c6ffcdc6884c5a78a5d8b3d",
-    "source": "The Guardian",
-    "title": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
-    "summary": "<p>Here are some of the most prominent figures in the far-right party who’ll be running the German state</p><p>Alternative für Deutschland’s Ulrich Siegmund, <a href=\"https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt\">the first far-right politician to lead a German state since 1945</a>, has appointed an all-male, eight-member cabinet in Saxony-Anhalt. Here are six of the most prominent cabinet members.</p> <a href=\"https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt",
-    "published": "2026-12-09T18:14:40+00:00"
-  },
-  {
     "id": "0b191c4e72857eb4a55bbdf90bb52181f53050d01542b87cd6b7a38fcf06812d",
     "source": "DW News",
     "title": "Azerbaijan opposition leader Karimli sentenced to 17 years in prison",
     "summary": "Azerbaijani president Ilham Aliyev's political opponent Karimli has been behind bars for more than a year. Now, a court in Baku sentenced him to 17 years in prison.",
     "url": "https://www.dw.com/en/azerbaijan-opposition-leader-karimli-sentenced-to-17-years-in-prison/a-80036095?maca=en-rss-en-world-4025-rdf",
     "published": "2026-12-09T18:00:00Z"
-  },
-  {
-    "id": "f4d3e91b77ebed2f6cdff3e8e7e45815bbf3cddcf57296f9c2bab81975c7bfea",
-    "source": "The Guardian",
-    "title": "Knesset to vote on installing new Israeli government on Thursday",
-    "summary": "<p>Opposition tables vote as it repeals key parts of Benjamin Netanyahu’s policies undermining independent judiciary</p><p>Israel’s opposition has repealed key parts of Benjamin Netanyahu’s <a href=\"https://www.theguardian.com/world/2023/jan/04/israel-unveils-controversial-plans-to-overhaul-judicial-system\">attack on the independence of the judicial system</a> and tabled a vote to install a new government for 2pm (12 noon GMT) on Thursday.</p><p>Prime minister-in-waiting Gadi Eisenkot sealed his path to power by <a href=\"https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel\">persuading an ultra-Orthodox party to break its long-term alliance</a> with Netanyahu, in a deal finalised on Wednesday.</p> <a href=\"https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu",
-    "published": "2026-12-09T17:28:04+00:00"
-  },
-  {
-    "id": "2a9d5ea791951a7cffcb05d963663b1b59500217b48a86d66ef50d770726eb42",
-    "source": "BBC World",
-    "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
-    "summary": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
-    "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T16:55:04+00:00"
-  },
-  {
-    "id": "245c981f48d89547553457e9e5a0457b25327b3477891ea26b7fd057e54a5d3e",
-    "source": "BBC World",
-    "title": "Elephant grave offers rare glimpse into life of early humans",
-    "summary": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
-    "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T16:15:16+00:00"
-  },
-  {
-    "id": "b9b7f2668c4b974adcf0065a3fc5e9a3bfd24ddf90d6ddb4c52c35b3a4973d38",
-    "source": "The Guardian",
-    "title": "Oldest known case of elephant butchery 2.6m years ago discovered in Ethiopia",
-    "summary": "<p>Carved-up remains found with tooth marks from wild carnivores, suggesting humans competed for the carcass</p><p>A 10-tonne elephant that died 2.6m years ago was carved up by early humans, researchers have discovered, in what they believe to be the oldest known case of elephant butchery.</p><p>The remains of the elephant, discovered at a site in <a href=\"https://www.theguardian.com/world/ethiopia\">Ethiopia</a>, showed both cut marks from stone tools as well as tooth marks from animals, revealing early humans competed with wild carnivores for the carcass, experts said.</p> <a href=\"https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/science/2026/dec/09/oldest-known-case-elephant-butchery-26m-years-ago-ethiopia-afar",
-    "published": "2026-12-09T16:00:02+00:00"
   },
   {
     "id": "400df5eae874224395acfaa47b402fb0fcc320d09b562c15a56279d310a9f2c8",
@@ -640,84 +1016,12 @@
     "published": "2026-12-09T15:52:00Z"
   },
   {
-    "id": "65896e5cac3a46d556354ea3984c8a1f59e9c5eb6efbb869f4538277afccfd84",
-    "source": "BBC World",
-    "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-    "summary": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
-    "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T15:45:58+00:00"
-  },
-  {
     "id": "d0c64aa06722b41e77a944369dcded7aed256b5210da0fb975723665d4443dd2",
     "source": "DW News",
     "title": "Turkish Cypriot election result boosts federal camp ahead of UN talks",
     "summary": "What does Sunday's election victory for the Turkish Cypriot left mean for talks at the UN in New York on Thursday that seek to resume negotiations aimed at resolving the Cyprus issue and ending the island's division?",
     "url": "https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-world-4025-rdf",
     "published": "2026-12-09T15:04:00Z"
-  },
-  {
-    "id": "b4cd5b5f9bcfc6ddff3cc581a8203d6931dbbb83b3757d8e6bb5b0d93cbb79f2",
-    "source": "DW News",
-    "title": "Rohingya fear return to Myanmar as Malaysia ramps up deportations",
-    "summary": "Even after an ICJ genocide ruling, Malaysia says it plans on sending nearly 6,800 refugees back to war-torn Myanmar. The persecuted Rohingya minority say they face danger if forced to return.",
-    "url": "https://www.dw.com/en/rohingya-fear-return-to-myanmar-as-malaysia-ramps-up-deportations/a-80181444?maca=en-rss-en-world-4025-rdf",
-    "published": "2026-12-09T14:31:00Z"
-  },
-  {
-    "id": "a753af5c5c67479dc260bd6c19f48d2789fad8952aac6d8e7abe8f110b4fbecc",
-    "source": "BBC World",
-    "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-    "summary": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
-    "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T14:14:29+00:00"
-  },
-  {
-    "id": "6d0092230c09a859b1726686191326f35e53a5258072812adb6186eb5e6335cc",
-    "source": "BBC World",
-    "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
-    "summary": "Rare twin tropical cyclones have formed in the Indian Ocean as Tomasz Schafernaker explains.",
-    "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T13:41:24+00:00"
-  },
-  {
-    "id": "df6ebe13072f3d78a443a4451e0f766735b29c95fbe3ed244cb126d4c19db233",
-    "source": "BBC World",
-    "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-    "summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-    "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T13:08:04+00:00"
-  },
-  {
-    "id": "8387c0458439909ee54860d2fe83321c25a58e7a0e8917f152256d8e06e09f8b",
-    "source": "DW News",
-    "title": "India boasts growth in 2026 report card, but who benefits?",
-    "summary": "The government's year-end review highlighted strong economic growth and advances in green energy, but critics said progress on paper still does not trickle down to many households.",
-    "url": "https://www.dw.com/en/india-boasts-growth-in-2026-report-card-but-who-benefits/a-80179871?maca=en-rss-en-world-4025-rdf",
-    "published": "2026-12-09T12:57:00Z"
-  },
-  {
-    "id": "b6f7d6d4d5f93ecb20405cbda19dbb5764b76a2ece13a3366c178bdbe0c5af0c",
-    "source": "BBC World",
-    "title": "Iran in public shutdown over flu outbreak and gas shortages",
-    "summary": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
-    "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T12:49:43+00:00"
-  },
-  {
-    "id": "7462f04a9ff79f2cf3a0e632298a459eee32ed95a2ccda42ca598b7b4099a7f1",
-    "source": "The Guardian",
-    "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
-    "summary": "<p>President ridiculed for sleeping in his clothes to set an example as one-day shutdown exposes lack of refining capability</p><ul><li><p><a href=\"https://www.theguardian.com/world/2026/dec/09/people-in-iran-how-are-you-affected-by-soaring-costs\">People in Iran: how are you affected by soaring costs?</a></p></li></ul><p>Iran has ordered the temporary closure of government offices and businesses in a glaring admission that a shortage of energy supplies due to the war and continued sanctions requires emergency measures to conserve fuel.</p><p>The one-day nationwide shutdown on Wednesday was linked to a public holiday and is likely to be the first of many emergency measures this winter as energy consumption rises.</p> <a href=\"https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-    "published": "2026-12-09T12:32:30+00:00"
-  },
-  {
-    "id": "6bccadd5bec8f95f21f92ebb6d6edc7860fc9379671639fbd77746981351fec3",
-    "source": "BBC World",
-    "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
-    "summary": "The two journalists initially faced 12 charges, including criminal defamation and conspiracy but prosecutors dropped seven after the defence challenged them.",
-    "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T12:16:54+00:00"
   },
   {
     "id": "09e680a2f828eb401fb50c4762400c929ac2819c5f33d781a051f74cd16bb4ca",
@@ -776,38 +1080,6 @@
     "published": "2026-12-09T12:00:00+00:00"
   },
   {
-    "id": "1a921304f31d9e5752ffcf5c90c795fb7b567a760accb8fb7fe3a96a944a5792",
-    "source": "The Guardian",
-    "title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
-    "summary": "<p>Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant</p><p>Iran was probably behind a cyber-attack that hit a UK company in July as part of an international hacking campaign against “industrial devices”, the British government has confirmed.</p><p>Dan Jarvis, the UK security minister, said it was “highly likely” that the Iranian state carried out attacks against the equipment and that a British business was affected.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
-    "published": "2026-12-09T11:45:11+00:00"
-  },
-  {
-    "id": "bf310184502b1060d4a800f1d1b06663e8efcbc3b752a1a89005f5ea08fc9bbc",
-    "source": "The Guardian",
-    "title": "Experts alarmed over Harvard manager’s ‘propaganda’ role for Rwanda-backed rebel movement",
-    "summary": "<p>Bojana Coulibaly’s activities championing Rwanda-backed M23, which is accused of war crimes in the Democratic Republic of the Congo, drew concerns for years. Harvard said she has left the university</p><p><em><strong>This story was supported by the Pulitzer Center</strong>.</em></p><p><a href=\"https://www.theguardian.com/education/harvard-university\">Harvard University</a> has for years been warned by experts that one of its managers has used social media and other outlets to champion a sanctioned rebel movement that is backed by <a href=\"https://www.theguardian.com/world/rwanda\">Rwanda</a> and accused of war crimes in the eastern <a href=\"https://www.theguardian.com/world/congo\">Democratic Republic of the Congo</a>, a Guardian investigation found.</p> <a href=\"https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/education/2026/dec/09/harvard-administrator-propaganda-rebel-group-m23",
-    "published": "2026-12-09T11:00:38+00:00"
-  },
-  {
-    "id": "168b07007d8d5ae174a2b7d34e3993b2db5a425202736bf26430f6b081bb6f29",
-    "source": "BBC World",
-    "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-    "summary": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
-    "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T10:33:42+00:00"
-  },
-  {
-    "id": "dd79db1d4a28682a132bb077c10f5d07d6b87411c1ef4f57bae839a1e8a65b80",
-    "source": "BBC World",
-    "title": "Tracing the victims of one of Russia's deadliest attacks on Ukraine",
-    "summary": "The BBC's Sarah Rainsford traces the stories of those killed in one of Russia's deadliest strikes on Ukraine.",
-    "url": "https://www.bbc.co.uk/news/videos/c6x294k2jp8do?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T09:31:05+00:00"
-  },
-  {
     "id": "e4eb5086e47129e883a7ab14a0c8e9b274b8de9fe94686a3ed952f6580cdd3f8",
     "source": "NPR World",
     "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
@@ -822,198 +1094,6 @@
     "summary": "<p>The Bengal tiger known as T37, but widely renamed on social media as ‘Tiger Kumar’, slipped out of his enclosure at a Tamil Nadu zoo on Saturday</p><p>A vast operation to hunt down a man-eating tiger in south India has entered its fourth day as hundreds of personnel, including special ops teams, drones and several elephants, were deployed to capture the 12-year-old male who escaped from a zoo.</p><p>The Bengal tiger – know officially as T37 but since widely renamed as “Tiger Kumar” on social media – <a href=\"https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna\">slipped out of his cage at a zoo</a> in Chennai, Tamil Nadu, on Saturday morning, after he managed to break through a rusty lock.</p> <a href=\"https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india\">Continue reading...</a>",
     "url": "https://www.theguardian.com/world/2026/dec/09/elephants-deployed-as-part-of-massive-hunt-for-man-eating-tiger-that-escaped-zoo-in-india",
     "published": "2026-12-09T06:37:56+00:00"
-  },
-  {
-    "id": "e6da129e052f6816e557fd19fba0670e182ff7759e9345d780aff85c6ede85be",
-    "source": "The Guardian",
-    "title": "CIA downplayed Havana syndrome medical findings, House committee report finds",
-    "summary": "<p>House committee’s declassified report found spy agency told medical experts to avoid using the term ‘brain injury’ but leaves unanswered the questions of the condition’s cause</p><p>A US House committee has said an investigation into the government’s handling of Havana syndrome found that intelligence officials continuously downplayed the <a href=\"https://www.theguardian.com/us-news/ng-interactive/2026/oct/10/havana-syndrome-mystery-cia-russia\">unexplained neurological condition</a> reported by hundreds US government employees overseas.</p><p>The Republican-led intelligence committee said agencies – including the CIA – dismissed findings of medical experts on brain injuries, gave outsized weight to a government study and mocked victims of the mysterious ailment.</p> <a href=\"https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/dec/09/havana-syndrome-house-committee-report-findings-cia",
-    "published": "2026-12-09T05:03:03+00:00"
-  },
-  {
-    "id": "52d72e11e3eb2d912ea71ddda3b4c1a38876b68667383c28fa6ff1a1c9886656",
-    "source": "NPR World",
-    "title": "Syrians celebrate the anniversary of the fall of a dictator",
-    "summary": "Two years, Syrian dictator Bashar al-Assad jumped on a plane to Moscow as rebels stormed the capital Damascus after a lighting campaign across the country. Today, Syrians celebrated the anniversary",
-    "url": "https://www.npr.org/2026/12/09/nx-s1-6069812/syria-revolution-war-anniversary",
-    "published": "2026-12-09T05:00:00-05:00"
-  },
-  {
-    "id": "ec6eca66b23df6926b21bc479a1b93afe20df7b9f012d6bd48a39a61bd3a9afe",
-    "source": "The Guardian",
-    "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
-    "summary": "<p>High court says current emissions reduction plan is ‘insufficient’ while lashing government for ‘vague promises’ on climate action</p><p>New Zealand’s plan to reduce greenhouse gas emissions has been declared “unlawful” because it is too weak and vague, the nation’s high court has ruled.</p><p>The New Zealand government has a legal obligation to reduce emissions and the case - the first litigation of its kind - found that the coalition’s plan to do so was “insufficient.”</p> <a href=\"https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
-    "published": "2026-12-09T04:31:29+00:00"
-  },
-  {
-    "id": "fbb00d68d7c48513193a3c42722c0c27ff9d4c360903f09c81527325aa9844f3",
-    "source": "DW News",
-    "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
-    "summary": "The Kingdom Tower has become the latest target in a series of Houthi attacks on key Saudi Arabian infrastructure.",
-    "url": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf",
-    "published": "2026-12-09T04:21:00Z"
-  },
-  {
-    "id": "c99120f9bee1ea8f0e5572f761cf0836484f35b196358ef8ce47d1f324f99d48",
-    "source": "NPR World",
-    "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-    "summary": "An aerial attack struck one of the Saudi capital's most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building's owner.",
-    "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital",
-    "published": "2026-12-09T03:40:12-05:00"
-  },
-  {
-    "id": "8e959b660b7ea589a3c85771800e214f805f78412ef5201c553fb8168b1bd8cf",
-    "source": "BBC World",
-    "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-    "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-    "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-09T02:54:35+00:00"
-  },
-  {
-    "id": "55a6cdd3cd3c5a46baa795bcafaef1878bafe6580d948d6ff12827e92482f6c8",
-    "source": "The Guardian",
-    "title": "Australian man accused of murdering Thai teenager to take stand after chaotic day in court",
-    "summary": "<p>Simon Peter Carman appeared confused as he faced court accused of murdering Tunchanok Donhomla, 17, and stuffing her body in a suitcase</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>The Australian man accused of murdering a Thai teenager found dumped in a suitcase has voiced deep concerns about his defence case, arguing with his lawyers in court and asking a translator to change parts of his statement.</p><p>Simon Peter Carman, from Perth, appeared confused by the case and started delivering his version of events from the sidelines of his three-day trial in Pattaya provincial court on Tuesday.</p> <a href=\"https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/dec/09/australian-simon-carman-thailand-suitcase-murder-trial-tunchanok-donhomla-ntwnfb",
-    "published": "2026-12-09T02:14:23+00:00"
-  },
-  {
-    "id": "ffa1ef654525bf9f1530ea9607ee3516e27a0a7c354f8f27ac8b5bb5a39d976c",
-    "source": "NPR World",
-    "title": "House panel says CIA interfered with findings about 'Havana syndrome'",
-    "summary": "The House Intelligence Committee said Tuesday that U.S. intelligence officials dismissed findings of medical experts on brain injuries and mocked victims of the mysterious ailment.",
-    "url": "https://www.npr.org/2026/12/09/nx-s1-6070439/house-panel-intelligence-havana-syndrome",
-    "published": "2026-12-09T01:49:16-05:00"
-  },
-  {
-    "id": "415450d0837e7781eeceb31224c88b77649f6d2a6e11d504b61ec5e5120875ed",
-    "source": "The Guardian",
-    "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
-    "summary": "<p>The court filing details more than a year of conversations in which the AI bot engaged with Jesse Van Rootselaar’s fantasies of mass violence and school shootings</p><p>Chat logs quoted in a new court filing show that ChatGPT helped a teenager evade detection as she plotted one of the worst school shootings in Canada’s history.</p><p>Jesse Van Rootselaar, 18, killed her mother and 11-year-old brother in Tumbler Ridge, in northern British Columbia, in February before attacking a nearby secondary school. She killed eight people, including five children and an educational assistant at the school, and wounded 27 before killing herself.</p> <a href=\"https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting",
-    "published": "2026-12-09T00:37:21+00:00"
-  },
-  {
-    "id": "72e7b3cb4a532606b3ea2317f4513f3e0989fcfc5fae4db8b609d03aff0fa883",
-    "source": "BBC World",
-    "title": "How does Trump's Lincoln Memorial promenade proposal compare with historic DC plan?",
-    "summary": "President Trump has posted several AI-generated images of a proposed promenade in Washington DC.",
-    "url": "https://www.bbc.co.uk/news/videos/c9m2jp3mj57po?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T22:09:55+00:00"
-  },
-  {
-    "id": "27a300c7270482f457b8a66625a022af8b7ef716150220b6e08de36026a65033",
-    "source": "BBC World",
-    "title": "What AOC's Senate run could mean for her political future",
-    "summary": "Democratic congresswoman Alexandria Ocasio-Cortez has announced a 2028 Senate run, putting to rest speculation that she could run for president in two years.",
-    "url": "https://www.bbc.co.uk/news/videos/cxyvd2jedn3jo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T21:24:03+00:00"
-  },
-  {
-    "id": "e613078a766525c7f64641baf2e5f74f74516fa8a81e4ea2c3d420735a7c7f24",
-    "source": "BBC World",
-    "title": "Batman and Daredevil comic book author Frank Miller dies at 69",
-    "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
-    "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T19:15:56+00:00"
-  },
-  {
-    "id": "5da7cc33e7475a6062a4c7e2a23e132f38181fb05d5f4876a7388fbbb3a76669",
-    "source": "NPR World",
-    "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
-    "summary": "After numerous studies projected the possible impact of aid cuts, these researchers gathered actual numbers. Here's what they found.",
-    "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia",
-    "published": "2026-12-08T19:00:54-05:00"
-  },
-  {
-    "id": "35bebc41092bb51484d92ca2cf15fc9e5d77f0c17b362dcbf95e10ef956bc9d9",
-    "source": "BBC World",
-    "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-    "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-    "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T18:58:15+00:00"
-  },
-  {
-    "id": "c50ce04938de00d8bedbe9194e8775d88ac9750f5566ac805183ed06c5e82fed",
-    "source": "DW News",
-    "title": "President Steinmeier's Middle East farewell tour: A focus on diplomacy",
-    "summary": "As Frank-Walter Steinmeier prepares to leave office in 2027, his final trip to the Middle East can be read as a great symbol for his long career. His message was that trust-building and rule of law must be pursued.",
-    "url": "https://www.dw.com/en/president-steinmeier-s-middle-east-farewell-tour-a-focus-on-diplomacy/a-80172365?maca=en-rss-en-world-4025-rdf",
-    "published": "2026-12-08T18:16:00Z"
-  },
-  {
-    "id": "1d456e8b25bfcc3d11335106f9a02f753d29fae963db2f4795698abdcc8ea87b",
-    "source": "NPR World",
-    "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
-    "summary": "Before this year, Russians attacked at night with drones that were easier to intercept. Now, they are using fast-moving, jet-powered drones and missiles, hitting Kyiv day and night.",
-    "url": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
-    "published": "2026-12-08T18:15:44-05:00"
-  },
-  {
-    "id": "a108088d9a5d68a9019f79a2600226e2c122ca92128215fc7e109e37e84b422e",
-    "source": "BBC World",
-    "title": "World on borrowed time with AI safety, Microsoft warns",
-    "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-    "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T17:47:05+00:00"
-  },
-  {
-    "id": "2a0f1a58dc388972ded58186a16a1f8c3cff7d0696f23f28284c3447771115e4",
-    "source": "BBC World",
-    "title": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
-    "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
-    "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T17:18:43+00:00"
-  },
-  {
-    "id": "d74c49cd6cd5b0563e5e69fdc242b27773ea7a2e6929c407a2af013d46e6529c",
-    "source": "BBC World",
-    "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
-    "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
-    "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T16:42:33+00:00"
-  },
-  {
-    "id": "d477fdb7ba33105f3de1557c98833b35eabc52f1d09c783c0a265a32c47ba366",
-    "source": "DW News",
-    "title": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
-    "summary": "The Lebanese group Hezbollah has been protesting for over a week now, blocking roads, burning tires and injuring security officers. How likely is it that protests could escalate into a wider, more dangerous conflict?",
-    "url": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-world-4025-rdf",
-    "published": "2026-12-08T16:20:00Z"
-  },
-  {
-    "id": "6f326367a03a96f86f4bd693ffbdf1b7663f47e24dc77e55907d638c41deb028",
-    "source": "DW News",
-    "title": "Senegal: Is Russia intentionally forging a political crisis in Dakar?",
-    "summary": "A Russian social media channel has leaked documents on Senegal's military cooperation with France. This could further divide political rivals and deepen the domestic crisis.",
-    "url": "https://www.dw.com/en/senegal-is-russia-intentionally-forging-a-political-crisis-in-dakar/a-80168993?maca=en-rss-en-world-4025-rdf",
-    "published": "2026-12-08T16:18:00Z"
-  },
-  {
-    "id": "b8bcf33ae056d998baed9fc4aa1b43c19804a22dc787ede988856c8a1a352c79",
-    "source": "NPR World",
-    "title": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
-    "summary": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
-    "url": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
-    "published": "2026-12-08T15:34:56-05:00"
-  },
-  {
-    "id": "1cf214df6a51cc608de577b3248678a33f036c19d1cba103facb32464d1b4535",
-    "source": "BBC World",
-    "title": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-    "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
-    "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T15:16:32+00:00"
-  },
-  {
-    "id": "1454dfc4228d1b0bae432373535232e5cbfaca37820437ab72fa018874ecc03d",
-    "source": "BBC World",
-    "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-    "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-    "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T12:18:11+00:00"
   },
   {
     "id": "db4d7d2a318af4405a82766dd70d32cf9c826579b0668b95b5b8cfb2d2125ded",
@@ -1088,76 +1168,12 @@
     "published": "2026-12-08T12:00:00+00:00"
   },
   {
-    "id": "51f2a1864fdc582a95f3b149147cfc30d68f17319bb541f1adb470b24baafd11",
-    "source": "NPR World",
-    "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
-    "summary": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
-    "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
-    "published": "2026-12-08T08:59:29-05:00"
-  },
-  {
-    "id": "ff1d22b157083b407803375f39d66f35e902b3967523204ad81e3f9d56fc180b",
-    "source": "BBC World",
-    "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-    "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
-    "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T08:53:27+00:00"
-  },
-  {
     "id": "edf41196e7c062a3b8f76c008d54c7228dbc79c83fc6180e2c7f8633535b4125",
     "source": "The Guardian",
     "title": "What Modi’s divisive new electoral map means for India’s weakened democracy",
     "summary": "<p>A contentious bill to radically supersize parliament and redraw constituencies could have far-reaching consequences. Plus, a stolen Taj Mahal panel goes to auction</p><p><strong>• </strong><a href=\"https://www.theguardian.com/world/2026/jul/30/sign-up-for-this-is-india-our-free-weekly-newsletter-on-life-in-the-subcontinent\"><strong>Don’t get This is India delivered to your inbox? Sign up here</strong></a></p><p>In his 12 years in power, prime minister Narendra Modi has sought to recast India’s secular republic into a Hindu nationalist state. Now, through <a href=\"https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi\">a divisive bill</a> that will expand parliament and redraw electoral constituencies, he will alter the country’s electoral framework, with far-reaching consequences for its already depleted democracy.</p><p>India’s parliament is going to get supersized, with the number of MPs potentially jumping from 547 to 850. Along with this change, the central government will appoint a commission comprised of a former supreme court judge, election commissioners, parliamentarians and state legislators to determine constituency boundaries.</p> <a href=\"https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes\">Continue reading...</a>",
     "url": "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes",
     "published": "2026-12-08T07:30:53+00:00"
-  },
-  {
-    "id": "c2c51929d682c45f4b5bf876e590b9c2948f964aa8747c141865e9376afab01f",
-    "source": "NPR World",
-    "title": "A far-right party will lead a German state for the first time since the Nazi era",
-    "summary": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancellor called it \"a profound turning point.\"",
-    "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
-    "published": "2026-12-08T07:29:28-05:00"
-  },
-  {
-    "id": "cc014b198b2cabada1464e7ace16035a838aa507be8aeb37d2214d2c1cf9e41e",
-    "source": "BBC World",
-    "title": "Two years after Assad, optimism gives way to realism in Syria",
-    "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
-    "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T05:53:15+00:00"
-  },
-  {
-    "id": "a02694a2cf6029766e3eb985f360f79c90a90f1c0e8992318f1c563612e7db7f",
-    "source": "BBC World",
-    "title": "North Koreans told to use app to donate for warships",
-    "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
-    "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T04:19:33+00:00"
-  },
-  {
-    "id": "b20710ea71e8e4d3bf50b4650993240a070d192ff880fbc0b3b5a0365b70acdf",
-    "source": "BBC World",
-    "title": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
-    "summary": "The biggest obstacle facing the opposition coalition is deciding which candidate should emerge as its flagbearer.",
-    "url": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-08T02:51:57+00:00"
-  },
-  {
-    "id": "2e2cd65ab04fbb777340e98d533660c8917a750e91b77c56144a76df2c2753cf",
-    "source": "BBC World",
-    "title": "Nasa publishes first images of the Universe from new space telescope",
-    "summary": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
-    "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T21:42:06+00:00"
-  },
-  {
-    "id": "267bb72fcc0cd6b49dfc6d81330811ea6ce9e2253db64bc381ef71965605790d",
-    "source": "BBC World",
-    "title": "Israel is on the verge of a new government. What next?",
-    "summary": "Gadi Eisenkot says he is ready to form the next government, but there are still a number of hurdles to clear.",
-    "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
-    "published": "2026-12-07T19:41:02+00:00"
   },
   {
     "id": "03fad4120928e5d1728581e27a7a610e9522d32031f14c5a4b165ac608feb7e8",
@@ -1200,99 +1216,11 @@
     "published": "2026-12-07T12:00:00+00:00"
   },
   {
-    "id": "17a47b5d971815f2af4a675df4ec71c3764ea670d34db9efe7b1c00f581618f0",
-    "source": "UN News",
-    "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
-    "summary": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators mandated by the UN Human Rights Council said on Monday.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168945",
-    "published": "2026-12-07T12:00:00+00:00"
-  },
-  {
-    "id": "9422e54a99f16711723e095ea29f12cf1c5679b90f3b6045ae90b10704cdd5a1",
-    "source": "UN News",
-    "title": "Guterres: International humanitarian law under serious attack worldwide",
-    "summary": "The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious attack on international humanitarian law, UN Secretary-General António Guterres said on Monday.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168944",
-    "published": "2026-12-07T12:00:00+00:00"
-  },
-  {
-    "id": "8c24fdf2ca990f1f218153885f4c93155a5cc4a569817f7113d64cb7a78d1e8e",
-    "source": "UN News",
-    "title": "Humanitarians seek $37 billion for aid operations in 2027",
-    "summary": "The United Nations and partners launched a $37 billion appeal on Monday to deliver humanitarian assistance to 148 million people across 41 countries next year as conflicts, disasters and disease outbreaks continue to drive up needs.&nbsp;",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168943",
-    "published": "2026-12-07T12:00:00+00:00"
-  },
-  {
     "id": "9e64cf841a7378976483b429ae58ba0d5d1c014e1bac735d1d47152d94c12f8b",
     "source": "The Guardian",
     "title": "Indian divorce ruling raises fears of bigamy prosecutions among UK diaspora",
     "summary": "<p>People who remarry after divorcing abroad could face prosecution in India if their divorce is not recognised under Indian law</p><p>Arjun* has been married to his second wife for longer than he even knew his first wife. But he is now worried that could be prosecuted for bigamy – and could face a long prison term if he returns to India.</p><p>The cause of Arjun’s concern is a recent <a href=\"https://www.casemine.com/judgement/in/6ae9c9e46c5bbb6913697860\">ruling</a> by India’s supreme court that could leave Indians who divorce and remarry abroad facing prosecution for bigamy and criminal conspiracy, and possible prison sentences of up to seven years.</p> <a href=\"https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk\">Continue reading...</a>",
     "url": "https://www.theguardian.com/lifeandstyle/2026/dec/06/indian-courts-foreign-divorce-decree-bigamy-fears-diaspora-uk",
     "published": "2026-12-06T13:00:57+00:00"
-  },
-  {
-    "id": "cec12e0e8049c5d18b5b26db32d213ff7173f08377bb6ef0be152a18dccbea63",
-    "source": "UN News",
-    "title": "Malawi: From surviving child marriage to running a business",
-    "summary": "In a small village in the Ntchisi district, about 90 minutes from Malawi’s capital of Lilongwe, 22-year-old Anesi gives a tour of her flourishing livestock business, something she thought was impossible five years ago.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168939",
-    "published": "2026-12-06T12:00:00+00:00"
-  },
-  {
-    "id": "04f994ef07f07aa30702dba392a913f8c47f5a4f315659d1cd027832d663b02e",
-    "source": "UN News",
-    "title": "When harmony crosses borders",
-    "summary": "In a dimly lit recording studio in Delhi, India, Grammy winner Ricky Kej, Saudi star Aseel Omran and refugee youth from Afghanistan and Myanmar came together to celebrate hope, solidarity, shared humanity and a song.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168942",
-    "published": "2026-12-06T12:00:00+00:00"
-  },
-  {
-    "id": "b55a68814c7f21a954f51e1e64cc808f26d2a37fa85fba89c751b7b1d62d1216",
-    "source": "UN News",
-    "title": "Deadly fighting derails Ebola response in DR Congo",
-    "summary": "Two aid drivers were killed by armed groups in overnight attacks amid a rash of escalating violence in the eastern Democratic Republic of the Congo (DRC) that is derailing the Ebola Bundibugyo virus outbreak response, the World Health Organization (WHO) said on Sunday.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168941",
-    "published": "2026-12-06T12:00:00+00:00"
-  },
-  {
-    "id": "88f34cbd7017dae08f598b86873fab0559c13736084b40156b1b65997bd5e25f",
-    "source": "The Guardian",
-    "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
-    "summary": "<p>Pakistan’s foreign ministry confirms three foreign nationals among eight killed after militant group attacked Barrick Mining’s Reko Diq copper-gold project</p><ul><li><p>Get our <a href=\"https://www.theguardian.com/email-newsletters?CMP=cvau_sfl\">breaking news email</a>, <a href=\"https://app.adjust.com/w4u7jx3\">free app</a> or <a href=\"https://www.theguardian.com/australia-news/series/full-story?CMP=cvau_sfl\">daily news podcast</a></p></li></ul><p>Former Australian army soldier Shane Hudson has been identified by a federal MP as one of eight people killed by armed militants who attacked a copper-goldmine project in Pakistan.</p><p>A second Australian hostage is believed to have survived, while two South Africans and five Pakistani nationals were also killed.</p> <a href=\"https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
-    "published": "2026-12-06T09:43:22+00:00"
-  },
-  {
-    "id": "f13c5dc16af0079124e2ad070ba5329260740d9a43c260dbeb48926741b41cbc",
-    "source": "The Guardian",
-    "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
-    "summary": "<p>Ed Miliband urged to drop case against Kyaw Zwar Minn who refused to vacate London residence after backing Aung San Suu Kyi during 2021 military coup</p><p>The UK’s prosecution of Myanmar’s ousted ambassador “undermines” sanctions and a <a href=\"https://www.theguardian.com/world/2026/nov/19/genocide-rohingya-international-court-of-justice-ruling-myanmar\">recent judgment</a> by the world’s highest court that found the south-east Asia country guilty of genocide, a human rights campaigner has warned.</p><p>The former ambassador is on trial over trespassing charges for refusing to leave a London diplomatic residence in 2021. He was <a href=\"https://www.theguardian.com/world/2021/apr/13/ousted-myanmar-ambassador-says-his-relatives-fear-reprisals-kyaw-zwar-minn\">locked out of the embassy</a> for declaring his loyalty to the deposed civilian leader Aung San Suu Kyi as Myanmar’s military seized power, triggering mass protests that spiralled into a civil war.</p> <a href=\"https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling\">Continue reading...</a>",
-    "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling",
-    "published": "2026-12-06T07:00:49+00:00"
-  },
-  {
-    "id": "d7de5ed037a4a39a2a093232276d1f294080ab9157080606cdef0dc8e38fc587",
-    "source": "UN News",
-    "title": "Indonesia: HIV treatment coverage jumps by nearly 50 per cent",
-    "summary": "Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data, meaning tens of thousands more people are now accessing lifesaving antiretroviral therapy.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168940",
-    "published": "2026-12-05T12:00:00+00:00"
-  },
-  {
-    "id": "41f6a8d9879f7338075230eb71166c0af34cd548abfa493b6fb49af13b15c557",
-    "source": "UN News",
-    "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
-    "summary": "Escalating violence returned to eastern Democratic Republic of Congo (DRC) a year after a wave of fighting caused citizens to flee to Burundi, the UN Children’s Fund (UNICEF) warned, calling for a renewed surge in international support.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168938",
-    "published": "2026-12-05T12:00:00+00:00"
-  },
-  {
-    "id": "301789a827d8b334fa0f12c9cab4b6abe7938f8fc3ac29803308a93dc0849fdd",
-    "source": "UN News",
-    "title": "‘Paralysed’ Security Council stalls UN chief selection",
-    "summary": "Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to select a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending his term on 31 December.",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1168937",
-    "published": "2026-12-05T12:00:00+00:00"
   }
 ]
